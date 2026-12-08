@@ -1,0 +1,2371 @@
+industry_level_1	industry_level_2
+Electronics	Consumer Electronics
+Transportation	Rail & Highway
+Basic Chemicals	Chemical Fiber
+Electronics	Components
+Construction & Decoration	Specialized Engineering
+Light Industry Manufacturing	Home Furnishings
+Food & Beverages	Snack Foods
+Machinery & Equipment	Specialized Equipment
+Social Services	Tourism & Scenic Areas
+Transportation	Logistics
+Machinery & Equipment	General Equipment
+Construction & Decoration	Decoration & Renovation II
+National Defense & Military Industry	Military Electronics II
+Construction & Decoration	Engineering Consulting Services II
+Transportation	Shipping & Ports
+Machinery & Equipment	Automation Equipment
+Non-ferrous Metals	Precious Metals
+Electronics	Consumer Electronics
+Basic Chemicals	Agrochemical Products
+Non-ferrous Metals	Industrial Metals
+Basic Chemicals	Chemical Products
+Food & Beverages	Food Processing
+Transportation	Shipping & Ports
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Construction & Decoration	Housing Construction II
+Building Materials	Decoration Building Materials
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Trade & Retail	General Retail
+Automobiles	Auto Parts
+Basic Chemicals	Chemical Products
+Power Equipment	Grid Equipment
+Transportation	Shipping & Ports
+Automobiles	Automotive Services
+Steel	Ordinary Steel
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Transportation	Aviation & Airports
+Power Equipment	Photovoltaic Equipment
+Power Equipment	Grid Equipment
+Electronics	Semiconductors
+Real Estate	Real Estate Development
+Food & Beverages	Food Processing
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Electronics	Components
+Trade & Retail	General Retail
+Agriculture, Forestry, Animal Husbandry & Fishery	Animal Feed
+Electronics	Optics & Optoelectronics
+Light Industry Manufacturing	Home Furnishings
+Real Estate	Real Estate Development
+Building Materials	Cement
+Construction & Decoration	Specialized Engineering
+Basic Chemicals	Chemical Products
+Non-ferrous Metals	Industrial Metals
+Power Equipment	Other Power Equipment II
+Pharmaceuticals & Biotechnology	Biological Products
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Machinery & Equipment	Specialized Equipment
+Trade & Retail	Trading II
+Machinery & Equipment	General Equipment
+Machinery & Equipment	Rail Transit Equipment II
+Construction & Decoration	Engineering Consulting Services II
+Basic Chemicals	Rubber
+Real Estate	Real Estate Development
+Building Materials	Decoration Building Materials
+Building Materials	Decoration Building Materials
+Real Estate	Real Estate Development
+Steel	Ordinary Steel
+Light Industry Manufacturing	Cultural & Entertainment Products
+Trade & Retail	General Retail
+Steel	Special Steel II
+Transportation	Logistics
+Real Estate	Real Estate Services
+Automobiles	Auto Parts
+Real Estate	Real Estate Development
+Automobiles	Auto Parts
+Machinery & Equipment	Specialized Equipment
+Real Estate	Real Estate Development
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Real Estate	Real Estate Development
+Transportation	Aviation & Airports
+Machinery & Equipment	Automation Equipment
+Machinery & Equipment	Specialized Equipment
+Non-ferrous Metals	Industrial Metals
+Real Estate	Real Estate Development
+Building Materials	Decoration Building Materials
+Light Industry Manufacturing	Cultural & Entertainment Products
+Steel	Special Steel II
+Basic Chemicals	Chemical Raw Materials
+Social Services	Tourism & Scenic Areas
+Automobiles	Auto Parts
+Agriculture, Forestry, Animal Husbandry & Fishery	Integrated Agriculture II
+Basic Chemicals	Chemical Products
+Machinery & Equipment	General Equipment
+Pharmaceuticals & Biotechnology	Medical Devices
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Non-ferrous Metals	Industrial Metals
+Power Equipment	Batteries
+Social Services	Tourism & Scenic Areas
+Power Equipment	Grid Equipment
+Social Services	Tourism & Scenic Areas
+Coal	Coal Mining
+Trade & Retail	General Retail
+Transportation	Logistics
+Power Equipment	Grid Equipment
+Steel	Ordinary Steel
+Basic Chemicals	Agrochemical Products
+Power Equipment	Grid Equipment
+Coal	Coal Mining
+Real Estate	Real Estate Development
+Social Services	Tourism & Scenic Areas
+Transportation	Shipping & Ports
+Basic Chemicals	Chemical Products
+Pharmaceuticals & Biotechnology	Medical Devices
+Automobiles	Auto Parts
+Automobiles	Auto Parts
+Agriculture, Forestry, Animal Husbandry & Fishery	Animal Feed
+Building Materials	Glass & Fiberglass
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Basic Chemicals	Chemical Products
+Machinery & Equipment	General Equipment
+Electronics	Optics & Optoelectronics
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Household Appliances	Consumer Electronics (TV & Audio)
+Power Equipment	Photovoltaic Equipment
+Transportation	Rail & Highway
+Machinery & Equipment	Specialized Equipment
+Basic Chemicals	Chemical Products
+Non-ferrous Metals	Minor Metals
+Trade & Retail	General Retail
+Construction & Decoration	Infrastructure Construction
+Electronics	Components
+Machinery & Equipment	General Equipment
+Machinery & Equipment	Specialized Equipment
+Power Equipment	Batteries
+Construction & Decoration	Infrastructure Construction
+Automobiles	Auto Parts
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Electronics	Components
+Trade & Retail	General Retail
+Pharmaceuticals & Biotechnology	Medical Services
+Machinery & Equipment	General Equipment
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Real Estate	Real Estate Development
+Agriculture, Forestry, Animal Husbandry & Fishery	Forestry II
+Construction & Decoration	Decoration & Renovation II
+Power Equipment	Batteries
+Automobiles	Auto Parts
+Non-ferrous Metals	New Metal Materials
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Power Equipment	Other Power Equipment II
+Basic Chemicals	Chemical Products
+Light Industry Manufacturing	Packaging & Printing
+Transportation	Rail & Highway
+Power Equipment	Other Power Equipment II
+Automobiles	Auto Parts
+Machinery & Equipment	General Equipment
+Transportation	Shipping & Ports
+Electronics	Optics & Optoelectronics
+Light Industry Manufacturing	Home Furnishings
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Trade & Retail	General Retail
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Real Estate	Real Estate Development
+Construction & Decoration	Specialized Engineering
+Light Industry Manufacturing	Packaging & Printing
+Construction & Decoration	Infrastructure Construction
+Automobiles	Commercial Vehicles
+Electronics	Consumer Electronics
+Trade & Retail	General Retail
+Pharmaceuticals & Biotechnology	Biological Products
+Automobiles	Auto Parts
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Machinery & Equipment	Specialized Equipment
+Real Estate	Real Estate Development
+Power Equipment	Batteries
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Pharmaceuticals & Biotechnology	Medical Services
+Machinery & Equipment	General Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Automobiles	Auto Parts
+Basic Chemicals	Agrochemical Products
+Automobiles	Auto Parts
+Electronics	Consumer Electronics
+Real Estate	Real Estate Development
+Basic Chemicals	Chemical Products
+Construction & Decoration	Decoration & Renovation II
+Agriculture, Forestry, Animal Husbandry & Fishery	Agricultural Product Processing
+Automobiles	Auto Parts
+Power Equipment	Grid Equipment
+Basic Chemicals	Agrochemical Products
+Pharmaceuticals & Biotechnology	Medical Devices
+Construction & Decoration	Specialized Engineering
+Coal	Coke II
+Basic Chemicals	Agrochemical Products
+Basic Chemicals	Chemical Raw Materials
+Electronics	Semiconductors
+Basic Chemicals	Chemical Products
+Transportation	Shipping & Ports
+Power Equipment	Photovoltaic Equipment
+National Defense & Military Industry	Military Electronics II
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Construction & Decoration	Housing Construction II
+Non-ferrous Metals	Minor Metals
+Coal	Coal Mining
+Transportation	Aviation & Airports
+Machinery & Equipment	Automation Equipment
+Machinery & Equipment	General Equipment
+Social Services	Education
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Basic Chemicals	Agrochemical Products
+Pharmaceuticals & Biotechnology	Medical Devices
+Machinery & Equipment	General Equipment
+Basic Chemicals	Agrochemical Products
+Basic Chemicals	Chemical Products
+Electronics	Semiconductors
+Real Estate	Real Estate Development
+Automobiles	Passenger Vehicles
+Automobiles	Auto Parts
+National Defense & Military Industry	Aerospace Equipment II
+Social Services	Tourism & Scenic Areas
+Oil & Petrochemicals	Refining & Trading
+Steel	Ordinary Steel
+Pharmaceuticals & Biotechnology	Medical Services
+Power Equipment	Grid Equipment
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+National Defense & Military Industry	Aviation Equipment II
+Non-ferrous Metals	Precious Metals
+Power Equipment	Grid Equipment
+Coal	Coal Mining
+Basic Chemicals	Chemical Products
+Power Equipment	Batteries
+Real Estate	Real Estate Services
+Transportation	Aviation & Airports
+Machinery & Equipment	General Equipment
+Electronics	Optics & Optoelectronics
+Automobiles	Auto Parts
+Food & Beverages	Baijiu II
+Basic Chemicals	Rubber
+Real Estate	Real Estate Development
+Trade & Retail	General Retail
+Pharmaceuticals & Biotechnology	Medical Devices
+Coal	Coke II
+Construction & Decoration	Specialized Engineering
+Non-ferrous Metals	Minor Metals
+Transportation	Logistics
+Basic Chemicals	Chemical Products
+Basic Chemicals	Rubber
+Construction & Decoration	Engineering Consulting Services II
+Pharmaceuticals & Biotechnology	Biological Products
+Real Estate	Real Estate Development
+Building Materials	Decoration Building Materials
+Agriculture, Forestry, Animal Husbandry & Fishery	Fishery
+Coal	Coal Mining
+Machinery & Equipment	General Equipment
+Light Industry Manufacturing	Packaging & Printing
+Real Estate	Real Estate Development
+Construction & Decoration	Engineering Consulting Services II
+Transportation	Shipping & Ports
+Non-ferrous Metals	Minor Metals
+Machinery & Equipment	General Equipment
+Real Estate	Real Estate Services
+Real Estate	Real Estate Development
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Social Services	Tourism & Scenic Areas
+Trade & Retail	General Retail
+Power Equipment	Photovoltaic Equipment
+Non-ferrous Metals	Precious Metals
+Transportation	Rail & Highway
+Construction & Decoration	Infrastructure Construction
+Building Materials	Glass & Fiberglass
+Construction & Decoration	Housing Construction II
+Non-ferrous Metals	Precious Metals
+Trade & Retail	General Retail
+Automobiles	Commercial Vehicles
+Non-ferrous Metals	Energy Metals
+Construction & Decoration	Infrastructure Construction
+Agriculture, Forestry, Animal Husbandry & Fishery	Livestock & Aquaculture
+Pharmaceuticals & Biotechnology	Medical Devices
+Non-ferrous Metals	Energy Metals
+National Defense & Military Industry	Military Electronics II
+Construction & Decoration	Decoration & Renovation II
+Electronics	Components
+Construction & Decoration	Specialized Engineering
+Real Estate	Real Estate Development
+Power Equipment	Grid Equipment
+Automobiles	Auto Parts
+Real Estate	Real Estate Development
+Household Appliances	Home Appliance Components II
+Real Estate	Real Estate Development
+Non-ferrous Metals	Precious Metals
+Non-ferrous Metals	New Metal Materials
+Power Equipment	Grid Equipment
+Trade & Retail	General Retail
+National Defense & Military Industry	Military Electronics II
+Construction & Decoration	Infrastructure Construction
+Automobiles	Auto Parts
+Machinery & Equipment	Automation Equipment
+Agriculture, Forestry, Animal Husbandry & Fishery	Livestock & Aquaculture
+Household Appliances	Home Appliance Components II
+Real Estate	Real Estate Development
+Electronics	Optics & Optoelectronics
+Coal	Coal Mining
+Non-ferrous Metals	Industrial Metals
+Automobiles	Auto Parts
+Non-ferrous Metals	Industrial Metals
+Pharmaceuticals & Biotechnology	Biological Products
+Basic Chemicals	Chemical Raw Materials
+Steel	Ordinary Steel
+Basic Chemicals	Plastics
+Transportation	Rail & Highway
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Power Equipment	Photovoltaic Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Automobiles	Auto Parts
+Basic Chemicals	Chemical Raw Materials
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Construction & Decoration	Engineering Consulting Services II
+Beauty & Personal Care	Personal Care Products
+Agriculture, Forestry, Animal Husbandry & Fishery	Agricultural Product Processing
+Basic Chemicals	Chemical Products
+Basic Chemicals	Chemical Products
+Coal	Coke II
+Basic Chemicals	Plastics
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Machinery & Equipment	Rail Transit Equipment II
+Transportation	Shipping & Ports
+Oil & Petrochemicals	Refining & Trading
+Real Estate	Real Estate Development
+Steel	Ordinary Steel
+Basic Chemicals	Chemical Products
+Machinery & Equipment	Construction Machinery
+Basic Chemicals	Chemical Raw Materials
+Building Materials	Glass & Fiberglass
+Pharmaceuticals & Biotechnology	Medical Services
+Real Estate	Real Estate Development
+Construction & Decoration	Engineering Consulting Services II
+Transportation	Rail & Highway
+Machinery & Equipment	General Equipment
+Household Appliances	Home Appliance Components II
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Beauty & Personal Care	Cosmetics
+Machinery & Equipment	Construction Machinery
+Machinery & Equipment	Specialized Equipment
+Automobiles	Passenger Vehicles
+Beauty & Personal Care	Cosmetics
+Construction & Decoration	Decoration & Renovation II
+Transportation	Rail & Highway
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Automobiles	Motorcycles & Others
+Machinery & Equipment	General Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Machinery & Equipment	General Equipment
+Steel	Ordinary Steel
+Automobiles	Auto Parts
+Food & Beverages	Beverages & Dairy
+Coal	Coke II
+Transportation	Shipping & Ports
+Building Materials	Cement
+Basic Chemicals	Chemical Products
+Basic Chemicals	Chemical Products
+Agriculture, Forestry, Animal Husbandry & Fishery	Agricultural Product Processing
+Power Equipment	Grid Equipment
+Transportation	Aviation & Airports
+Pharmaceuticals & Biotechnology	Medical Devices
+Real Estate	Real Estate Development
+Building Materials	Decoration Building Materials
+Basic Chemicals	Rubber
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Basic Chemicals	Chemical Raw Materials
+Machinery & Equipment	Specialized Equipment
+Machinery & Equipment	Specialized Equipment
+Electronics	Optics & Optoelectronics
+Oil & Petrochemicals	Oilfield Services Engineering
+Automobiles	Auto Parts
+Non-ferrous Metals	Energy Metals
+Agriculture, Forestry, Animal Husbandry & Fishery	Integrated Agriculture II
+Real Estate	Real Estate Services
+Electronics	Electronic Chemicals II
+Agriculture, Forestry, Animal Husbandry & Fishery	Animal Feed
+Food & Beverages	Non-baijiu Alcoholic Beverages
+Agriculture, Forestry, Animal Husbandry & Fishery	Animal Feed
+Power Equipment	Photovoltaic Equipment
+Real Estate	Real Estate Development
+Agriculture, Forestry, Animal Husbandry & Fishery	Livestock & Aquaculture
+Machinery & Equipment	Specialized Equipment
+Electronics	Other Electronics II
+Electronics	Optics & Optoelectronics
+Electronics	Optics & Optoelectronics
+Power Equipment	Batteries
+Automobiles	Auto Parts
+Power Equipment	Grid Equipment
+Basic Chemicals	Chemical Products
+Oil & Petrochemicals	Refining & Trading
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Light Industry Manufacturing	Packaging & Printing
+Light Industry Manufacturing	Packaging & Printing
+Basic Chemicals	Chemical Products
+Automobiles	Auto Parts
+Trade & Retail	Trading II
+Power Equipment	Grid Equipment
+Oil & Petrochemicals	Oil & Gas Exploration II
+Building Materials	Decoration Building Materials
+Automobiles	Auto Parts
+Basic Chemicals	Chemical Products
+Automobiles	Auto Parts
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Machinery & Equipment	Specialized Equipment
+Electronics	Components
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Machinery & Equipment	Construction Machinery
+Real Estate	Real Estate Development
+Non-ferrous Metals	New Metal Materials
+National Defense & Military Industry	Aviation Equipment II
+Basic Chemicals	Rubber
+Power Equipment	Grid Equipment
+Machinery & Equipment	General Equipment
+National Defense & Military Industry	Aerospace Equipment II
+Transportation	Rail & Highway
+Machinery & Equipment	General Equipment
+Food & Beverages	Non-baijiu Alcoholic Beverages
+Automobiles	Auto Parts
+Power Equipment	Grid Equipment
+Machinery & Equipment	General Equipment
+Electronics	Semiconductors
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Machinery & Equipment	Rail Transit Equipment II
+Machinery & Equipment	General Equipment
+Transportation	Aviation & Airports
+Construction & Decoration	Specialized Engineering
+Pharmaceuticals & Biotechnology	Medical Devices
+Real Estate	Real Estate Development
+Automobiles	Auto Parts
+Machinery & Equipment	Specialized Equipment
+Transportation	Logistics
+Power Equipment	Batteries
+Agriculture, Forestry, Animal Husbandry & Fishery	Fishery
+Light Industry Manufacturing	Packaging & Printing
+Building Materials	Cement
+Household Appliances	Consumer Electronics (TV & Audio)
+Automobiles	Auto Parts
+Steel	Ordinary Steel
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Pharmaceuticals & Biotechnology	Medical Devices
+Automobiles	Commercial Vehicles
+Non-ferrous Metals	Minor Metals
+Basic Chemicals	Agrochemical Products
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Real Estate	Real Estate Development
+Machinery & Equipment	Specialized Equipment
+Power Equipment	Other Power Equipment II
+Basic Chemicals	Agrochemical Products
+Automobiles	Auto Parts
+Real Estate	Real Estate Development
+Light Industry Manufacturing	Packaging & Printing
+Agriculture, Forestry, Animal Husbandry & Fishery	Animal Feed
+Construction & Decoration	Decoration & Renovation II
+Transportation	Rail & Highway
+Beauty & Personal Care	Cosmetics
+Real Estate	Real Estate Development
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Agriculture, Forestry, Animal Husbandry & Fishery	Integrated Agriculture II
+Household Appliances	Major Home Appliances
+Basic Chemicals	Agrochemical Products
+Construction & Decoration	Engineering Consulting Services II
+Pharmaceuticals & Biotechnology	Biological Products
+Non-ferrous Metals	Precious Metals
+Basic Chemicals	Chemical Products
+Coal	Coke II
+Basic Chemicals	Chemical Products
+Automobiles	Auto Parts
+Machinery & Equipment	Specialized Equipment
+Power Equipment	Grid Equipment
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Transportation	Logistics
+Transportation	Rail & Highway
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Electronics	Optics & Optoelectronics
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Trade & Retail	General Retail
+Trade & Retail	General Retail
+Coal	Coal Mining
+Trade & Retail	General Retail
+Basic Chemicals	Chemical Raw Materials
+Light Industry Manufacturing	Cultural & Entertainment Products
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Coal	Coal Mining
+Power Equipment	Grid Equipment
+Household Appliances	Home Appliance Components II
+Light Industry Manufacturing	Packaging & Printing
+Coal	Coal Mining
+Basic Chemicals	Chemical Products
+Power Equipment	Photovoltaic Equipment
+Power Equipment	Grid Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Electronics	Components
+National Defense & Military Industry	Military Electronics II
+Power Equipment	Grid Equipment
+Transportation	Rail & Highway
+Automobiles	Auto Parts
+Automobiles	Auto Parts
+Transportation	Logistics
+Food & Beverages	Non-baijiu Alcoholic Beverages
+Building Materials	Decoration Building Materials
+Household Appliances	Major Home Appliances
+Social Services	Education
+Oil & Petrochemicals	Refining & Trading
+Electronics	Components
+Automobiles	Auto Parts
+Food & Beverages	Beverages & Dairy
+Power Equipment	Photovoltaic Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Steel	Steelmaking Raw Materials
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Non-ferrous Metals	Industrial Metals
+Construction & Decoration	Specialized Engineering
+Light Industry Manufacturing	Home Furnishings
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Power Equipment	Grid Equipment
+Steel	Ordinary Steel
+Real Estate	Real Estate Development
+Real Estate	Real Estate Development
+Machinery & Equipment	Specialized Equipment
+Electronics	Consumer Electronics
+Coal	Coal Mining
+Basic Chemicals	Chemical Fiber
+Pharmaceuticals & Biotechnology	Medical Devices
+Power Equipment	Batteries
+Coal	Coke II
+Real Estate	Real Estate Development
+Food & Beverages	Baijiu II
+Building Materials	Decoration Building Materials
+Agriculture, Forestry, Animal Husbandry & Fishery	Forestry II
+Oil & Petrochemicals	Oilfield Services Engineering
+Automobiles	Auto Parts
+Real Estate	Real Estate Development
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Electronics	Optics & Optoelectronics
+Real Estate	Real Estate Development
+National Defense & Military Industry	Military Electronics II
+Real Estate	Real Estate Development
+Non-ferrous Metals	Industrial Metals
+Electronics	Consumer Electronics
+Transportation	Rail & Highway
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Construction & Decoration	Specialized Engineering
+Beauty & Personal Care	Personal Care Products
+Non-ferrous Metals	Precious Metals
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Machinery & Equipment	Automation Equipment
+Oil & Petrochemicals	Oilfield Services Engineering
+Agriculture, Forestry, Animal Husbandry & Fishery	Animal Feed
+National Defense & Military Industry	Military Electronics II
+Power Equipment	Grid Equipment
+Electronics	Optics & Optoelectronics
+Light Industry Manufacturing	Cultural & Entertainment Products
+Agriculture, Forestry, Animal Husbandry & Fishery	Animal Feed
+Construction & Decoration	Specialized Engineering
+Real Estate	Real Estate Development
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Agriculture, Forestry, Animal Husbandry & Fishery	Forestry II
+Light Industry Manufacturing	Home Furnishings
+Power Equipment	Grid Equipment
+Real Estate	Real Estate Development
+Automobiles	Auto Parts
+Household Appliances	Home Appliance Components II
+National Defense & Military Industry	Military Electronics II
+Pharmaceuticals & Biotechnology	Medical Devices
+Machinery & Equipment	General Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Pharmaceuticals & Biotechnology	Medical Devices
+Basic Chemicals	Chemical Raw Materials
+Basic Chemicals	Plastics
+Basic Chemicals	Chemical Raw Materials
+Non-ferrous Metals	Minor Metals
+Non-ferrous Metals	Energy Metals
+Power Equipment	Grid Equipment
+Power Equipment	Batteries
+Electronics	Components
+Real Estate	Real Estate Development
+Light Industry Manufacturing	Home Furnishings
+Non-ferrous Metals	New Metal Materials
+Non-ferrous Metals	Precious Metals
+Non-ferrous Metals	Minor Metals
+Power Equipment	Batteries
+Automobiles	Auto Parts
+Power Equipment	Grid Equipment
+Power Equipment	Wind Power Equipment
+Power Equipment	Grid Equipment
+Non-ferrous Metals	Precious Metals
+Machinery & Equipment	General Equipment
+Household Appliances	Home Appliance Components II
+Basic Chemicals	Chemical Fiber
+Electronics	Consumer Electronics
+Basic Chemicals	Plastics
+National Defense & Military Industry	Military Electronics II
+Electronics	Electronic Chemicals II
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Non-ferrous Metals	Industrial Metals
+Transportation	Logistics
+Power Equipment	Grid Equipment
+Real Estate	Real Estate Development
+Power Equipment	Grid Equipment
+Electronics	Consumer Electronics
+Machinery & Equipment	General Equipment
+Food & Beverages	Baijiu II
+Electronics	Optics & Optoelectronics
+Agriculture, Forestry, Animal Husbandry & Fishery	Agricultural Product Processing
+Electronics	Components
+Real Estate	Real Estate Development
+Electronics	Components
+Oil & Petrochemicals	Oilfield Services Engineering
+Transportation	Rail & Highway
+Transportation	Rail & Highway
+Basic Chemicals	Chemical Products
+Trade & Retail	General Retail
+Food & Beverages	Snack Foods
+Pharmaceuticals & Biotechnology	Medical Devices
+Machinery & Equipment	General Equipment
+Basic Chemicals	Chemical Products
+National Defense & Military Industry	Military Electronics II
+Automobiles	Auto Parts
+Power Equipment	Other Power Equipment II
+Machinery & Equipment	General Equipment
+Household Appliances	Major Home Appliances
+Power Equipment	Grid Equipment
+Power Equipment	Batteries
+Coal	Coal Mining
+Food & Beverages	Beverages & Dairy
+Basic Chemicals	Chemical Products
+Electronics	Optics & Optoelectronics
+Machinery & Equipment	Specialized Equipment
+Basic Chemicals	Chemical Fiber
+Non-ferrous Metals	New Metal Materials
+Light Industry Manufacturing	Home Furnishings
+Transportation	Logistics
+Light Industry Manufacturing	Home Furnishings
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Electronics	Consumer Electronics
+Electronics	Other Electronics II
+Basic Chemicals	Plastics
+Agriculture, Forestry, Animal Husbandry & Fishery	Agricultural Product Processing
+Light Industry Manufacturing	Cultural & Entertainment Products
+Non-ferrous Metals	Industrial Metals
+Machinery & Equipment	Construction Machinery
+Real Estate	Real Estate Development
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Basic Chemicals	Rubber
+Building Materials	Glass & Fiberglass
+Light Industry Manufacturing	Packaging & Printing
+Food & Beverages	Beverages & Dairy
+Transportation	Rail & Highway
+Transportation	Logistics
+Basic Chemicals	Chemical Products
+Basic Chemicals	Agrochemical Products
+Food & Beverages	Food Processing
+Pharmaceuticals & Biotechnology	Medical Services
+Real Estate	Real Estate Development
+Oil & Petrochemicals	Oil & Gas Exploration II
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Building Materials	Cement
+Power Equipment	Grid Equipment
+Electronics	Optics & Optoelectronics
+Pharmaceuticals & Biotechnology	Medical Services
+Food & Beverages	Snack Foods
+Real Estate	Real Estate Development
+Household Appliances	Home Appliance Components II
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Light Industry Manufacturing	Packaging & Printing
+Transportation	Rail & Highway
+Basic Chemicals	Plastics
+Food & Beverages	Beverages & Dairy
+Automobiles	Auto Parts
+Transportation	Logistics
+Basic Chemicals	Non-metallic Materials II
+Agriculture, Forestry, Animal Husbandry & Fishery	Fishery
+Real Estate	Real Estate Development
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Transportation	Logistics
+Basic Chemicals	Chemical Products
+Electronics	Semiconductors
+Coal	Coal Mining
+Basic Chemicals	Rubber
+Electronics	Consumer Electronics
+Automobiles	Auto Parts
+Non-ferrous Metals	Industrial Metals
+Non-ferrous Metals	Minor Metals
+Real Estate	Real Estate Services
+Electronics	Optics & Optoelectronics
+Food & Beverages	Baijiu II
+Machinery & Equipment	Automation Equipment
+Light Industry Manufacturing	Home Furnishings
+Light Industry Manufacturing	Home Furnishings
+Food & Beverages	Beverages & Dairy
+Trade & Retail	General Retail
+Non-ferrous Metals	Precious Metals
+Non-ferrous Metals	Minor Metals
+Automobiles	Auto Parts
+Electronics	Other Electronics II
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Pharmaceuticals & Biotechnology	Medical Services
+Electronics	Optics & Optoelectronics
+Basic Chemicals	Chemical Products
+Electronics	Components
+Transportation	Rail & Highway
+National Defense & Military Industry	Aviation Equipment II
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Automobiles	Commercial Vehicles
+Household Appliances	Home Appliance Components II
+Agriculture, Forestry, Animal Husbandry & Fishery	Animal Feed
+Transportation	Logistics
+Light Industry Manufacturing	Home Furnishings
+Basic Chemicals	Chemical Products
+Electronics	Components
+Food & Beverages	Beverages & Dairy
+Social Services	Tourism & Scenic Areas
+Transportation	Shipping & Ports
+Basic Chemicals	Chemical Products
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Power Equipment	Other Power Equipment II
+Power Equipment	Grid Equipment
+Power Equipment	Grid Equipment
+Basic Chemicals	Agrochemical Products
+Beauty & Personal Care	Personal Care Products
+Non-ferrous Metals	Industrial Metals
+Basic Chemicals	Agrochemical Products
+Transportation	Rail & Highway
+Food & Beverages	Seasoning & Fermented Products II
+Real Estate	Real Estate Development
+Transportation	Rail & Highway
+Power Equipment	Photovoltaic Equipment
+Power Equipment	Grid Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Real Estate	Real Estate Development
+Non-ferrous Metals	Minor Metals
+Non-ferrous Metals	Energy Metals
+Construction & Decoration	Infrastructure Construction
+Coal	Coal Mining
+Food & Beverages	Baijiu II
+Real Estate	Real Estate Development
+Machinery & Equipment	Rail Transit Equipment II
+Construction & Decoration	Infrastructure Construction
+Transportation	Rail & Highway
+Power Equipment	Grid Equipment
+Non-ferrous Metals	Industrial Metals
+Machinery & Equipment	General Equipment
+National Defense & Military Industry	Aviation Equipment II
+Transportation	Shipping & Ports
+Food & Beverages	Food Processing
+Real Estate	Real Estate Development
+Basic Chemicals	Chemical Products
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Automobiles	Auto Parts
+Automobiles	Auto Parts
+Social Services	Professional Services
+Power Equipment	Grid Equipment
+Construction & Decoration	Infrastructure Construction
+Machinery & Equipment	General Equipment
+Basic Chemicals	Agrochemical Products
+Construction & Decoration	Specialized Engineering
+National Defense & Military Industry	Aviation Equipment II
+Machinery & Equipment	General Equipment
+Household Appliances	Consumer Electronics (TV & Audio)
+Basic Chemicals	Chemical Raw Materials
+Light Industry Manufacturing	Home Furnishings
+Automobiles	Passenger Vehicles
+Basic Chemicals	Rubber
+Non-ferrous Metals	Industrial Metals
+Machinery & Equipment	Automation Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Building Materials	Decoration Building Materials
+Light Industry Manufacturing	Home Furnishings
+Basic Chemicals	Chemical Fiber
+Transportation	Rail & Highway
+Transportation	Shipping & Ports
+Steel	Ordinary Steel
+Building Materials	Decoration Building Materials
+Coal	Coal Mining
+Transportation	Logistics
+Food & Beverages	Beverages & Dairy
+Automobiles	Auto Parts
+Food & Beverages	Snack Foods
+Power Equipment	Grid Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Steel	Special Steel II
+Food & Beverages	Non-baijiu Alcoholic Beverages
+Agriculture, Forestry, Animal Husbandry & Fishery	Animal Feed
+Non-ferrous Metals	Industrial Metals
+National Defense & Military Industry	Military Electronics II
+Electronics	Optics & Optoelectronics
+Machinery & Equipment	Automation Equipment
+Coal	Coal Mining
+Steel	Ordinary Steel
+Automobiles	Auto Parts
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Automobiles	Auto Parts
+Basic Chemicals	Chemical Products
+Power Equipment	Grid Equipment
+Transportation	Logistics
+Food & Beverages	Seasoning & Fermented Products II
+Machinery & Equipment	General Equipment
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Non-ferrous Metals	New Metal Materials
+Real Estate	Real Estate Development
+Pharmaceuticals & Biotechnology	Medical Devices
+Basic Chemicals	Chemical Raw Materials
+Machinery & Equipment	General Equipment
+Electronics	Semiconductors
+Building Materials	Cement
+Power Equipment	Grid Equipment
+Real Estate	Real Estate Development
+National Defense & Military Industry	Military Electronics II
+Basic Chemicals	Chemical Products
+Agriculture, Forestry, Animal Husbandry & Fishery	Agricultural Product Processing
+Basic Chemicals	Chemical Products
+Non-ferrous Metals	Minor Metals
+Building Materials	Cement
+Machinery & Equipment	General Equipment
+Power Equipment	Grid Equipment
+Automobiles	Auto Parts
+Basic Chemicals	Agrochemical Products
+Steel	Special Steel II
+Electronics	Consumer Electronics
+Transportation	Shipping & Ports
+Electronics	Optics & Optoelectronics
+Real Estate	Real Estate Development
+Electronics	Semiconductors
+Power Equipment	Photovoltaic Equipment
+Electronics	Components
+Non-ferrous Metals	Industrial Metals
+National Defense & Military Industry	Military Electronics II
+Machinery & Equipment	General Equipment
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Machinery & Equipment	General Equipment
+Food & Beverages	Baijiu II
+Transportation	Shipping & Ports
+Real Estate	Real Estate Development
+Electronics	Optics & Optoelectronics
+National Defense & Military Industry	Military Electronics II
+Real Estate	Real Estate Development
+Trade & Retail	General Retail
+Electronics	Optics & Optoelectronics
+Power Equipment	Batteries
+Light Industry Manufacturing	Packaging & Printing
+Transportation	Rail & Highway
+National Defense & Military Industry	Military Electronics II
+Steel	Special Steel II
+Power Equipment	Other Power Equipment II
+Machinery & Equipment	Specialized Equipment
+Light Industry Manufacturing	Packaging & Printing
+Automobiles	Auto Parts
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Machinery & Equipment	General Equipment
+Machinery & Equipment	General Equipment
+Automobiles	Auto Parts
+Light Industry Manufacturing	Cultural & Entertainment Products
+Non-ferrous Metals	Minor Metals
+Social Services	Professional Services
+Automobiles	Auto Parts
+Power Equipment	Batteries
+Automobiles	Auto Parts
+Construction & Decoration	Decoration & Renovation II
+Machinery & Equipment	General Equipment
+Non-ferrous Metals	Industrial Metals
+Electronics	Semiconductors
+Steel	Steelmaking Raw Materials
+Power Equipment	Photovoltaic Equipment
+Basic Chemicals	Chemical Products
+Building Materials	Cement
+Machinery & Equipment	Specialized Equipment
+Machinery & Equipment	Specialized Equipment
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Trade & Retail	General Retail
+Building Materials	Cement
+Light Industry Manufacturing	Home Furnishings
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Machinery & Equipment	General Equipment
+Steel	Ordinary Steel
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Power Equipment	Batteries
+Social Services	Education
+Social Services	Tourism & Scenic Areas
+Real Estate	Real Estate Services
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Non-ferrous Metals	Precious Metals
+National Defense & Military Industry	Military Electronics II
+National Defense & Military Industry	Aviation Equipment II
+Non-ferrous Metals	New Metal Materials
+Machinery & Equipment	Rail Transit Equipment II
+Machinery & Equipment	General Equipment
+Real Estate	Real Estate Services
+Building Materials	Decoration Building Materials
+Non-ferrous Metals	Industrial Metals
+Real Estate	Real Estate Development
+Transportation	Rail & Highway
+Power Equipment	Grid Equipment
+Basic Chemicals	Chemical Products
+Pharmaceuticals & Biotechnology	Medical Devices
+Construction & Decoration	Decoration & Renovation II
+Machinery & Equipment	Construction Machinery
+Basic Chemicals	Plastics
+Power Equipment	Grid Equipment
+Pharmaceuticals & Biotechnology	Biological Products
+National Defense & Military Industry	Military Electronics II
+Coal	Coal Mining
+Light Industry Manufacturing	Cultural & Entertainment Products
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Social Services	Tourism & Scenic Areas
+Non-ferrous Metals	Energy Metals
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Basic Chemicals	Chemical Products
+Transportation	Shipping & Ports
+Social Services	Professional Services
+Electronics	Optics & Optoelectronics
+Light Industry Manufacturing	Home Furnishings
+Basic Chemicals	Chemical Products
+Non-ferrous Metals	Precious Metals
+Transportation	Rail & Highway
+Non-ferrous Metals	Industrial Metals
+Machinery & Equipment	General Equipment
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Oil & Petrochemicals	Oilfield Services Engineering
+Basic Chemicals	Chemical Products
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Basic Chemicals	Chemical Raw Materials
+Trade & Retail	General Retail
+Power Equipment	Grid Equipment
+Transportation	Rail & Highway
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Machinery & Equipment	General Equipment
+Transportation	Shipping & Ports
+Non-ferrous Metals	Precious Metals
+Household Appliances	Home Appliance Components II
+Agriculture, Forestry, Animal Husbandry & Fishery	Livestock & Aquaculture
+Light Industry Manufacturing	Packaging & Printing
+Household Appliances	Home Appliance Components II
+Oil & Petrochemicals	Oilfield Services Engineering
+Real Estate	Real Estate Development
+Power Equipment	Photovoltaic Equipment
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Household Appliances	Home Appliance Components II
+Construction & Decoration	Engineering Consulting Services II
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Coal	Coal Mining
+Non-ferrous Metals	Industrial Metals
+National Defense & Military Industry	Military Electronics II
+Building Materials	Cement
+Electronics	Optics & Optoelectronics
+Power Equipment	Grid Equipment
+Machinery & Equipment	General Equipment
+Agriculture, Forestry, Animal Husbandry & Fishery	Agricultural Product Processing
+Oil & Petrochemicals	Oil & Gas Exploration II
+Food & Beverages	Food Processing
+Power Equipment	Batteries
+Real Estate	Real Estate Development
+Automobiles	Auto Parts
+Transportation	Logistics
+Machinery & Equipment	General Equipment
+Pharmaceuticals & Biotechnology	Medical Devices
+Basic Chemicals	Plastics
+Electronics	Components
+Food & Beverages	Non-baijiu Alcoholic Beverages
+Machinery & Equipment	General Equipment
+Steel	Ordinary Steel
+Power Equipment	Grid Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Construction & Decoration	Infrastructure Construction
+Food & Beverages	Snack Foods
+Automobiles	Auto Parts
+Oil & Petrochemicals	Refining & Trading
+Power Equipment	Grid Equipment
+Food & Beverages	Non-baijiu Alcoholic Beverages
+Power Equipment	Grid Equipment
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Electronics	Components
+Real Estate	Real Estate Development
+Transportation	Shipping & Ports
+Construction & Decoration	Specialized Engineering
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+National Defense & Military Industry	Aviation Equipment II
+Trade & Retail	General Retail
+Real Estate	Real Estate Development
+Light Industry Manufacturing	Home Furnishings
+Pharmaceuticals & Biotechnology	Medical Services
+Basic Chemicals	Agrochemical Products
+Basic Chemicals	Agrochemical Products
+Basic Chemicals	Chemical Products
+Automobiles	Auto Parts
+Food & Beverages	Non-baijiu Alcoholic Beverages
+Transportation	Logistics
+Transportation	Aviation & Airports
+Steel	Steelmaking Raw Materials
+National Defense & Military Industry	Military Electronics II
+Automobiles	Auto Parts
+Transportation	Shipping & Ports
+Basic Chemicals	Chemical Products
+Machinery & Equipment	General Equipment
+Machinery & Equipment	Specialized Equipment
+Oil & Petrochemicals	Oilfield Services Engineering
+Transportation	Rail & Highway
+Transportation	Rail & Highway
+Automobiles	Auto Parts
+Power Equipment	Grid Equipment
+Power Equipment	Photovoltaic Equipment
+Machinery & Equipment	General Equipment
+Real Estate	Real Estate Services
+Real Estate	Real Estate Development
+Trade & Retail	General Retail
+Transportation	Rail & Highway
+Construction & Decoration	Infrastructure Construction
+Basic Chemicals	Plastics
+Electronics	Semiconductors
+Social Services	Tourism & Scenic Areas
+Electronics	Semiconductors
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Household Appliances	Home Appliance Components II
+Steel	Ordinary Steel
+Light Industry Manufacturing	Home Furnishings
+Food & Beverages	Baijiu II
+Automobiles	Auto Parts
+Electronics	Components
+Social Services	Education
+Trade & Retail	General Retail
+Trade & Retail	General Retail
+Electronics	Semiconductors
+National Defense & Military Industry	Aviation Equipment II
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Machinery & Equipment	Automation Equipment
+Automobiles	Auto Parts
+Trade & Retail	General Retail
+Basic Chemicals	Rubber
+Power Equipment	Grid Equipment
+Steel	Special Steel II
+Basic Chemicals	Chemical Products
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Machinery & Equipment	Construction Machinery
+Basic Chemicals	Chemical Products
+Transportation	Rail & Highway
+Social Services	Tourism & Scenic Areas
+Building Materials	Cement
+Machinery & Equipment	Specialized Equipment
+Automobiles	Automotive Services
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Light Industry Manufacturing	Papermaking
+Transportation	Rail & Highway
+Automobiles	Auto Parts
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Real Estate	Real Estate Development
+Automobiles	Auto Parts
+Automobiles	Auto Parts
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Construction & Decoration	Infrastructure Construction
+Steel	Steelmaking Raw Materials
+Agriculture, Forestry, Animal Husbandry & Fishery	Animal Feed
+Machinery & Equipment	Specialized Equipment
+Household Appliances	Home Appliance Components II
+Automobiles	Auto Parts
+Construction & Decoration	Decoration & Renovation II
+Agriculture, Forestry, Animal Husbandry & Fishery	Livestock & Aquaculture
+Basic Chemicals	Chemical Products
+Machinery & Equipment	General Equipment
+Social Services	Tourism & Scenic Areas
+Automobiles	Auto Parts
+Transportation	Aviation & Airports
+Power Equipment	Batteries
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Trade & Retail	General Retail
+Automobiles	Auto Parts
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Construction & Decoration	Infrastructure Construction
+Light Industry Manufacturing	Cultural & Entertainment Products
+Basic Chemicals	Chemical Raw Materials
+Power Equipment	Grid Equipment
+Pharmaceuticals & Biotechnology	Medical Services
+Steel	Special Steel II
+Electronics	Consumer Electronics
+Power Equipment	Grid Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Real Estate	Real Estate Development
+Real Estate	Real Estate Development
+Automobiles	Auto Parts
+Machinery & Equipment	General Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Basic Chemicals	Chemical Fiber
+Steel	Ordinary Steel
+Steel	Ordinary Steel
+Electronics	Consumer Electronics
+Household Appliances	Home Appliance Components II
+Trade & Retail	General Retail
+Basic Chemicals	Agrochemical Products
+Food & Beverages	Seasoning & Fermented Products II
+Electronics	Consumer Electronics
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Non-ferrous Metals	Industrial Metals
+Automobiles	Auto Parts
+Transportation	Logistics
+Transportation	Shipping & Ports
+Building Materials	Decoration Building Materials
+Power Equipment	Other Power Equipment II
+Electronics	Electronic Chemicals II
+Automobiles	Auto Parts
+Non-ferrous Metals	New Metal Materials
+Electronics	Optics & Optoelectronics
+Basic Chemicals	Rubber
+Coal	Coal Mining
+Automobiles	Passenger Vehicles
+Machinery & Equipment	General Equipment
+Machinery & Equipment	Specialized Equipment
+Power Equipment	Grid Equipment
+Basic Chemicals	Chemical Products
+Transportation	Rail & Highway
+Real Estate	Real Estate Development
+Real Estate	Real Estate Development
+Pharmaceuticals & Biotechnology	Medical Services
+Automobiles	Motorcycles & Others
+Electronics	Optics & Optoelectronics
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Transportation	Rail & Highway
+Food & Beverages	Snack Foods
+Basic Chemicals	Agrochemical Products
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Agriculture, Forestry, Animal Husbandry & Fishery	Agricultural Product Processing
+Power Equipment	Grid Equipment
+Automobiles	Auto Parts
+Steel	Ordinary Steel
+Machinery & Equipment	Construction Machinery
+Construction & Decoration	Engineering Consulting Services II
+Basic Chemicals	Chemical Products
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Machinery & Equipment	General Equipment
+Household Appliances	Home Appliance Components II
+Power Equipment	Photovoltaic Equipment
+Construction & Decoration	Decoration & Renovation II
+Transportation	Shipping & Ports
+Electronics	Electronic Chemicals II
+Light Industry Manufacturing	Home Furnishings
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Basic Chemicals	Chemical Products
+Automobiles	Auto Parts
+Real Estate	Real Estate Development
+Basic Chemicals	Chemical Raw Materials
+Electronics	Consumer Electronics
+Non-ferrous Metals	Minor Metals
+Basic Chemicals	Chemical Raw Materials
+Steel	Ordinary Steel
+Electronics	Semiconductors
+Machinery & Equipment	General Equipment
+Steel	Ordinary Steel
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Power Equipment	Batteries
+Light Industry Manufacturing	Packaging & Printing
+Automobiles	Auto Parts
+Automobiles	Automotive Services
+Coal	Coal Mining
+Building Materials	Glass & Fiberglass
+Non-ferrous Metals	Energy Metals
+Building Materials	Decoration Building Materials
+Basic Chemicals	Agrochemical Products
+Light Industry Manufacturing	Packaging & Printing
+Machinery & Equipment	Specialized Equipment
+Construction & Decoration	Infrastructure Construction
+Machinery & Equipment	General Equipment
+Power Equipment	Wind Power Equipment
+Construction & Decoration	Specialized Engineering
+Non-ferrous Metals	Energy Metals
+Coal	Coal Mining
+Light Industry Manufacturing	Home Furnishings
+Steel	Ordinary Steel
+Automobiles	Auto Parts
+Steel	Ordinary Steel
+Machinery & Equipment	General Equipment
+Automobiles	Passenger Vehicles
+Basic Chemicals	Chemical Products
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Transportation	Rail & Highway
+Basic Chemicals	Agrochemical Products
+Automobiles	Auto Parts
+Basic Chemicals	Chemical Raw Materials
+Basic Chemicals	Plastics
+Power Equipment	Batteries
+Power Equipment	Grid Equipment
+Automobiles	Auto Parts
+Real Estate	Real Estate Development
+Light Industry Manufacturing	Papermaking
+Building Materials	Decoration Building Materials
+Real Estate	Real Estate Development
+Power Equipment	Grid Equipment
+Oil & Petrochemicals	Oil & Gas Exploration II
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Power Equipment	Photovoltaic Equipment
+Non-ferrous Metals	Precious Metals
+Agriculture, Forestry, Animal Husbandry & Fishery	Agricultural Product Processing
+Electronics	Optics & Optoelectronics
+Basic Chemicals	Chemical Products
+Food & Beverages	Baijiu II
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Automobiles	Auto Parts
+Basic Chemicals	Agrochemical Products
+Basic Chemicals	Chemical Raw Materials
+Household Appliances	Home Appliance Components II
+Basic Chemicals	Plastics
+Trade & Retail	Trading II
+Automobiles	Auto Parts
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Construction & Decoration	Infrastructure Construction
+Electronics	Consumer Electronics
+Basic Chemicals	Agrochemical Products
+Coal	Coal Mining
+Power Equipment	Grid Equipment
+Electronics	Components
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Building Materials	Cement
+Electronics	Other Electronics II
+Power Equipment	Grid Equipment
+Automobiles	Auto Parts
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Transportation	Shipping & Ports
+Power Equipment	Other Power Equipment II
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Household Appliances	Home Appliance Components II
+Electronics	Consumer Electronics
+Pharmaceuticals & Biotechnology	Biological Products
+Building Materials	Glass & Fiberglass
+Real Estate	Real Estate Development
+Automobiles	Auto Parts
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Coal	Coal Mining
+Machinery & Equipment	Rail Transit Equipment II
+Basic Chemicals	Chemical Raw Materials
+Construction & Decoration	Infrastructure Construction
+Basic Chemicals	Chemical Products
+Electronics	Components
+Real Estate	Real Estate Services
+Machinery & Equipment	General Equipment
+Machinery & Equipment	Specialized Equipment
+Power Equipment	Grid Equipment
+National Defense & Military Industry	Aviation Equipment II
+Electronics	Optics & Optoelectronics
+Agriculture, Forestry, Animal Husbandry & Fishery	Agricultural Product Processing
+Real Estate	Real Estate Development
+Power Equipment	Wind Power Equipment
+Real Estate	Real Estate Development
+Transportation	Logistics
+Trade & Retail	General Retail
+Light Industry Manufacturing	Cultural & Entertainment Products
+Non-ferrous Metals	Precious Metals
+Power Equipment	Batteries
+Electronics	Consumer Electronics
+Real Estate	Real Estate Development
+Construction & Decoration	Specialized Engineering
+Electronics	Semiconductors
+Trade & Retail	General Retail
+Trade & Retail	General Retail
+Construction & Decoration	Decoration & Renovation II
+Machinery & Equipment	Specialized Equipment
+Transportation	Logistics
+Electronics	Optics & Optoelectronics
+Trade & Retail	General Retail
+Social Services	Tourism & Scenic Areas
+Building Materials	Cement
+Trade & Retail	General Retail
+Non-ferrous Metals	Industrial Metals
+Automobiles	Auto Parts
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Basic Chemicals	Non-metallic Materials II
+Coal	Coal Mining
+Agriculture, Forestry, Animal Husbandry & Fishery	Agricultural Product Processing
+Transportation	Logistics
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Construction & Decoration	Specialized Engineering
+Household Appliances	Home Appliance Components II
+Non-ferrous Metals	Industrial Metals
+Social Services	Tourism & Scenic Areas
+Power Equipment	Batteries
+Light Industry Manufacturing	Packaging & Printing
+Power Equipment	Grid Equipment
+Machinery & Equipment	Specialized Equipment
+Social Services	Tourism & Scenic Areas
+Light Industry Manufacturing	Home Furnishings
+Power Equipment	Grid Equipment
+Machinery & Equipment	Specialized Equipment
+Automobiles	Auto Parts
+Building Materials	Glass & Fiberglass
+Coal	Coke II
+Power Equipment	Grid Equipment
+Light Industry Manufacturing	Cultural & Entertainment Products
+Automobiles	Auto Parts
+Machinery & Equipment	General Equipment
+Machinery & Equipment	Specialized Equipment
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Machinery & Equipment	General Equipment
+Food & Beverages	Beverages & Dairy
+Household Appliances	Home Appliance Components II
+Automobiles	Auto Parts
+Power Equipment	Other Power Equipment II
+Electronics	Electronic Chemicals II
+Real Estate	Real Estate Development
+Building Materials	Glass & Fiberglass
+Power Equipment	Grid Equipment
+Basic Chemicals	Chemical Products
+Pharmaceuticals & Biotechnology	Biological Products
+Light Industry Manufacturing	Packaging & Printing
+Construction & Decoration	Decoration & Renovation II
+Power Equipment	Grid Equipment
+Agriculture, Forestry, Animal Husbandry & Fishery	Livestock & Aquaculture
+Machinery & Equipment	Specialized Equipment
+Machinery & Equipment	General Equipment
+Basic Chemicals	Agrochemical Products
+Power Equipment	Grid Equipment
+Machinery & Equipment	General Equipment
+Non-ferrous Metals	Industrial Metals
+Power Equipment	Grid Equipment
+Power Equipment	Batteries
+Power Equipment	Grid Equipment
+Power Equipment	Batteries
+Automobiles	Auto Parts
+Power Equipment	Grid Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Machinery & Equipment	General Equipment
+Building Materials	Glass & Fiberglass
+Electronics	Optics & Optoelectronics
+Construction & Decoration	Engineering Consulting Services II
+Pharmaceuticals & Biotechnology	Medical Services
+Construction & Decoration	Infrastructure Construction
+Oil & Petrochemicals	Oilfield Services Engineering
+Electronics	Optics & Optoelectronics
+Steel	Ordinary Steel
+Building Materials	Decoration Building Materials
+Food & Beverages	Beverages & Dairy
+Agriculture, Forestry, Animal Husbandry & Fishery	Animal Feed
+Basic Chemicals	Plastics
+Basic Chemicals	Chemical Products
+Real Estate	Real Estate Development
+Building Materials	Decoration Building Materials
+Basic Chemicals	Agrochemical Products
+Non-ferrous Metals	Industrial Metals
+Real Estate	Real Estate Development
+Construction & Decoration	Specialized Engineering
+Steel	Ordinary Steel
+Power Equipment	Grid Equipment
+Construction & Decoration	Housing Construction II
+Electronics	Consumer Electronics
+Agriculture, Forestry, Animal Husbandry & Fishery	Forestry II
+Automobiles	Passenger Vehicles
+Basic Chemicals	Agrochemical Products
+Non-ferrous Metals	Minor Metals
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Basic Chemicals	Rubber
+Pharmaceuticals & Biotechnology	Medical Devices
+Automobiles	Auto Parts
+Light Industry Manufacturing	Packaging & Printing
+Real Estate	Real Estate Development
+Non-ferrous Metals	Minor Metals
+Trade & Retail	General Retail
+Basic Chemicals	Agrochemical Products
+Oil & Petrochemicals	Oil & Gas Exploration II
+Automobiles	Auto Parts
+Machinery & Equipment	Specialized Equipment
+Real Estate	Real Estate Development
+Building Materials	Glass & Fiberglass
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Basic Chemicals	Rubber
+Coal	Coal Mining
+Non-ferrous Metals	New Metal Materials
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Electronics	Electronic Chemicals II
+Non-ferrous Metals	Minor Metals
+Pharmaceuticals & Biotechnology	Medical Devices
+Basic Chemicals	Chemical Products
+Agriculture, Forestry, Animal Husbandry & Fishery	Fishery
+Power Equipment	Photovoltaic Equipment
+Construction & Decoration	Infrastructure Construction
+Steel	Ordinary Steel
+Power Equipment	Grid Equipment
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Basic Chemicals	Chemical Products
+Electronics	Optics & Optoelectronics
+Basic Chemicals	Chemical Products
+Household Appliances	Home Appliance Components II
+Non-ferrous Metals	Precious Metals
+Basic Chemicals	Agrochemical Products
+Automobiles	Auto Parts
+Agriculture, Forestry, Animal Husbandry & Fishery	Forestry II
+Construction & Decoration	Infrastructure Construction
+Automobiles	Auto Parts
+Power Equipment	Grid Equipment
+Power Equipment	Batteries
+Basic Chemicals	Chemical Raw Materials
+Power Equipment	Grid Equipment
+Oil & Petrochemicals	Refining & Trading
+Machinery & Equipment	General Equipment
+Electronics	Optics & Optoelectronics
+Coal	Coal Mining
+Real Estate	Real Estate Development
+Non-ferrous Metals	Precious Metals
+Beauty & Personal Care	Cosmetics
+Non-ferrous Metals	New Metal Materials
+Non-ferrous Metals	Industrial Metals
+Construction & Decoration	Housing Construction II
+Electronics	Semiconductors
+Food & Beverages	Beverages & Dairy
+Beauty & Personal Care	Cosmetics
+Non-ferrous Metals	Minor Metals
+Electronics	Optics & Optoelectronics
+Machinery & Equipment	General Equipment
+Pharmaceuticals & Biotechnology	Medical Services
+Agriculture, Forestry, Animal Husbandry & Fishery	Animal Feed
+Automobiles	Commercial Vehicles
+Coal	Coke II
+Building Materials	Decoration Building Materials
+Electronics	Other Electronics II
+Real Estate	Real Estate Development
+Machinery & Equipment	Specialized Equipment
+Basic Chemicals	Chemical Products
+Basic Chemicals	Chemical Raw Materials
+Machinery & Equipment	Specialized Equipment
+Transportation	Logistics
+Machinery & Equipment	General Equipment
+Light Industry Manufacturing	Packaging & Printing
+Transportation	Rail & Highway
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Pharmaceuticals & Biotechnology	Medical Services
+Electronics	Consumer Electronics
+Oil & Petrochemicals	Oilfield Services Engineering
+Construction & Decoration	Engineering Consulting Services II
+Power Equipment	Grid Equipment
+Automobiles	Auto Parts
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Basic Chemicals	Agrochemical Products
+Food & Beverages	Snack Foods
+National Defense & Military Industry	Aviation Equipment II
+Automobiles	Passenger Vehicles
+Electronics	Consumer Electronics
+Basic Chemicals	Plastics
+Building Materials	Glass & Fiberglass
+Basic Chemicals	Chemical Products
+Real Estate	Real Estate Development
+Machinery & Equipment	General Equipment
+Beauty & Personal Care	Cosmetics
+Automobiles	Auto Parts
+Electronics	Semiconductors
+Machinery & Equipment	Specialized Equipment
+Non-ferrous Metals	Industrial Metals
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Construction & Decoration	Housing Construction II
+Power Equipment	Photovoltaic Equipment
+Coal	Coal Mining
+Construction & Decoration	Decoration & Renovation II
+Steel	Steelmaking Raw Materials
+Non-ferrous Metals	Precious Metals
+Food & Beverages	Snack Foods
+Power Equipment	Batteries
+Basic Chemicals	Plastics
+Electronics	Semiconductors
+Real Estate	Real Estate Development
+Electronics	Semiconductors
+Machinery & Equipment	General Equipment
+Non-ferrous Metals	Energy Metals
+National Defense & Military Industry	Aviation Equipment II
+Social Services	Tourism & Scenic Areas
+Non-ferrous Metals	Industrial Metals
+Steel	Ordinary Steel
+Automobiles	Auto Parts
+Non-ferrous Metals	Minor Metals
+Construction & Decoration	Infrastructure Construction
+Automobiles	Auto Parts
+Building Materials	Decoration Building Materials
+Trade & Retail	General Retail
+Machinery & Equipment	Specialized Equipment
+Power Equipment	Grid Equipment
+Machinery & Equipment	Construction Machinery
+Household Appliances	Small Home Appliances
+Non-ferrous Metals	Minor Metals
+Construction & Decoration	Engineering Consulting Services II
+Electronics	Electronic Chemicals II
+Basic Chemicals	Chemical Raw Materials
+Real Estate	Real Estate Development
+Pharmaceuticals & Biotechnology	Medical Devices
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Construction & Decoration	Decoration & Renovation II
+Electronics	Consumer Electronics
+Pharmaceuticals & Biotechnology	Medical Services
+Electronics	Optics & Optoelectronics
+Electronics	Consumer Electronics
+Real Estate	Real Estate Development
+Power Equipment	Wind Power Equipment
+Machinery & Equipment	General Equipment
+Real Estate	Real Estate Development
+Power Equipment	Batteries
+Machinery & Equipment	Specialized Equipment
+Power Equipment	Grid Equipment
+Coal	Coke II
+Real Estate	Real Estate Development
+Power Equipment	Batteries
+Automobiles	Auto Parts
+Electronics	Semiconductors
+Trade & Retail	General Retail
+Electronics	Consumer Electronics
+Transportation	Aviation & Airports
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Light Industry Manufacturing	Home Furnishings
+Food & Beverages	Snack Foods
+Agriculture, Forestry, Animal Husbandry & Fishery	Integrated Agriculture II
+Power Equipment	Wind Power Equipment
+Non-ferrous Metals	New Metal Materials
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Power Equipment	Batteries
+Transportation	Rail & Highway
+Agriculture, Forestry, Animal Husbandry & Fishery	Animal Feed
+Automobiles	Auto Parts
+Machinery & Equipment	General Equipment
+Basic Chemicals	Chemical Products
+Basic Chemicals	Agrochemical Products
+Electronics	Optics & Optoelectronics
+Basic Chemicals	Agrochemical Products
+Real Estate	Real Estate Services
+Building Materials	Decoration Building Materials
+Machinery & Equipment	General Equipment
+Automobiles	Auto Parts
+Light Industry Manufacturing	Papermaking
+Electronics	Electronic Chemicals II
+Electronics	Consumer Electronics
+Transportation	Shipping & Ports
+Basic Chemicals	Plastics
+Electronics	Optics & Optoelectronics
+Basic Chemicals	Chemical Products
+Household Appliances	Home Appliance Components II
+Trade & Retail	General Retail
+Automobiles	Auto Parts
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Basic Chemicals	Chemical Products
+Machinery & Equipment	General Equipment
+Electronics	Consumer Electronics
+Transportation	Rail & Highway
+Basic Chemicals	Chemical Products
+Electronics	Other Electronics II
+Electronics	Consumer Electronics
+Building Materials	Glass & Fiberglass
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Machinery & Equipment	Specialized Equipment
+Basic Chemicals	Chemical Products
+Light Industry Manufacturing	Home Furnishings
+Coal	Coal Mining
+Power Equipment	Batteries
+Trade & Retail	General Retail
+Transportation	Shipping & Ports
+Building Materials	Glass & Fiberglass
+Real Estate	Real Estate Development
+Trade & Retail	General Retail
+Real Estate	Real Estate Services
+Transportation	Logistics
+Basic Chemicals	Rubber
+Power Equipment	Grid Equipment
+Non-ferrous Metals	Industrial Metals
+Power Equipment	Grid Equipment
+Transportation	Logistics
+Household Appliances	Home Appliance Components II
+Pharmaceuticals & Biotechnology	Medical Services
+Pharmaceuticals & Biotechnology	Medical Devices
+Building Materials	Cement
+Power Equipment	Grid Equipment
+Transportation	Rail & Highway
+Building Materials	Decoration Building Materials
+Construction & Decoration	Decoration & Renovation II
+Construction & Decoration	Housing Construction II
+Power Equipment	Batteries
+Food & Beverages	Baijiu II
+Power Equipment	Grid Equipment
+Construction & Decoration	Infrastructure Construction
+Automobiles	Auto Parts
+Machinery & Equipment	Construction Machinery
+Building Materials	Decoration Building Materials
+Machinery & Equipment	General Equipment
+Electronics	Consumer Electronics
+Power Equipment	Batteries
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Basic Chemicals	Plastics
+Transportation	Aviation & Airports
+Food & Beverages	Food Processing
+Basic Chemicals	Agrochemical Products
+Real Estate	Real Estate Development
+National Defense & Military Industry	Aviation Equipment II
+Household Appliances	Home Appliance Components II
+Electronics	Components
+Machinery & Equipment	Automation Equipment
+Basic Chemicals	Chemical Products
+Automobiles	Auto Parts
+Machinery & Equipment	Specialized Equipment
+Power Equipment	Photovoltaic Equipment
+Machinery & Equipment	Specialized Equipment
+Electronics	Optics & Optoelectronics
+Automobiles	Auto Parts
+Machinery & Equipment	General Equipment
+Beauty & Personal Care	Cosmetics
+Automobiles	Auto Parts
+Building Materials	Decoration Building Materials
+Coal	Coal Mining
+Household Appliances	Consumer Electronics (TV & Audio)
+Electronics	Components
+Real Estate	Real Estate Development
+Real Estate	Real Estate Development
+Pharmaceuticals & Biotechnology	Medical Devices
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Basic Chemicals	Chemical Products
+Machinery & Equipment	General Equipment
+Electronics	Consumer Electronics
+Automobiles	Auto Parts
+Automobiles	Auto Parts
+Food & Beverages	Snack Foods
+Automobiles	Auto Parts
+Basic Chemicals	Chemical Raw Materials
+Machinery & Equipment	General Equipment
+Automobiles	Auto Parts
+Electronics	Semiconductors
+Power Equipment	Photovoltaic Equipment
+Pharmaceuticals & Biotechnology	Medical Devices
+Construction & Decoration	Infrastructure Construction
+Machinery & Equipment	General Equipment
+Machinery & Equipment	General Equipment
+Basic Chemicals	Chemical Products
+Oil & Petrochemicals	Refining & Trading
+Electronics	Consumer Electronics
+Construction & Decoration	Specialized Engineering
+Oil & Petrochemicals	Refining & Trading
+Automobiles	Passenger Vehicles
+Power Equipment	Grid Equipment
+Transportation	Rail & Highway
+Coal	Coal Mining
+Power Equipment	Batteries
+Construction & Decoration	Engineering Consulting Services II
+Construction & Decoration	Infrastructure Construction
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Construction & Decoration	Infrastructure Construction
+Construction & Decoration	Housing Construction II
+Pharmaceuticals & Biotechnology	Medical Devices
+Automobiles	Auto Parts
+Electronics	Components
+Automobiles	Auto Parts
+Electronics	Components
+Non-ferrous Metals	New Metal Materials
+Transportation	Rail & Highway
+Basic Chemicals	Plastics
+Real Estate	Real Estate Development
+Machinery & Equipment	General Equipment
+Automobiles	Auto Parts
+Non-ferrous Metals	Industrial Metals
+Machinery & Equipment	Specialized Equipment
+Basic Chemicals	Agrochemical Products
+Machinery & Equipment	Specialized Equipment
+Building Materials	Cement
+Basic Chemicals	Plastics
+Basic Chemicals	Agrochemical Products
+Building Materials	Cement
+Construction & Decoration	Housing Construction II
+Beauty & Personal Care	Cosmetics
+Machinery & Equipment	Specialized Equipment
+Coal	Coal Mining
+National Defense & Military Industry	Military Electronics II
+Pharmaceuticals & Biotechnology	Medical Devices
+Power Equipment	Grid Equipment
+Construction & Decoration	Infrastructure Construction
+Coal	Coke II
+Electronics	Optics & Optoelectronics
+Basic Chemicals	Chemical Raw Materials
+Construction & Decoration	Housing Construction II
+Trade & Retail	General Retail
+Building Materials	Decoration Building Materials
+Machinery & Equipment	General Equipment
+Electronics	Consumer Electronics
+Automobiles	Auto Parts
+Steel	Steelmaking Raw Materials
+Household Appliances	Home Appliance Components II
+Trade & Retail	General Retail
+Transportation	Shipping & Ports
+Automobiles	Motorcycles & Others
+Oil & Petrochemicals	Oilfield Services Engineering
+Power Equipment	Grid Equipment
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Machinery & Equipment	General Equipment
+Trade & Retail	General Retail
+Power Equipment	Wind Power Equipment
+Household Appliances	Home Appliance Components II
+Social Services	Education
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Building Materials	Decoration Building Materials
+Basic Chemicals	Chemical Raw Materials
+Power Equipment	Grid Equipment
+Social Services	Tourism & Scenic Areas
+Real Estate	Real Estate Development
+Electronics	Optics & Optoelectronics
+Real Estate	Real Estate Development
+Pharmaceuticals & Biotechnology	Medical Devices
+Oil & Petrochemicals	Oilfield Services Engineering
+Basic Chemicals	Plastics
+Real Estate	Real Estate Development
+Basic Chemicals	Chemical Raw Materials
+Pharmaceuticals & Biotechnology	Medical Devices
+Transportation	Rail & Highway
+Non-ferrous Metals	Industrial Metals
+Oil & Petrochemicals	Oil & Gas Exploration II
+Real Estate	Real Estate Development
+Automobiles	Auto Parts
+Building Materials	Decoration Building Materials
+Basic Chemicals	Rubber
+Basic Chemicals	Chemical Fiber
+Household Appliances	Consumer Electronics (TV & Audio)
+Machinery & Equipment	General Equipment
+Machinery & Equipment	Construction Machinery
+Automobiles	Auto Parts
+Automobiles	Auto Parts
+Machinery & Equipment	General Equipment
+Agriculture, Forestry, Animal Husbandry & Fishery	Animal Feed
+Building Materials	Decoration Building Materials
+Building Materials	Cement
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Trade & Retail	General Retail
+Basic Chemicals	Chemical Products
+Machinery & Equipment	Specialized Equipment
+Food & Beverages	Non-baijiu Alcoholic Beverages
+Steel	Ordinary Steel
+Power Equipment	Grid Equipment
+Basic Chemicals	Plastics
+Electronics	Components
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Light Industry Manufacturing	Packaging & Printing
+Electronics	Semiconductors
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Light Industry Manufacturing	Home Furnishings
+Food & Beverages	Non-baijiu Alcoholic Beverages
+Non-ferrous Metals	Industrial Metals
+Real Estate	Real Estate Development
+Machinery & Equipment	General Equipment
+Electronics	Semiconductors
+Electronics	Components
+Machinery & Equipment	Specialized Equipment
+Electronics	Optics & Optoelectronics
+Machinery & Equipment	General Equipment
+Power Equipment	Grid Equipment
+Oil & Petrochemicals	Oilfield Services Engineering
+Machinery & Equipment	Automation Equipment
+Trade & Retail	General Retail
+Non-ferrous Metals	Industrial Metals
+Light Industry Manufacturing	Packaging & Printing
+Real Estate	Real Estate Development
+Basic Chemicals	Chemical Fiber
+Building Materials	Decoration Building Materials
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Machinery & Equipment	Automation Equipment
+Social Services	Tourism & Scenic Areas
+Automobiles	Auto Parts
+Electronics	Optics & Optoelectronics
+Basic Chemicals	Plastics
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Electronics	Semiconductors
+Basic Chemicals	Chemical Raw Materials
+Social Services	Education
+Automobiles	Auto Parts
+Pharmaceuticals & Biotechnology	Medical Services
+Transportation	Logistics
+Basic Chemicals	Chemical Products
+Light Industry Manufacturing	Papermaking
+Basic Chemicals	Agrochemical Products
+Basic Chemicals	Chemical Products
+Power Equipment	Grid Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Basic Chemicals	Chemical Products
+Social Services	Education
+Basic Chemicals	Plastics
+Light Industry Manufacturing	Home Furnishings
+Coal	Coke II
+Food & Beverages	Food Processing
+Real Estate	Real Estate Development
+Steel	Steelmaking Raw Materials
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Basic Chemicals	Plastics
+Non-ferrous Metals	Minor Metals
+Steel	Ordinary Steel
+Machinery & Equipment	General Equipment
+Transportation	Aviation & Airports
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Automobiles	Auto Parts
+Power Equipment	Wind Power Equipment
+Basic Chemicals	Agrochemical Products
+Machinery & Equipment	Specialized Equipment
+Electronics	Components
+Real Estate	Real Estate Development
+Basic Chemicals	Plastics
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Automobiles	Auto Parts
+Automobiles	Auto Parts
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Automobiles	Auto Parts
+Automobiles	Auto Parts
+Real Estate	Real Estate Development
+Coal	Coke II
+Steel	Ordinary Steel
+Machinery & Equipment	Construction Machinery
+Construction & Decoration	Infrastructure Construction
+Non-ferrous Metals	Precious Metals
+Social Services	Tourism & Scenic Areas
+Household Appliances	Small Home Appliances
+Machinery & Equipment	Specialized Equipment
+Transportation	Aviation & Airports
+Automobiles	Auto Parts
+Automobiles	Auto Parts
+Basic Chemicals	Plastics
+Automobiles	Auto Parts
+Real Estate	Real Estate Development
+Electronics	Optics & Optoelectronics
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Food & Beverages	Beverages & Dairy
+Steel	Ordinary Steel
+Pharmaceuticals & Biotechnology	Biological Products
+Machinery & Equipment	General Equipment
+Automobiles	Auto Parts
+Basic Chemicals	Plastics
+Construction & Decoration	Specialized Engineering
+Basic Chemicals	Chemical Raw Materials
+Automobiles	Auto Parts
+Machinery & Equipment	General Equipment
+Electronics	Electronic Chemicals II
+Basic Chemicals	Chemical Raw Materials
+Trade & Retail	General Retail
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Machinery & Equipment	General Equipment
+Basic Chemicals	Rubber
+Building Materials	Decoration Building Materials
+Machinery & Equipment	Automation Equipment
+Machinery & Equipment	Specialized Equipment
+Basic Chemicals	Chemical Products
+Non-ferrous Metals	Industrial Metals
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Construction & Decoration	Housing Construction II
+Automobiles	Auto Parts
+Building Materials	Cement
+Construction & Decoration	Decoration & Renovation II
+Construction & Decoration	Infrastructure Construction
+Food & Beverages	Beverages & Dairy
+Non-ferrous Metals	New Metal Materials
+Household Appliances	Small Home Appliances
+Basic Chemicals	Rubber
+Machinery & Equipment	General Equipment
+National Defense & Military Industry	Military Electronics II
+Trade & Retail	General Retail
+Basic Chemicals	Agrochemical Products
+Construction & Decoration	Housing Construction II
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Basic Chemicals	Plastics
+Power Equipment	Photovoltaic Equipment
+Non-ferrous Metals	Industrial Metals
+Food & Beverages	Snack Foods
+Building Materials	Decoration Building Materials
+Machinery & Equipment	Automation Equipment
+Household Appliances	Major Home Appliances
+Non-ferrous Metals	New Metal Materials
+Construction & Decoration	Engineering Consulting Services II
+Household Appliances	Home Appliance Components II
+Transportation	Shipping & Ports
+Pharmaceuticals & Biotechnology	Biological Products
+Pharmaceuticals & Biotechnology	Medical Devices
+Steel	Steelmaking Raw Materials
+Basic Chemicals	Rubber
+Electronics	Electronic Chemicals II
+Social Services	Tourism & Scenic Areas
+Basic Chemicals	Chemical Raw Materials
+Transportation	Rail & Highway
+Pharmaceuticals & Biotechnology	Medical Devices
+Pharmaceuticals & Biotechnology	Medical Devices
+Electronics	Optics & Optoelectronics
+Transportation	Rail & Highway
+Electronics	Optics & Optoelectronics
+Agriculture, Forestry, Animal Husbandry & Fishery	Agricultural Product Processing
+Machinery & Equipment	General Equipment
+Power Equipment	Grid Equipment
+Steel	Special Steel II
+Non-ferrous Metals	Minor Metals
+Coal	Coal Mining
+Construction & Decoration	Infrastructure Construction
+Building Materials	Cement
+Machinery & Equipment	General Equipment
+Real Estate	Real Estate Development
+Beauty & Personal Care	Cosmetics
+Real Estate	Real Estate Development
+Household Appliances	Home Appliance Components II
+Non-ferrous Metals	Energy Metals
+Non-ferrous Metals	Minor Metals
+National Defense & Military Industry	Military Electronics II
+Trade & Retail	General Retail
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Power Equipment	Grid Equipment
+Power Equipment	Grid Equipment
+Basic Chemicals	Chemical Raw Materials
+Coal	Coal Mining
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Transportation	Rail & Highway
+Machinery & Equipment	Automation Equipment
+Basic Chemicals	Rubber
+Electronics	Semiconductors
+Automobiles	Auto Parts
+Basic Chemicals	Chemical Products
+Power Equipment	Batteries
+Basic Chemicals	Chemical Products
+Steel	Ordinary Steel
+Machinery & Equipment	General Equipment
+Electronics	Semiconductors
+Construction & Decoration	Specialized Engineering
+Electronics	Optics & Optoelectronics
+Construction & Decoration	Decoration & Renovation II
+Electronics	Other Electronics II
+Beauty & Personal Care	Personal Care Products
+Building Materials	Cement
+Transportation	Rail & Highway
+Electronics	Electronic Chemicals II
+Power Equipment	Photovoltaic Equipment
+Construction & Decoration	Decoration & Renovation II
+Pharmaceuticals & Biotechnology	Biological Products
+Construction & Decoration	Decoration & Renovation II
+Pharmaceuticals & Biotechnology	Medical Services
+Power Equipment	Grid Equipment
+National Defense & Military Industry	Military Electronics II
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Power Equipment	Photovoltaic Equipment
+Household Appliances	Major Home Appliances
+Basic Chemicals	Chemical Raw Materials
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Machinery & Equipment	Automation Equipment
+Social Services	Tourism & Scenic Areas
+Coal	Coal Mining
+Power Equipment	Batteries
+Social Services	Tourism & Scenic Areas
+Construction & Decoration	Infrastructure Construction
+Basic Chemicals	Agrochemical Products
+Non-ferrous Metals	Industrial Metals
+Non-ferrous Metals	Industrial Metals
+Transportation	Logistics
+Machinery & Equipment	General Equipment
+Power Equipment	Grid Equipment
+Transportation	Rail & Highway
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Power Equipment	Batteries
+Household Appliances	Small Home Appliances
+Basic Chemicals	Chemical Products
+Transportation	Logistics
+Basic Chemicals	Agrochemical Products
+Household Appliances	Home Appliance Components II
+Automobiles	Auto Parts
+Pharmaceuticals & Biotechnology	Medical Services
+Real Estate	Real Estate Development
+Construction & Decoration	Specialized Engineering
+Building Materials	Decoration Building Materials
+Basic Chemicals	Chemical Products
+Real Estate	Real Estate Development
+Basic Chemicals	Chemical Fiber
+Real Estate	Real Estate Development
+Transportation	Rail & Highway
+Power Equipment	Batteries
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Light Industry Manufacturing	Packaging & Printing
+Building Materials	Decoration Building Materials
+Basic Chemicals	Chemical Raw Materials
+Electronics	Electronic Chemicals II
+Real Estate	Real Estate Services
+National Defense & Military Industry	Military Electronics II
+Food & Beverages	Snack Foods
+Light Industry Manufacturing	Home Furnishings
+Steel	Ordinary Steel
+Transportation	Aviation & Airports
+Real Estate	Real Estate Development
+Power Equipment	Photovoltaic Equipment
+Transportation	Logistics
+Machinery & Equipment	General Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Building Materials	Cement
+Power Equipment	Other Power Equipment II
+Agriculture, Forestry, Animal Husbandry & Fishery	Forestry II
+Power Equipment	Photovoltaic Equipment
+Electronics	Consumer Electronics
+Automobiles	Auto Parts
+Real Estate	Real Estate Development
+Real Estate	Real Estate Development
+Machinery & Equipment	General Equipment
+Oil & Petrochemicals	Oilfield Services Engineering
+Light Industry Manufacturing	Packaging & Printing
+Non-ferrous Metals	Precious Metals
+Real Estate	Real Estate Development
+Real Estate	Real Estate Development
+Automobiles	Auto Parts
+Construction & Decoration	Engineering Consulting Services II
+Beauty & Personal Care	Cosmetics
+Transportation	Shipping & Ports
+Basic Chemicals	Plastics
+Power Equipment	Batteries
+Basic Chemicals	Agrochemical Products
+Machinery & Equipment	Rail Transit Equipment II
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Machinery & Equipment	Specialized Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Construction & Decoration	Decoration & Renovation II
+Machinery & Equipment	General Equipment
+Transportation	Shipping & Ports
+Building Materials	Cement
+Oil & Petrochemicals	Oil & Gas Exploration II
+Machinery & Equipment	General Equipment
+Machinery & Equipment	General Equipment
+Basic Chemicals	Plastics
+Non-ferrous Metals	New Metal Materials
+Transportation	Rail & Highway
+Real Estate	Real Estate Development
+Construction & Decoration	Infrastructure Construction
+Building Materials	Cement
+Machinery & Equipment	General Equipment
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Non-ferrous Metals	Precious Metals
+Machinery & Equipment	General Equipment
+Construction & Decoration	Decoration & Renovation II
+Building Materials	Decoration Building Materials
+Non-ferrous Metals	Precious Metals
+Oil & Petrochemicals	Refining & Trading
+Coal	Coal Mining
+Machinery & Equipment	General Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Transportation	Rail & Highway
+Machinery & Equipment	Specialized Equipment
+Transportation	Rail & Highway
+Real Estate	Real Estate Development
+Building Materials	Glass & Fiberglass
+Electronics	Semiconductors
+Automobiles	Auto Parts
+Building Materials	Decoration Building Materials
+Real Estate	Real Estate Development
+Basic Chemicals	Chemical Raw Materials
+Construction & Decoration	Decoration & Renovation II
+Electronics	Components
+Electronics	Optics & Optoelectronics
+Coal	Coal Mining
+Automobiles	Auto Parts
+Building Materials	Cement
+Real Estate	Real Estate Development
+Transportation	Rail & Highway
+Transportation	Logistics
+Transportation	Rail & Highway
+Agriculture, Forestry, Animal Husbandry & Fishery	Livestock & Aquaculture
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Power Equipment	Grid Equipment
+Real Estate	Real Estate Services
+Electronics	Optics & Optoelectronics
+Machinery & Equipment	Construction Machinery
+Pharmaceuticals & Biotechnology	Medical Devices
+Agriculture, Forestry, Animal Husbandry & Fishery	Integrated Agriculture II
+Social Services	Education
+Non-ferrous Metals	Minor Metals
+Steel	Ordinary Steel
+Beauty & Personal Care	Cosmetics
+Basic Chemicals	Chemical Raw Materials
+Power Equipment	Photovoltaic Equipment
+Machinery & Equipment	Specialized Equipment
+Real Estate	Real Estate Development
+Pharmaceuticals & Biotechnology	Medical Devices
+Household Appliances	Home Appliance Components II
+Machinery & Equipment	Specialized Equipment
+Basic Chemicals	Chemical Products
+Transportation	Logistics
+Electronics	Components
+Transportation	Logistics
+Machinery & Equipment	Specialized Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Building Materials	Decoration Building Materials
+Pharmaceuticals & Biotechnology	Medical Devices
+Real Estate	Real Estate Development
+Real Estate	Real Estate Development
+Non-ferrous Metals	Precious Metals
+Machinery & Equipment	Specialized Equipment
+Household Appliances	Major Home Appliances
+Real Estate	Real Estate Development
+Real Estate	Real Estate Development
+Real Estate	Real Estate Development
+Power Equipment	Grid Equipment
+Basic Chemicals	Chemical Products
+Pharmaceuticals & Biotechnology	Medical Services
+Household Appliances	Small Home Appliances
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Real Estate	Real Estate Development
+Non-ferrous Metals	Minor Metals
+Real Estate	Real Estate Development
+Basic Chemicals	Chemical Fiber
+Real Estate	Real Estate Development
+Building Materials	Glass & Fiberglass
+Non-ferrous Metals	Industrial Metals
+Transportation	Shipping & Ports
+Automobiles	Automotive Services
+Agriculture, Forestry, Animal Husbandry & Fishery	Animal Feed
+Basic Chemicals	Agrochemical Products
+Transportation	Rail & Highway
+Real Estate	Real Estate Development
+Automobiles	Auto Parts
+Basic Chemicals	Plastics
+Automobiles	Auto Parts
+Automobiles	Auto Parts
+Steel	Ordinary Steel
+Non-ferrous Metals	Minor Metals
+Power Equipment	Batteries
+Power Equipment	Batteries
+Social Services	Professional Services
+Construction & Decoration	Engineering Consulting Services II
+Coal	Coal Mining
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Machinery & Equipment	Automation Equipment
+Power Equipment	Grid Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Automobiles	Auto Parts
+Construction & Decoration	Housing Construction II
+Power Equipment	Other Power Equipment II
+Real Estate	Real Estate Development
+Transportation	Rail & Highway
+Automobiles	Auto Parts
+Basic Chemicals	Chemical Products
+Agriculture, Forestry, Animal Husbandry & Fishery	Animal Feed
+Machinery & Equipment	General Equipment
+National Defense & Military Industry	Military Electronics II
+Steel	Ordinary Steel
+Real Estate	Real Estate Development
+Coal	Coal Mining
+Basic Chemicals	Chemical Raw Materials
+National Defense & Military Industry	Military Electronics II
+Basic Chemicals	Plastics
+Machinery & Equipment	General Equipment
+Light Industry Manufacturing	Home Furnishings
+Light Industry Manufacturing	Packaging & Printing
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Food & Beverages	Snack Foods
+Automobiles	Auto Parts
+Light Industry Manufacturing	Cultural & Entertainment Products
+Non-ferrous Metals	Industrial Metals
+Trade & Retail	General Retail
+Power Equipment	Wind Power Equipment
+Pharmaceuticals & Biotechnology	Biological Products
+Electronics	Components
+Transportation	Shipping & Ports
+Trade & Retail	Trading II
+Non-ferrous Metals	Industrial Metals
+Light Industry Manufacturing	Home Furnishings
+Basic Chemicals	Rubber
+Food & Beverages	Snack Foods
+Electronics	Consumer Electronics
+Machinery & Equipment	Specialized Equipment
+Non-ferrous Metals	Minor Metals
+Power Equipment	Photovoltaic Equipment
+Electronics	Optics & Optoelectronics
+Basic Chemicals	Chemical Raw Materials
+Machinery & Equipment	Automation Equipment
+Power Equipment	Batteries
+Electronics	Consumer Electronics
+Automobiles	Motorcycles & Others
+Real Estate	Real Estate Development
+Basic Chemicals	Chemical Raw Materials
+Non-ferrous Metals	Industrial Metals
+Food & Beverages	Food Processing
+Automobiles	Auto Parts
+Automobiles	Auto Parts
+Household Appliances	Major Home Appliances
+Trade & Retail	General Retail
+Household Appliances	Home Appliance Components II
+Machinery & Equipment	Rail Transit Equipment II
+Oil & Petrochemicals	Oil & Gas Exploration II
+Coal	Coal Mining
+Machinery & Equipment	Specialized Equipment
+Automobiles	Auto Parts
+Power Equipment	Batteries
+Light Industry Manufacturing	Home Furnishings
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Basic Chemicals	Chemical Raw Materials
+Real Estate	Real Estate Development
+Electronics	Optics & Optoelectronics
+Basic Chemicals	Chemical Raw Materials
+Construction & Decoration	Specialized Engineering
+Trade & Retail	General Retail
+Basic Chemicals	Chemical Raw Materials
+Construction & Decoration	Specialized Engineering
+Power Equipment	Grid Equipment
+Beauty & Personal Care	Cosmetics
+Agriculture, Forestry, Animal Husbandry & Fishery	Fishery
+Power Equipment	Wind Power Equipment
+Agriculture, Forestry, Animal Husbandry & Fishery	Livestock & Aquaculture
+Trade & Retail	General Retail
+Machinery & Equipment	Specialized Equipment
+Real Estate	Real Estate Development
+Non-ferrous Metals	Energy Metals
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Electronics	Components
+Steel	Steelmaking Raw Materials
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Machinery & Equipment	General Equipment
+Non-ferrous Metals	Minor Metals
+Basic Chemicals	Rubber
+Agriculture, Forestry, Animal Husbandry & Fishery	Agricultural Product Processing
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Basic Chemicals	Chemical Products
+Machinery & Equipment	Construction Machinery
+Real Estate	Real Estate Development
+Transportation	Logistics
+Power Equipment	Photovoltaic Equipment
+Transportation	Shipping & Ports
+Electronics	Optics & Optoelectronics
+Transportation	Rail & Highway
+National Defense & Military Industry	Aerospace Equipment II
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Real Estate	Real Estate Development
+Pharmaceuticals & Biotechnology	Medical Services
+Transportation	Logistics
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Electronics	Optics & Optoelectronics
+Automobiles	Auto Parts
+Coal	Coal Mining
+Household Appliances	Home Appliance Components II
+Non-ferrous Metals	Industrial Metals
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Construction & Decoration	Housing Construction II
+Steel	Ordinary Steel
+Trade & Retail	Trading II
+Transportation	Logistics
+Power Equipment	Other Power Equipment II
+Power Equipment	Grid Equipment
+Coal	Coke II
+Non-ferrous Metals	Energy Metals
+Automobiles	Auto Parts
+Automobiles	Passenger Vehicles
+Power Equipment	Grid Equipment
+Construction & Decoration	Decoration & Renovation II
+Transportation	Rail & Highway
+Machinery & Equipment	Specialized Equipment
+Non-ferrous Metals	Industrial Metals
+Non-ferrous Metals	Industrial Metals
+Real Estate	Real Estate Development
+Electronics	Semiconductors
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Agriculture, Forestry, Animal Husbandry & Fishery	Agricultural Product Processing
+Food & Beverages	Non-baijiu Alcoholic Beverages
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Oil & Petrochemicals	Refining & Trading
+Automobiles	Passenger Vehicles
+Automobiles	Auto Parts
+Automobiles	Auto Parts
+Food & Beverages	Food Processing
+Coal	Coke II
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Trade & Retail	Trading II
+Construction & Decoration	Engineering Consulting Services II
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Basic Chemicals	Rubber
+Light Industry Manufacturing	Papermaking
+National Defense & Military Industry	Aerospace Equipment II
+Pharmaceuticals & Biotechnology	Medical Services
+Power Equipment	Photovoltaic Equipment
+Transportation	Rail & Highway
+Oil & Petrochemicals	Oilfield Services Engineering
+Oil & Petrochemicals	Oilfield Services Engineering
+Real Estate	Real Estate Development
+Automobiles	Motorcycles & Others
+Oil & Petrochemicals	Oil & Gas Exploration II
+Building Materials	Decoration Building Materials
+Real Estate	Real Estate Services
+Non-ferrous Metals	Minor Metals
+Non-ferrous Metals	Minor Metals
+Automobiles	Automotive Services
+Power Equipment	Grid Equipment
+Electronics	Semiconductors
+Pharmaceuticals & Biotechnology	Medical Devices
+Pharmaceuticals & Biotechnology	Medical Devices
+Automobiles	Auto Parts
+National Defense & Military Industry	Aviation Equipment II
+Power Equipment	Wind Power Equipment
+Non-ferrous Metals	Industrial Metals
+Non-ferrous Metals	Minor Metals
+Construction & Decoration	Engineering Consulting Services II
+Electronics	Consumer Electronics
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Agriculture, Forestry, Animal Husbandry & Fishery	Agricultural Product Processing
+Machinery & Equipment	Rail Transit Equipment II
+Power Equipment	Batteries
+Automobiles	Auto Parts
+Non-ferrous Metals	Energy Metals
+Power Equipment	Grid Equipment
+Power Equipment	Photovoltaic Equipment
+Power Equipment	Grid Equipment
+Construction & Decoration	Infrastructure Construction
+Construction & Decoration	Engineering Consulting Services II
+Basic Chemicals	Plastics
+Trade & Retail	General Retail
+Electronics	Consumer Electronics
+Automobiles	Auto Parts
+Automobiles	Auto Parts
+Basic Chemicals	Agrochemical Products
+Power Equipment	Grid Equipment
+Non-ferrous Metals	Energy Metals
+Machinery & Equipment	General Equipment
+Light Industry Manufacturing	Home Furnishings
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Power Equipment	Batteries
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Transportation	Rail & Highway
+Machinery & Equipment	Specialized Equipment
+Pharmaceuticals & Biotechnology	Chemical Pharmaceuticals
+Steel	Ordinary Steel
+Non-ferrous Metals	Industrial Metals
+Household Appliances	Home Appliance Components II
+Transportation	Shipping & Ports
+Transportation	Rail & Highway
+Machinery & Equipment	General Equipment
+Automobiles	Auto Parts
+Basic Chemicals	Chemical Products
+Basic Chemicals	Chemical Raw Materials
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Real Estate	Real Estate Development
+Real Estate	Real Estate Development
+Machinery & Equipment	General Equipment
+Building Materials	Cement
+Power Equipment	Grid Equipment
+Agriculture, Forestry, Animal Husbandry & Fishery	Crop Farming
+Basic Chemicals	Agrochemical Products
+Basic Chemicals	Agrochemical Products
+Basic Chemicals	Chemical Products
+Machinery & Equipment	Rail Transit Equipment II
+Real Estate	Real Estate Services
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Basic Chemicals	Chemical Raw Materials
+Trade & Retail	Trading II
+Electronics	Components
+Pharmaceuticals & Biotechnology	Pharmaceutical Commerce
+Social Services	Professional Services
+Coal	Coal Mining
+Coal	Coke II
+Electronics	Semiconductors
+Food & Beverages	Beverages & Dairy
+Machinery & Equipment	Specialized Equipment
+Pharmaceuticals & Biotechnology	Medical Services
+Basic Chemicals	Chemical Raw Materials
+Basic Chemicals	Rubber
+Construction & Decoration	Decoration & Renovation II
+Real Estate	Real Estate Development
+Social Services	Tourism & Scenic Areas
+Transportation	Shipping & Ports
+Machinery & Equipment	General Equipment
+Electronics	Components
+Machinery & Equipment	Automation Equipment
+Food & Beverages	Seasoning & Fermented Products II
+Construction & Decoration	Decoration & Renovation II
+Electronics	Optics & Optoelectronics
+Pharmaceuticals & Biotechnology	Traditional Chinese Medicine II
+Coal	Coke II
+Machinery & Equipment	General Equipment
+Automobiles	Auto Parts
+Transportation	Rail & Highway
+Basic Chemicals	Chemical Raw Materials
+Light Industry Manufacturing	Home Furnishings
+Pharmaceuticals & Biotechnology	Medical Services

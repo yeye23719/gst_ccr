@@ -1,0 +1,55 @@
+{
+  "cr": {
+    "firm_id_col": "Symbol",
+    "original_train_rows_2010_2015": 1599,
+    "original_test_rows_2016": 428,
+    "original_test_overlap_firms": 276,
+    "disjoint_train_firms": 472,
+    "disjoint_test_firms": 121,
+    "disjoint_train_rows": 1408,
+    "disjoint_test_rows": 154,
+    "disjoint_test_pos": 72,
+    "disjoint_test_neg": 82,
+    "dropped_identifier_cats": [
+      "Name",
+      "Symbol",
+      "CIK"
+    ],
+    "kept_cats": [
+      "Rating Agency Name",
+      "Sector"
+    ],
+    "masking": {
+      "n_rows_text_changed": 2013,
+      "n_rows": 2029,
+      "strategy": "per-row Name/Ticker/CIK replacement, no LLM"
+    }
+  },
+  "cr2": {
+    "firm_id_col": "CIK",
+    "original_train_rows_2010_2015": 6830,
+    "original_test_rows_2016": 975,
+    "original_test_overlap_firms": 430,
+    "disjoint_train_firms": 554,
+    "disjoint_test_firms": 132,
+    "disjoint_train_rows": 5527,
+    "disjoint_test_rows": 275,
+    "disjoint_test_pos": 165,
+    "disjoint_test_neg": 110,
+    "dropped_identifier_cats": [
+      "Corporation",
+      "CIK",
+      "Ticker"
+    ],
+    "kept_cats": [
+      "Rating Agency",
+      "SIC Code",
+      "Sector"
+    ],
+    "masking": {
+      "n_rows_text_changed": 7712,
+      "n_rows": 7805,
+      "strategy": "per-row Name/Ticker/CIK replacement, no LLM"
+    }
+  }
+}

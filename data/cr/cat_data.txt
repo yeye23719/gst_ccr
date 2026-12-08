@@ -1,0 +1,1421 @@
+Name	Symbol	Rating Agency Name	Sector	CIK
+RPM International Inc.	RPM	Egan-Jones Ratings Company	Basic Industries	110621
+Broadcom Inc.	AVGO	Moody's Investors Service	Technology	1730168
+Tenneco Inc.	TEN	Egan-Jones Ratings Company	Capital Goods	1024725
+Dover Corporation	DOV	Egan-Jones Ratings Company	Technology	29905
+Briggs & Stratton Corporation	BGG	Egan-Jones Ratings Company	Energy	14195
+Darling Ingredients Inc.	DAR	Standard & Poor's Ratings Services	Consumer Non-Durables	916540
+HCA Healthcare, Inc.	HCA	Egan-Jones Ratings Company	Health Care	860730
+Global Partners LP	GLP	Moody's Investors Service	Energy	1323468
+Sempra Energy	SRE	Fitch Ratings	Public Utilities	1032208
+Concho Resources Inc.	CXO	Egan-Jones Ratings Company	Energy	1358071
+General Motors Company	GM	Moody's Investors Service	Capital Goods	1467858
+QEP Resources, Inc.	QEP	Standard & Poor's Ratings Services	Energy	1108827
+Atkore International Group Inc.	ATKR	Standard & Poor's Ratings Services	Miscellaneous	1666138
+Graham Holdings Company	GHC	Moody's Investors Service	Consumer Services	104889
+Thermo Fisher Scientific Inc	TMO	Moody's Investors Service	Capital Goods	97745
+S&P Global Inc.	SPGI	Fitch Ratings	Finance	64040
+EQT Corporation	EQT	Egan-Jones Ratings Company	Energy	33213
+Campbell Soup Company	CPB	Moody's Investors Service	Consumer Non-Durables	16732
+Lennox International, Inc.	LII	Moody's Investors Service	Capital Goods	1069202
+TransAlta Corporation	TAC	Standard & Poor's Ratings Services	Public Utilities	1144800
+Hershey Company (The)	HSY	Moody's Investors Service	Consumer Non-Durables	47111
+Cummins Inc.	CMI	Egan-Jones Ratings Company	Energy	26172
+Sempra Energy	SRE	Moody's Investors Service	Public Utilities	1032208
+Lockheed Martin Corporation	LMT	Egan-Jones Ratings Company	Capital Goods	936468
+Entravision Communications Corporation	EVC	Standard & Poor's Ratings Services	Consumer Services	1109116
+Ingredion Incorporated	INGR	Moody's Investors Service	Consumer Non-Durables	1046257
+WEC Energy Group, Inc.	WEC	Egan-Jones Ratings Company	Public Utilities	783325
+Ameren Corporation	AEE	Egan-Jones Ratings Company	Public Utilities	1002910
+Navios Maritime Holdings Inc.	NM	Standard & Poor's Ratings Services	Transportation	1333172
+BioMarin Pharmaceutical Inc.	BMRN	Egan-Jones Ratings Company	Health Care	1048477
+DTE Energy Company	DTE	Egan-Jones Ratings Company	Public Utilities	936340
+Kronos Worldwide Inc	KRO	Standard & Poor's Ratings Services	Basic Industries	1257640
+Packaging Corporation of America	PKG	Moody's Investors Service	Consumer Durables	75677
+MPLX LP	MPLX	Standard & Poor's Ratings Services	Energy	1552000
+Sempra Energy	SRE	Egan-Jones Ratings Company	Public Utilities	1032208
+ArcelorMittal	MT	Moody's Investors Service	Basic Industries	1243429
+Stryker Corporation	SYK	Moody's Investors Service	Health Care	310764
+Unisys Corporation	UIS	Egan-Jones Ratings Company	Technology	746838
+Campbell Soup Company	CPB	Moody's Investors Service	Consumer Non-Durables	16732
+Olin Corporation	OLN	Egan-Jones Ratings Company	Basic Industries	74303
+Pentair plc.	PNR	Egan-Jones Ratings Company	Technology	77360
+United States Steel Corporation	X	Standard & Poor's Ratings Services	Basic Industries	1163302
+Universal Health Services, Inc.	UHS	Egan-Jones Ratings Company	Health Care	352915
+LKQ Corporation	LKQ	Moody's Investors Service	Consumer Services	1065696
+Equity Residential	EQR	Egan-Jones Ratings Company	Consumer Services	906107
+Cardinal Health, Inc.	CAH	Standard & Poor's Ratings Services	Health Care	721371
+Noble Energy Inc.	NBL	Fitch Ratings	Energy	72207
+Rite Aid Corporation	RAD	Egan-Jones Ratings Company	Health Care	84129
+General Dynamics Corporation	GD	Moody's Investors Service	Capital Goods	40533
+Jabil Inc.	JBL	Standard & Poor's Ratings Services	Technology	898293
+ManpowerGroup	MAN	Egan-Jones Ratings Company	Technology	871763
+Tiffany & Co.	TIF	Fitch Ratings	Consumer Services	98246
+Sealed Air Corporation	SEE	Moody's Investors Service	Basic Industries	1012100
+eBay Inc.	EBAY	Egan-Jones Ratings Company	Miscellaneous	1065088
+Compass Minerals International, Inc.	CMP	Standard & Poor's Ratings Services	Basic Industries	1227654
+Avery Dennison Corporation	AVY	Moody's Investors Service	Consumer Durables	8818
+NVIDIA Corporation	NVDA	Standard & Poor's Ratings Services	Technology	1045810
+Foot Locker, Inc.	FL	Standard & Poor's Ratings Services	Consumer Services	850209
+SEACOR Holdings, Inc.	CKH	Moody's Investors Service	Transportation	859598
+NXP Semiconductors N.V.	NXPI	Moody's Investors Service	Technology	1413447
+Gartner, Inc.	IT	Egan-Jones Ratings Company	Consumer Services	749251
+Exxon Mobil Corporation	XOM	Standard & Poor's Ratings Services	Energy	34088
+Tenneco Inc.	TEN	Standard & Poor's Ratings Services	Capital Goods	1024725
+Whirlpool Corporation	WHR	Fitch Ratings	Consumer Durables	106640
+Ecopetrol S.A.	EC	Standard & Poor's Ratings Services	Energy	1444406
+Alphabet Inc.	GOOG	Moody's Investors Service	Technology	1652044
+Atmos Energy Corporation	ATO	Moody's Investors Service	Public Utilities	731802
+Noble Corporation	NE	Egan-Jones Ratings Company	Energy	1458891
+MPLX LP	MPLX	Moody's Investors Service	Energy	1552000
+BCE, Inc.	BCE	Egan-Jones Ratings Company	Public Utilities	718940
+Cenovus Energy Inc	CVE	Standard & Poor's Ratings Services	Energy	1475260
+Visteon Corporation	VC	Standard & Poor's Ratings Services	Capital Goods	1111335
+Target Corporation	TGT	Standard & Poor's Ratings Services	Consumer Services	27419
+Williams Companies, Inc. (The)	WMB	Standard & Poor's Ratings Services	Public Utilities	107263
+Quest Diagnostics Incorporated	DGX	Moody's Investors Service	Health Care	1022079
+IDEX Corporation	IEX	Egan-Jones Ratings Company	Capital Goods	832101
+NorthWestern Corporation	NWE	Egan-Jones Ratings Company	Public Utilities	73088
+Navistar International Corporation	NAV	Fitch Ratings	Capital Goods	808450
+Navios Maritime Holdings Inc.	NM	Standard & Poor's Ratings Services	Transportation	1333172
+Sanmina Corporation	SANM	Fitch Ratings	Technology	897723
+Enbridge Inc	ENB	Moody's Investors Service	Energy	895728
+Penske Automotive Group, Inc.	PAG	Standard & Poor's Ratings Services	Consumer Durables	1019849
+Exelon Corporation	EXC	Egan-Jones Ratings Company	Public Utilities	1109357
+Covanta Holding Corporation	CVA	Egan-Jones Ratings Company	Basic Industries	225648
+Reliance Steel & Aluminum Co.	RS	Egan-Jones Ratings Company	Basic Industries	861884
+Bed Bath & Beyond Inc.	BBBY	Standard & Poor's Ratings Services	Consumer Services	886158
+Griffon Corporation	GFF	Standard & Poor's Ratings Services	Capital Goods	50725
+Cenovus Energy Inc	CVE	Standard & Poor's Ratings Services	Energy	1475260
+Amkor Technology, Inc.	AMKR	Standard & Poor's Ratings Services	Technology	1047127
+Tupperware Brands Corporation	TUP	Egan-Jones Ratings Company	Consumer Non-Durables	1008654
+Nabors Industries Ltd.	NBR	Standard & Poor's Ratings Services	Energy	1163739
+Tenneco Inc.	TEN	Egan-Jones Ratings Company	Capital Goods	1024725
+Hewlett Packard Enterprise Company	HPE	Moody's Investors Service	Technology	1645590
+QEP Resources, Inc.	QEP	Standard & Poor's Ratings Services	Energy	1108827
+LyondellBasell Industries NV	LYB	Moody's Investors Service	Basic Industries	1489393
+BCE, Inc.	BCE	DBRS	Public Utilities	718940
+Cimarex Energy Co	XEC	Egan-Jones Ratings Company	Energy	1168054
+Albemarle Corporation	ALB	Egan-Jones Ratings Company	Basic Industries	915913
+Sherwin-Williams Company (The)	SHW	Moody's Investors Service	Consumer Services	89800
+Verizon Communications Inc.	VZ	Egan-Jones Ratings Company	Public Utilities	732712
+Stryker Corporation	SYK	Egan-Jones Ratings Company	Health Care	310764
+Chesapeake Energy Corporation	CHK	Egan-Jones Ratings Company	Energy	895126
+Public Service Enterprise Group Incorporated	PEG	Fitch Ratings	Public Utilities	788784
+Pentair plc.	PNR	Egan-Jones Ratings Company	Technology	77360
+Universal Health Services, Inc.	UHS	Egan-Jones Ratings Company	Health Care	352915
+MagnaChip Semiconductor Corporation	MX	Standard & Poor's Ratings Services	Technology	1325702
+Bristol-Myers Squibb Company	BMY	Fitch Ratings	Health Care	14272
+Ion Geophysical Corporation	IO	Standard & Poor's Ratings Services	Energy	866609
+Rent-A-Center Inc.	RCII	Standard & Poor's Ratings Services	Technology	933036
+CEVA, Inc.	CEVA	Moody's Investors Service	Technology	1173489
+Oasis Petroleum Inc.	OAS	Moody's Investors Service	Energy	1486159
+AGCO Corporation	AGCO	Standard & Poor's Ratings Services	Capital Goods	880266
+Sonic Automotive, Inc.	SAH	Standard & Poor's Ratings Services	Consumer Durables	1043509
+Baxter International Inc.	BAX	Egan-Jones Ratings Company	Health Care	10456
+UnitedHealth Group Incorporated	UNH	Moody's Investors Service	Health Care	731766
+United States Steel Corporation	X	Egan-Jones Ratings Company	Basic Industries	1163302
+CDK Global, Inc.	CDK	Standard & Poor's Ratings Services	Miscellaneous	1609702
+Fortive Corporation	FTV	Standard & Poor's Ratings Services	Capital Goods	1659166
+PTC Inc.	PTC	Standard & Poor's Ratings Services	Technology	857005
+Expedia Group, Inc.	EXPE	Standard & Poor's Ratings Services	Consumer Services	1324424
+Eldorado Gold Corporation	EGO	Standard & Poor's Ratings Services	Basic Industries	918608
+NorthWestern Corporation	NWE	Standard & Poor's Ratings Services	Public Utilities	73088
+Natural Resource Partners LP	NRP	Standard & Poor's Ratings Services	Energy	1171486
+Williams Companies, Inc. (The)	WMB	Standard & Poor's Ratings Services	Public Utilities	107263
+The AES Corporation	AES	Fitch Ratings	Basic Industries	874761
+Target Corporation	TGT	Egan-Jones Ratings Company	Consumer Services	27419
+Pfizer, Inc.	PFE	Moody's Investors Service	Health Care	78003
+Colfax Corporation	CFX	Moody's Investors Service	Capital Goods	1420800
+Vishay Intertechnology, Inc.	VSH	Standard & Poor's Ratings Services	Capital Goods	103730
+Hub Group, Inc.	HUBG	Moody's Investors Service	Transportation	940942
+MSCI Inc	MSCI	Standard & Poor's Ratings Services	Miscellaneous	1408198
+DTE Energy Company	DTE	Moody's Investors Service	Public Utilities	936340
+Nordstrom, Inc.	JWN	Standard & Poor's Ratings Services	Consumer Services	72333
+AMAG Pharmaceuticals, Inc.	AMAG	Standard & Poor's Ratings Services	Health Care	792977
+Walgreens Boots Alliance, Inc.	WBA	Egan-Jones Ratings Company	Health Care	1618921
+PRA Health Sciences, Inc.	PRAH	Standard & Poor's Ratings Services	Health Care	1613859
+Philip Morris International Inc	PM	Standard & Poor's Ratings Services	Consumer Non-Durables	1413329
+AECOM	ACM	Standard & Poor's Ratings Services	Consumer Services	868857
+Gray Television, Inc.	GTN	Standard & Poor's Ratings Services	Consumer Services	43196
+Terex Corporation	TEX	Egan-Jones Ratings Company	Capital Goods	97216
+Comstock Resources, Inc.	CRK	Standard & Poor's Ratings Services	Energy	23194
+Laboratory Corporation of America Holdings	LH	Moody's Investors Service	Health Care	920148
+Genpact Limited	G	Moody's Investors Service	Consumer Services	1398659
+Open Text Corporation	OTEX	Standard & Poor's Ratings Services	Technology	1002638
+Baytex Energy Corp	BTE	Moody's Investors Service	Energy	1279495
+Ameren Corporation	AEE	Egan-Jones Ratings Company	Public Utilities	1002910
+PolyOne Corporation	POL	Egan-Jones Ratings Company	Basic Industries	1122976
+EPR Properties	EPR	Standard & Poor's Ratings Services	Consumer Services	1045450
+Babcock	BW	Standard & Poor's Ratings Services	Capital Goods	1630805
+Lsb Industries Inc.	LXU	Standard & Poor's Ratings Services	Basic Industries	60714
+Post Holdings, Inc.	POST	Standard & Poor's Ratings Services	Consumer Non-Durables	1530950
+Vista Outdoor Inc.	VSTO	Standard & Poor's Ratings Services	Capital Goods	1616318
+Albemarle Corporation	ALB	Egan-Jones Ratings Company	Basic Industries	915913
+3M Company	MMM	Egan-Jones Ratings Company	Health Care	66740
+Penske Automotive Group, Inc.	PAG	Standard & Poor's Ratings Services	Consumer Durables	1019849
+Triumph Group, Inc.	TGI	Standard & Poor's Ratings Services	Capital Goods	1021162
+Southwest Gas Holdings, Inc.	SWX	Standard & Poor's Ratings Services	Public Utilities	1692115
+Nabors Industries Ltd.	NBR	Egan-Jones Ratings Company	Energy	1163739
+Helix Energy Solutions Group, Inc.	HLX	Egan-Jones Ratings Company	Energy	866829
+Universal Corporation	UVV	Egan-Jones Ratings Company	Consumer Services	102037
+Verisk Analytics, Inc.	VRSK	Egan-Jones Ratings Company	Technology	1442145
+Star Group, L.P.	SGU	Egan-Jones Ratings Company	Consumer Services	1002590
+Netflix, Inc.	NFLX	Standard & Poor's Ratings Services	Consumer Services	1065280
+Marathon Oil Corporation	MRO	Moody's Investors Service	Energy	101778
+Ball Corporation	BLL	Egan-Jones Ratings Company	Consumer Durables	9389
+Tenet Healthcare Corporation	THC	Standard & Poor's Ratings Services	Health Care	70318
+Cadence Design Systems, Inc.	CDNS	Fitch Ratings	Technology	813672
+PLDT Inc.	PHI	Standard & Poor's Ratings Services	Public Utilities	78150
+General Mills, Inc.	GIS	Standard & Poor's Ratings Services	Consumer Non-Durables	40704
+OGE Energy Corp	OGE	Moody's Investors Service	Public Utilities	1021635
+HollyFrontier Corporation	HFC	Egan-Jones Ratings Company	Energy	48039
+Matador Resources Company	MTDR	Standard & Poor's Ratings Services	Energy	1520006
+Hanesbrands Inc.	HBI	Standard & Poor's Ratings Services	Consumer Services	1359841
+Acco Brands Corporation	ACCO	Egan-Jones Ratings Company	Consumer Durables	712034
+Lockheed Martin Corporation	LMT	Egan-Jones Ratings Company	Capital Goods	936468
+Ecopetrol S.A.	EC	Moody's Investors Service	Energy	1444406
+Sonoco Products Company	SON	Egan-Jones Ratings Company	Consumer Durables	91767
+Keysight Technologies Inc.	KEYS	Standard & Poor's Ratings Services	Capital Goods	1601046
+J.M. Smucker Company (The)	SJM	Moody's Investors Service	Consumer Non-Durables	91419
+Rite Aid Corporation	RAD	Standard & Poor's Ratings Services	Health Care	84129
+IAC/InterActiveCorp	IAC	Standard & Poor's Ratings Services	Consumer Services	1800227
+Endo International plc	ENDP	Egan-Jones Ratings Company	Health Care	1593034
+Northrop Grumman Corporation	NOC	Egan-Jones Ratings Company	Capital Goods	1133421
+Bunge Limited	BG	Standard & Poor's Ratings Services	Consumer Non-Durables	1144519
+Northern Oil and Gas, Inc.	NOG	Standard & Poor's Ratings Services	Energy	1104485
+Alkermes plc	ALKS	Standard & Poor's Ratings Services	Health Care	1520262
+Western Digital Corporation	WDC	Moody's Investors Service	Technology	106040
+Zoetis Inc.	ZTS	Standard & Poor's Ratings Services	Health Care	1555280
+Verizon Communications Inc.	VZ	Egan-Jones Ratings Company	Public Utilities	732712
+Antero Resources Corporation	AR	Standard & Poor's Ratings Services	Energy	1433270
+ABB Ltd	ABB	Egan-Jones Ratings Company	Consumer Durables	1091587
+Penske Automotive Group, Inc.	PAG	Standard & Poor's Ratings Services	Consumer Durables	1019849
+Beazer Homes USA, Inc.	BZH	Standard & Poor's Ratings Services	Capital Goods	915840
+Transocean Ltd.	RIG	Egan-Jones Ratings Company	Energy	1451505
+Pitney Bowes Inc.	PBI	Egan-Jones Ratings Company	Miscellaneous	78814
+Cogent Communications Holdings, Inc.	CCOI	Standard & Poor's Ratings Services	Consumer Services	1158324
+Kennedy-Wilson Holdings Inc.	KW	Standard & Poor's Ratings Services	Finance	1408100
+Nuance Communications, Inc.	NUAN	Standard & Poor's Ratings Services	Technology	1002517
+Amphenol Corporation	APH	Moody's Investors Service	Capital Goods	820313
+Avista Corporation	AVA	Egan-Jones Ratings Company	Public Utilities	104918
+CSX Corporation	CSX	Egan-Jones Ratings Company	Transportation	277948
+Apache Corporation	APA	Egan-Jones Ratings Company	Energy	6769
+Kirby Corporation	KEX	Fitch Ratings	Consumer Services	56047
+Genesis Energy, L.P.	GEL	Standard & Poor's Ratings Services	Energy	1022321
+W&T Offshore, Inc.	WTI	Standard & Poor's Ratings Services	Energy	1288403
+Johnson Controls International plc	JCI	Egan-Jones Ratings Company	Consumer Services	833444
+United States Steel Corporation	X	Moody's Investors Service	Basic Industries	1163302
+Union Pacific Corporation	UNP	Egan-Jones Ratings Company	Transportation	100885
+Rent-A-Center Inc.	RCII	Standard & Poor's Ratings Services	Technology	933036
+Dana Incorporated	DAN	Egan-Jones Ratings Company	Capital Goods	26780
+Ion Geophysical Corporation	IO	Moody's Investors Service	Energy	866609
+General Mills, Inc.	GIS	Standard & Poor's Ratings Services	Consumer Non-Durables	40704
+Brookdale Senior Living Inc.	BKD	Egan-Jones Ratings Company	Health Care	1332349
+Texas Instruments Incorporated	TXN	Egan-Jones Ratings Company	Technology	97476
+Eaton Corporation, PLC	ETN	Moody's Investors Service	Technology	1551182
+Phillips 66 Partners LP	PSXP	Standard & Poor's Ratings Services	Energy	1572910
+El Paso Electric Company	EE	Egan-Jones Ratings Company	Public Utilities	31978
+R.R. Donnelley & Sons Company	RRD	Moody's Investors Service	Miscellaneous	29669
+NVIDIA Corporation	NVDA	Standard & Poor's Ratings Services	Technology	1045810
+Kennedy-Wilson Holdings Inc.	KW	Standard & Poor's Ratings Services	Finance	1408100
+Graham Holdings Company	GHC	Moody's Investors Service	Consumer Services	104889
+Intel Corporation	INTC	Egan-Jones Ratings Company	Technology	50863
+S&P Global Inc.	SPGI	Moody's Investors Service	Finance	64040
+Targa Resources, Inc.	TRGP	Standard & Poor's Ratings Services	Public Utilities	1389170
+Fiserv, Inc.	FISV	Standard & Poor's Ratings Services	Technology	798354
+Genpact Limited	G	Moody's Investors Service	Consumer Services	1398659
+Range Resources Corporation	RRC	Standard & Poor's Ratings Services	Energy	315852
+Otter Tail Corporation	OTTR	Egan-Jones Ratings Company	Public Utilities	1466593
+Bunge Limited	BG	Egan-Jones Ratings Company	Consumer Non-Durables	1144519
+Covanta Holding Corporation	CVA	Egan-Jones Ratings Company	Basic Industries	225648
+Host Hotels & Resorts, Inc.	HST	Standard & Poor's Ratings Services	Consumer Services	1070750
+Textron Inc.	TXT	Egan-Jones Ratings Company	Capital Goods	217346
+Hormel Foods Corporation	HRL	Egan-Jones Ratings Company	Consumer Non-Durables	48465
+Gibraltar Industries, Inc.	ROCK	Standard & Poor's Ratings Services	Capital Goods	912562
+Tenet Healthcare Corporation	THC	Standard & Poor's Ratings Services	Health Care	70318
+Hershey Company (The)	HSY	Moody's Investors Service	Consumer Non-Durables	47111
+Nabors Industries Ltd.	NBR	Moody's Investors Service	Energy	1163739
+Charles River Laboratories International, Inc.	CRL	Standard & Poor's Ratings Services	Health Care	1100682
+Altria Group	MO	Moody's Investors Service	Consumer Non-Durables	764180
+AMC Networks Inc.	AMCX	Moody's Investors Service	Consumer Services	1514991
+Microsoft Corporation	MSFT	Standard & Poor's Ratings Services	Technology	789019
+Caterpillar, Inc.	CAT	Egan-Jones Ratings Company	Capital Goods	18230
+Scotts Miracle-Gro Company (The)	SMG	Moody's Investors Service	Basic Industries	825542
+Walt Disney Company (The)	DIS	Standard & Poor's Ratings Services	Consumer Services	1744489
+Denbury Resources Inc.	DNR	Egan-Jones Ratings Company	Energy	945764
+Caesars Entertainment Corporation	CZR	Egan-Jones Ratings Company	Consumer Services	1590895
+Great Lakes Dredge & Dock Corporation	GLDD	Standard & Poor's Ratings Services	Basic Industries	1372020
+Vector Group Ltd.	VGR	Egan-Jones Ratings Company	Consumer Non-Durables	59440
+McKesson Corporation	MCK	Moody's Investors Service	Health Care	927653
+Ryerson Holding Corporation	RYI	Moody's Investors Service	Basic Industries	1481582
+Centene Corporation	CNC	Moody's Investors Service	Health Care	1071739
+CEVA, Inc.	CEVA	Moody's Investors Service	Technology	1173489
+Amgen Inc.	AMGN	Moody's Investors Service	Health Care	318154
+UGI Corporation	UGI	Egan-Jones Ratings Company	Public Utilities	884614
+MagnaChip Semiconductor Corporation	MX	Moody's Investors Service	Technology	1325702
+PACCAR Inc.	PCAR	Standard & Poor's Ratings Services	Capital Goods	75362
+Phillips 66 Partners LP	PSXP	Standard & Poor's Ratings Services	Energy	1572910
+Sonoco Products Company	SON	Moody's Investors Service	Consumer Durables	91767
+Progressive Corporation (The)	PGR	Moody's Investors Service	Finance	80661
+Centene Corporation	CNC	Moody's Investors Service	Health Care	1071739
+Vishay Intertechnology, Inc.	VSH	Standard & Poor's Ratings Services	Capital Goods	103730
+Enterprise Products Partners L.P.	EPD	Egan-Jones Ratings Company	Public Utilities	1061219
+Boyd Gaming Corporation	BYD	Standard & Poor's Ratings Services	Consumer Services	906553
+Bunge Limited	BG	Egan-Jones Ratings Company	Consumer Non-Durables	1144519
+FedEx Corporation	FDX	Egan-Jones Ratings Company	Transportation	1048911
+Cummins Inc.	CMI	Egan-Jones Ratings Company	Energy	26172
+Pinnacle West Capital Corporation	PNW	Egan-Jones Ratings Company	Public Utilities	764622
+Allegiant Travel Company	ALGT	Standard & Poor's Ratings Services	Transportation	1362468
+Campbell Soup Company	CPB	Egan-Jones Ratings Company	Consumer Non-Durables	16732
+Medtronic plc	MDT	Egan-Jones Ratings Company	Health Care	1613103
+Calumet Specialty Products Partners, L.P.	CLMT	Standard & Poor's Ratings Services	Energy	1340122
+Post Holdings, Inc.	POST	Standard & Poor's Ratings Services	Consumer Non-Durables	1530950
+CVS Health Corporation	CVS	Egan-Jones Ratings Company	Health Care	64803
+Embraer S.A.	ERJ	Moody's Investors Service	Capital Goods	1355444
+Concho Resources Inc.	CXO	Moody's Investors Service	Energy	1358071
+Edison International	EIX	Standard & Poor's Ratings Services	Public Utilities	827052
+Schlumberger N.V.	SLB	Egan-Jones Ratings Company	Energy	87347
+Timken Company (The)	TKR	Moody's Investors Service	Capital Goods	98362
+Comcast Corporation	CCZ	Moody's Investors Service	Consumer Services	1166691
+HCA Healthcare, Inc.	HCA	Egan-Jones Ratings Company	Health Care	860730
+New York Times Company (The)	NYT	Moody's Investors Service	Consumer Services	71691
+Rayonier Inc.	RYN	Egan-Jones Ratings Company	Consumer Services	52827
+Xerox Holdings Corporation	XRX	Moody's Investors Service	Technology	1770450
+Mohawk Industries, Inc.	MHK	Standard & Poor's Ratings Services	Consumer Durables	851968
+Eaton Corporation, PLC	ETN	Standard & Poor's Ratings Services	Technology	1551182
+NewMarket Corporation	NEU	Standard & Poor's Ratings Services	Basic Industries	1282637
+Kosmos Energy Ltd.	KOS	Fitch Ratings	Energy	1509991
+Texas Instruments Incorporated	TXN	Egan-Jones Ratings Company	Technology	97476
+Southern Copper Corporation	SCCO	Egan-Jones Ratings Company	Basic Industries	1001838
+Ecolab Inc.	ECL	Moody's Investors Service	Basic Industries	31462
+Acco Brands Corporation	ACCO	Fitch Ratings	Consumer Durables	712034
+Alleghany Corporation	Y	Moody's Investors Service	Finance	775368
+Textron Inc.	TXT	Standard & Poor's Ratings Services	Capital Goods	217346
+Foot Locker, Inc.	FL	Standard & Poor's Ratings Services	Consumer Services	850209
+Ferro Corporation	FOE	Egan-Jones Ratings Company	Basic Industries	35214
+Snap-On Incorporated	SNA	Egan-Jones Ratings Company	Capital Goods	91440
+United States Cellular Corporation	USM	Fitch Ratings	Public Utilities	821130
+Edison International	EIX	Moody's Investors Service	Public Utilities	827052
+IDEX Corporation	IEX	Egan-Jones Ratings Company	Capital Goods	832101
+CSG Systems International, Inc.	CSGS	Standard & Poor's Ratings Services	Technology	1005757
+Century Aluminum Company	CENX	Egan-Jones Ratings Company	Basic Industries	949157
+Vishay Intertechnology, Inc.	VSH	Standard & Poor's Ratings Services	Capital Goods	103730
+Uniti Group Inc.	UNIT	Moody's Investors Service	Consumer Services	1620280
+Total S.A.	TOT	Fitch Ratings	Energy	879764
+Belden Inc	BDC	Standard & Poor's Ratings Services	Basic Industries	913142
+Lear Corporation	LEA	Moody's Investors Service	Capital Goods	842162
+CVS Health Corporation	CVS	Egan-Jones Ratings Company	Health Care	64803
+Valmont Industries, Inc.	VMI	Standard & Poor's Ratings Services	Capital Goods	102729
+Huntington Ingalls Industries, Inc.	HII	Standard & Poor's Ratings Services	Capital Goods	1501585
+Norfolk Southern Corporation	NSC	Moody's Investors Service	Transportation	702165
+Group 1 Automotive, Inc.	GPI	Standard & Poor's Ratings Services	Consumer Durables	1031203
+FirstEnergy Corp.	FE	Egan-Jones Ratings Company	Public Utilities	1031296
+New Gold Inc.	NGD	Standard & Poor's Ratings Services	Basic Industries	800166
+Cleveland-Cliffs Inc.	CLF	Moody's Investors Service	Basic Industries	764065
+FMC Corporation	FMC	Egan-Jones Ratings Company	Basic Industries	37785
+Pfizer, Inc.	PFE	Egan-Jones Ratings Company	Health Care	78003
+GATX Corporation	GATX	Egan-Jones Ratings Company	Consumer Services	40211
+NXP Semiconductors N.V.	NXPI	Standard & Poor's Ratings Services	Technology	1413447
+NGL ENERGY PARTNERS LP	NGL	Standard & Poor's Ratings Services	Energy	1504461
+Toro Company (The)	TTC	Moody's Investors Service	Capital Goods	737758
+Marsh & McLennan Companies, Inc.	MMC	Egan-Jones Ratings Company	Finance	62709
+Vulcan Materials Company	VMC	Egan-Jones Ratings Company	Basic Industries	1396009
+Sempra Energy	SRE	Egan-Jones Ratings Company	Public Utilities	1032208
+Great Lakes Dredge & Dock Corporation	GLDD	Standard & Poor's Ratings Services	Basic Industries	1372020
+Philip Morris International Inc	PM	Egan-Jones Ratings Company	Consumer Non-Durables	1413329
+Mylan N.V.	MYL	Moody's Investors Service	Health Care	1623613
+Fortis Inc.	FTS	Standard & Poor's Ratings Services	Public Utilities	1666175
+Eaton Corporation, PLC	ETN	Egan-Jones Ratings Company	Technology	1551182
+Westrock Company	WRK	Standard & Poor's Ratings Services	Consumer Durables	1732845
+Parker-Hannifin Corporation	PH	Standard & Poor's Ratings Services	Capital Goods	76334
+Intuit Inc.	INTU	Moody's Investors Service	Technology	896878
+Ecopetrol S.A.	EC	Standard & Poor's Ratings Services	Energy	1444406
+Eastman Chemical Company	EMN	Egan-Jones Ratings Company	Basic Industries	915389
+Danaher Corporation	DHR	Egan-Jones Ratings Company	Capital Goods	313616
+Scientific Games Corp	SGMS	Moody's Investors Service	Technology	750004
+PPL Corporation	PPL	Egan-Jones Ratings Company	Public Utilities	922224
+RPM International Inc.	RPM	Fitch Ratings	Basic Industries	110621
+Xcel Energy Inc.	XEL	Egan-Jones Ratings Company	Public Utilities	72903
+W&T Offshore, Inc.	WTI	Standard & Poor's Ratings Services	Energy	1288403
+LKQ Corporation	LKQ	Standard & Poor's Ratings Services	Consumer Services	1065696
+Edison International	EIX	Egan-Jones Ratings Company	Public Utilities	827052
+Union Pacific Corporation	UNP	Moody's Investors Service	Transportation	100885
+Range Resources Corporation	RRC	Egan-Jones Ratings Company	Energy	315852
+Williams Companies, Inc. (The)	WMB	Standard & Poor's Ratings Services	Public Utilities	107263
+Beazer Homes USA, Inc.	BZH	Standard & Poor's Ratings Services	Capital Goods	915840
+Arcos Dorados Holdings Inc.	ARCO	Fitch Ratings	Consumer Services	1508478
+Noble Corporation	NE	Moody's Investors Service	Energy	1458891
+Cimarex Energy Co	XEC	Moody's Investors Service	Energy	1168054
+CSX Corporation	CSX	Moody's Investors Service	Transportation	277948
+Cenovus Energy Inc	CVE	Moody's Investors Service	Energy	1475260
+Amgen Inc.	AMGN	Standard & Poor's Ratings Services	Health Care	318154
+Pinnacle West Capital Corporation	PNW	Egan-Jones Ratings Company	Public Utilities	764622
+Nektar Therapeutics	NKTR	Egan-Jones Ratings Company	Health Care	906709
+ENI S.p.A.	E	Standard & Poor's Ratings Services	Energy	1002242
+L Brands, Inc.	LB	Egan-Jones Ratings Company	Consumer Services	701985
+Bunge Limited	BG	Standard & Poor's Ratings Services	Consumer Non-Durables	1144519
+STMicroelectronics N.V.	STM	Standard & Poor's Ratings Services	Technology	932787
+Lennox International, Inc.	LII	Egan-Jones Ratings Company	Capital Goods	1069202
+Walgreens Boots Alliance, Inc.	WBA	Egan-Jones Ratings Company	Health Care	1618921
+PRA Health Sciences, Inc.	PRAH	Standard & Poor's Ratings Services	Health Care	1613859
+SEACOR Holdings, Inc.	CKH	Moody's Investors Service	Transportation	859598
+DaVita Inc.	DVA	Moody's Investors Service	Health Care	927066
+Nokia Corporation	NOK	Fitch Ratings	Technology	924613
+Baxter International Inc.	BAX	Moody's Investors Service	Health Care	10456
+Host Hotels & Resorts, Inc.	HST	Standard & Poor's Ratings Services	Consumer Services	1070750
+Deluxe Corporation	DLX	Egan-Jones Ratings Company	Consumer Durables	27996
+Walt Disney Company (The)	DIS	Standard & Poor's Ratings Services	Consumer Services	1744489
+Koppers Holdings Inc.	KOP	Moody's Investors Service	Basic Industries	1315257
+Atmos Energy Corporation	ATO	Egan-Jones Ratings Company	Public Utilities	731802
+E.W. Scripps Company (The)	SSP	Standard & Poor's Ratings Services	Consumer Services	832428
+Valero Energy Corporation	VLO	Egan-Jones Ratings Company	Energy	1035002
+Martin Marietta Materials, Inc.	MLM	Egan-Jones Ratings Company	Basic Industries	916076
+Caesars Entertainment Corporation	CZR	Egan-Jones Ratings Company	Consumer Services	1590895
+Verint Systems Inc.	VRNT	Moody's Investors Service	Technology	1166388
+Freeport-McMoran, Inc.	FCX	Fitch Ratings	Basic Industries	831259
+Entegris, Inc.	ENTG	Moody's Investors Service	Consumer Non-Durables	1101302
+Pepsico, Inc.	PEP	Standard & Poor's Ratings Services	Consumer Non-Durables	77476
+Murphy Oil Corporation	MUR	Moody's Investors Service	Energy	717423
+Allegheny Technologies Incorporated	ATI	Moody's Investors Service	Basic Industries	1018963
+Sanmina Corporation	SANM	Fitch Ratings	Technology	897723
+HollyFrontier Corporation	HFC	Standard & Poor's Ratings Services	Energy	48039
+Verint Systems Inc.	VRNT	Standard & Poor's Ratings Services	Technology	1166388
+CoreLogic, Inc.	CLGX	Standard & Poor's Ratings Services	Technology	36047
+Verizon Communications Inc.	VZ	Egan-Jones Ratings Company	Public Utilities	732712
+Global Payments Inc.	GPN	Standard & Poor's Ratings Services	Miscellaneous	1123360
+Huntington Ingalls Industries, Inc.	HII	Standard & Poor's Ratings Services	Capital Goods	1501585
+V.F. Corporation	VFC	Egan-Jones Ratings Company	Consumer Non-Durables	103379
+Transocean Ltd.	RIG	Egan-Jones Ratings Company	Energy	1451505
+Parker-Hannifin Corporation	PH	Standard & Poor's Ratings Services	Capital Goods	76334
+Whiting Petroleum Corporation	WLL	Moody's Investors Service	Energy	1255474
+EQT Corporation	EQT	Standard & Poor's Ratings Services	Energy	33213
+American Axle & Manufacturing Holdings, Inc.	AXL	Egan-Jones Ratings Company	Capital Goods	1062231
+Central Garden & Pet Company	CENT	Moody's Investors Service	Consumer Durables	887733
+Baxter International Inc.	BAX	Egan-Jones Ratings Company	Health Care	10456
+Zoetis Inc.	ZTS	Standard & Poor's Ratings Services	Health Care	1555280
+MGM Resorts International	MGM	Egan-Jones Ratings Company	Consumer Services	789570
+W&T Offshore, Inc.	WTI	Standard & Poor's Ratings Services	Energy	1288403
+U.S. Silica Holdings, Inc.	SLCA	Standard & Poor's Ratings Services	Basic Industries	1524741
+Mercer International Inc.	MERC	Standard & Poor's Ratings Services	Basic Industries	1333274
+Louisiana-Pacific Corporation	LPX	Moody's Investors Service	Basic Industries	60519
+Xinyuan Real Estate Co Ltd	XIN	Standard & Poor's Ratings Services	Basic Industries	1398453
+Ferro Corporation	FOE	Moody's Investors Service	Basic Industries	35214
+Otter Tail Corporation	OTTR	Moody's Investors Service	Public Utilities	1466593
+Aon plc	AON	Egan-Jones Ratings Company	Finance	315293
+LKQ Corporation	LKQ	Moody's Investors Service	Consumer Services	1065696
+Open Text Corporation	OTEX	Standard & Poor's Ratings Services	Technology	1002638
+Flowserve Corporation	FLS	Moody's Investors Service	Capital Goods	30625
+Harsco Corporation	HSC	Egan-Jones Ratings Company	Consumer Services	45876
+Medtronic plc	MDT	Egan-Jones Ratings Company	Health Care	1613103
+Fidelity National Information Services, Inc.	FIS	Standard & Poor's Ratings Services	Miscellaneous	1136893
+Oasis Petroleum Inc.	OAS	Moody's Investors Service	Energy	1486159
+Marathon Oil Corporation	MRO	Moody's Investors Service	Energy	101778
+Cabot Corporation	CBT	Egan-Jones Ratings Company	Basic Industries	16040
+Quest Diagnostics Incorporated	DGX	Moody's Investors Service	Health Care	1022079
+Xperi Holding Corporation	XPER	Standard & Poor's Ratings Services	Technology	1803696
+Newell Brands Inc.	NWL	Egan-Jones Ratings Company	Consumer Non-Durables	814453
+Altria Group	MO	Moody's Investors Service	Consumer Non-Durables	764180
+Cardinal Health, Inc.	CAH	Standard & Poor's Ratings Services	Health Care	721371
+Chevron Corporation	CVX	Moody's Investors Service	Energy	93410
+Kronos Worldwide Inc	KRO	Standard & Poor's Ratings Services	Basic Industries	1257640
+Broadcom Inc.	AVGO	Egan-Jones Ratings Company	Technology	1730168
+Denbury Resources Inc.	DNR	Moody's Investors Service	Energy	945764
+SM Energy Company	SM	Standard & Poor's Ratings Services	Energy	893538
+Exxon Mobil Corporation	XOM	Egan-Jones Ratings Company	Energy	34088
+Booz Allen Hamilton Holding Corporation	BAH	Moody's Investors Service	Consumer Services	1443646
+Ecolab Inc.	ECL	Egan-Jones Ratings Company	Basic Industries	31462
+Gibraltar Industries, Inc.	ROCK	Standard & Poor's Ratings Services	Capital Goods	912562
+Enersys	ENS	Moody's Investors Service	Consumer Non-Durables	1289308
+Eli Lilly and Company	LLY	Egan-Jones Ratings Company	Health Care	59478
+Canadian National Railway Company	CNI	Moody's Investors Service	Transportation	16868
+TEGNA Inc.	TGNA	Standard & Poor's Ratings Services	Consumer Services	39899
+JetBlue Airways Corporation	JBLU	Moody's Investors Service	Transportation	1158463
+Magellan Midstream Partners L.P.	MMP	Standard & Poor's Ratings Services	Energy	1126975
+Thermo Fisher Scientific Inc	TMO	Fitch Ratings	Capital Goods	97745
+AECOM	ACM	Standard & Poor's Ratings Services	Consumer Services	868857
+Honeywell International Inc.	HON	Egan-Jones Ratings Company	Capital Goods	773840
+Cogent Communications Holdings, Inc.	CCOI	Standard & Poor's Ratings Services	Consumer Services	1158324
+Magellan Midstream Partners L.P.	MMP	Standard & Poor's Ratings Services	Energy	1126975
+Eaton Corporation, PLC	ETN	Standard & Poor's Ratings Services	Technology	1551182
+Southern Copper Corporation	SCCO	Standard & Poor's Ratings Services	Basic Industries	1001838
+BorgWarner Inc.	BWA	Egan-Jones Ratings Company	Capital Goods	908255
+Avery Dennison Corporation	AVY	Egan-Jones Ratings Company	Consumer Durables	8818
+Northrop Grumman Corporation	NOC	Fitch Ratings	Capital Goods	1133421
+Cimarex Energy Co	XEC	Egan-Jones Ratings Company	Energy	1168054
+Acco Brands Corporation	ACCO	Egan-Jones Ratings Company	Consumer Durables	712034
+Nucor Corporation	NUE	Egan-Jones Ratings Company	Basic Industries	73309
+Phillips 66	PSX	Moody's Investors Service	Energy	1534701
+Harsco Corporation	HSC	Moody's Investors Service	Consumer Services	45876
+National Fuel Gas Company	NFG	Egan-Jones Ratings Company	Public Utilities	70145
+Kansas City Southern	KSU	Moody's Investors Service	Transportation	54480
+Snap-On Incorporated	SNA	Moody's Investors Service	Capital Goods	91440
+QEP Resources, Inc.	QEP	Standard & Poor's Ratings Services	Energy	1108827
+Oasis Petroleum Inc.	OAS	Egan-Jones Ratings Company	Energy	1486159
+Allegiant Travel Company	ALGT	Standard & Poor's Ratings Services	Transportation	1362468
+Diamondback Energy, Inc.	FANG	Standard & Poor's Ratings Services	Energy	1539838
+Colfax Corporation	CFX	Standard & Poor's Ratings Services	Capital Goods	1420800
+Amkor Technology, Inc.	AMKR	Standard & Poor's Ratings Services	Technology	1047127
+Xcel Energy Inc.	XEL	Moody's Investors Service	Public Utilities	72903
+Cardinal Health, Inc.	CAH	Standard & Poor's Ratings Services	Health Care	721371
+Ultrapar Participacoes S.A.	UGP	Moody's Investors Service	Public Utilities	1094972
+Domtar Corporation	UFS	Egan-Jones Ratings Company	Basic Industries	1381531
+Ball Corporation	BLL	Fitch Ratings	Consumer Durables	9389
+Deluxe Corporation	DLX	Egan-Jones Ratings Company	Consumer Durables	27996
+International Business Machines Corporation	IBM	Standard & Poor's Ratings Services	Technology	51143
+National Fuel Gas Company	NFG	Moody's Investors Service	Public Utilities	70145
+Southwestern Energy Company	SWN	Fitch Ratings	Energy	7332
+MSCI Inc	MSCI	Standard & Poor's Ratings Services	Miscellaneous	1408198
+HollyFrontier Corporation	HFC	Egan-Jones Ratings Company	Energy	48039
+NCR Corporation	NCR	Standard & Poor's Ratings Services	Miscellaneous	70866
+R.R. Donnelley & Sons Company	RRD	Fitch Ratings	Miscellaneous	29669
+Perrigo Company	PRGO	Moody's Investors Service	Health Care	1585364
+Flex Ltd.	FLEX	Moody's Investors Service	Technology	866374
+Broadcom Inc.	AVGO	Standard & Poor's Ratings Services	Technology	1730168
+BCE, Inc.	BCE	Moody's Investors Service	Public Utilities	718940
+Bottomline Technologies, Inc.	EPAY	Egan-Jones Ratings Company	Technology	1073349
+Deluxe Corporation	DLX	Moody's Investors Service	Consumer Durables	27996
+Acco Brands Corporation	ACCO	Fitch Ratings	Consumer Durables	712034
+L Brands, Inc.	LB	Egan-Jones Ratings Company	Consumer Services	701985
+Tupperware Brands Corporation	TUP	Standard & Poor's Ratings Services	Consumer Non-Durables	1008654
+GCP Applied Technologies Inc.	GCP	Standard & Poor's Ratings Services	Basic Industries	1644440
+Rite Aid Corporation	RAD	Egan-Jones Ratings Company	Health Care	84129
+Equinix, Inc.	EQIX	Standard & Poor's Ratings Services	Consumer Services	1101239
+Eastman Chemical Company	EMN	Egan-Jones Ratings Company	Basic Industries	915389
+S&P Global Inc.	SPGI	Egan-Jones Ratings Company	Finance	64040
+Coty Inc.	COTY	Moody's Investors Service	Consumer Non-Durables	1024305
+Lsb Industries Inc.	LXU	Standard & Poor's Ratings Services	Basic Industries	60714
+Exelon Corporation	EXC	Standard & Poor's Ratings Services	Public Utilities	1109357
+Caterpillar, Inc.	CAT	Standard & Poor's Ratings Services	Capital Goods	18230
+Total S.A.	TOT	DBRS	Energy	879764
+Colgate-Palmolive Company	CL	Egan-Jones Ratings Company	Consumer Non-Durables	21665
+Oracle Corporation	ORCL	Egan-Jones Ratings Company	Technology	-1
+Pepsico, Inc.	PEP	Standard & Poor's Ratings Services	Consumer Non-Durables	77476
+Eldorado Gold Corporation	EGO	Standard & Poor's Ratings Services	Basic Industries	918608
+W.R. Berkley Corporation	WRB	Moody's Investors Service	Finance	11544
+Flex Ltd.	FLEX	Standard & Poor's Ratings Services	Technology	866374
+Walt Disney Company (The)	DIS	Standard & Poor's Ratings Services	Consumer Services	1744489
+Biogen Inc.	BIIB	Standard & Poor's Ratings Services	Health Care	875045
+NewMarket Corporation	NEU	Moody's Investors Service	Basic Industries	1282637
+Kennedy-Wilson Holdings Inc.	KW	Standard & Poor's Ratings Services	Finance	1408100
+Olin Corporation	OLN	Moody's Investors Service	Basic Industries	74303
+Western Union Company (The)	WU	Moody's Investors Service	Miscellaneous	1365135
+QUALCOMM Incorporated	QCOM	Moody's Investors Service	Technology	804328
+Sonic Automotive, Inc.	SAH	Standard & Poor's Ratings Services	Consumer Durables	1043509
+HollyFrontier Corporation	HFC	Egan-Jones Ratings Company	Energy	48039
+Canadian National Railway Company	CNI	Moody's Investors Service	Transportation	16868
+Kellogg Company	K	Egan-Jones Ratings Company	Consumer Non-Durables	55067
+Southwestern Energy Company	SWN	Moody's Investors Service	Energy	7332
+Laredo Petroleum, Inc.	LPI	Standard & Poor's Ratings Services	Energy	1528129
+Kratos Defense & Security Solutions, Inc.	KTOS	Standard & Poor's Ratings Services	Capital Goods	1069258
+Beacon Roofing Supply, Inc.	BECN	Standard & Poor's Ratings Services	Consumer Services	1124941
+Enbridge Inc	ENB	Moody's Investors Service	Energy	895728
+Aon plc	AON	Egan-Jones Ratings Company	Finance	315293
+Vishay Intertechnology, Inc.	VSH	Standard & Poor's Ratings Services	Capital Goods	103730
+Ciena Corporation	CIEN	Egan-Jones Ratings Company	Public Utilities	936395
+Briggs & Stratton Corporation	BGG	Egan-Jones Ratings Company	Energy	14195
+CVS Health Corporation	CVS	Moody's Investors Service	Health Care	64803
+Southwest Gas Holdings, Inc.	SWX	Standard & Poor's Ratings Services	Public Utilities	1692115
+Viavi Solutions Inc.	VIAV	Egan-Jones Ratings Company	Technology	912093
+Sabre Corporation	SABR	Moody's Investors Service	Technology	1597033
+Phillips 66	PSX	Egan-Jones Ratings Company	Energy	1534701
+Costco Wholesale Corporation	COST	Moody's Investors Service	Consumer Services	909832
+Clorox Company (The)	CLX	Moody's Investors Service	Consumer Durables	21076
+IAC/InterActiveCorp	IAC	Standard & Poor's Ratings Services	Consumer Services	1800227
+Lattice Semiconductor Corporation	LSCC	Standard & Poor's Ratings Services	Technology	855658
+Pioneer Natural Resources Company	PXD	Moody's Investors Service	Energy	1038357
+CF Industries Holdings, Inc.	CF	Standard & Poor's Ratings Services	Basic Industries	1324404
+Hess Corporation	HES	Egan-Jones Ratings Company	Energy	4447
+PPL Corporation	PPL	Egan-Jones Ratings Company	Public Utilities	922224
+Avery Dennison Corporation	AVY	Egan-Jones Ratings Company	Consumer Durables	8818
+VeriSign, Inc.	VRSN	Standard & Poor's Ratings Services	Technology	1014473
+Teleflex Incorporated	TFX	Standard & Poor's Ratings Services	Health Care	96943
+Orion Engineered Carbons S.A	OEC	Moody's Investors Service	Basic Industries	1609804
+Campbell Soup Company	CPB	Egan-Jones Ratings Company	Consumer Non-Durables	16732
+Kronos Worldwide Inc	KRO	Standard & Poor's Ratings Services	Basic Industries	1257640
+Kennametal Inc.	KMT	Egan-Jones Ratings Company	Capital Goods	55242
+IRSA Propiedades Comerciales S.A.	IRCP	Fitch Ratings	Consumer Services	1128173
+Martin Marietta Materials, Inc.	MLM	Egan-Jones Ratings Company	Basic Industries	916076
+NXP Semiconductors N.V.	NXPI	Standard & Poor's Ratings Services	Technology	1413447
+United States Steel Corporation	X	Egan-Jones Ratings Company	Basic Industries	1163302
+Walt Disney Company (The)	DIS	Standard & Poor's Ratings Services	Consumer Services	1744489
+Live Nation Entertainment, Inc.	LYV	Standard & Poor's Ratings Services	Consumer Services	1335258
+Resolute Forest Products Inc.	RFP	Standard & Poor's Ratings Services	Basic Industries	1393066
+SCIENCE APPLICATIONS INTERNATIONAL CORPORATION	SAIC	Standard & Poor's Ratings Services	Technology	1571123
+Sonic Automotive, Inc.	SAH	Standard & Poor's Ratings Services	Consumer Durables	1043509
+Hershey Company (The)	HSY	Moody's Investors Service	Consumer Non-Durables	47111
+Advanced Micro Devices, Inc.	AMD	Standard & Poor's Ratings Services	Technology	2488
+Equifax, Inc.	EFX	Egan-Jones Ratings Company	Finance	33185
+Norfolk Southern Corporation	NSC	Standard & Poor's Ratings Services	Transportation	702165
+Target Corporation	TGT	Standard & Poor's Ratings Services	Consumer Services	27419
+Fortis Inc.	FTS	Moody's Investors Service	Public Utilities	1666175
+DTE Energy Company	DTE	Egan-Jones Ratings Company	Public Utilities	936340
+Flowserve Corporation	FLS	Moody's Investors Service	Capital Goods	30625
+Atmos Energy Corporation	ATO	Egan-Jones Ratings Company	Public Utilities	731802
+Hanger, Inc.	HNGR	Egan-Jones Ratings Company	Health Care	722723
+Lennox International, Inc.	LII	Moody's Investors Service	Capital Goods	1069202
+Hanger, Inc.	HNGR	Egan-Jones Ratings Company	Health Care	722723
+Biogen Inc.	BIIB	Moody's Investors Service	Health Care	875045
+Genesis Energy, L.P.	GEL	Moody's Investors Service	Energy	1022321
+Murphy Oil Corporation	MUR	Moody's Investors Service	Energy	717423
+Centene Corporation	CNC	Moody's Investors Service	Health Care	1071739
+Huntington Ingalls Industries, Inc.	HII	Standard & Poor's Ratings Services	Capital Goods	1501585
+Brunswick Corporation	BC	Fitch Ratings	Energy	14930
+TEGNA Inc.	TGNA	Standard & Poor's Ratings Services	Consumer Services	39899
+Asbury Automotive Group Inc	ABG	Standard & Poor's Ratings Services	Consumer Durables	1144980
+PolyOne Corporation	POL	Egan-Jones Ratings Company	Basic Industries	1122976
+Edison International	EIX	Egan-Jones Ratings Company	Public Utilities	827052
+Tutor Perini Corporation	TPC	Standard & Poor's Ratings Services	Basic Industries	77543
+Entergy Corporation	ETR	Egan-Jones Ratings Company	Public Utilities	65984
+Nuance Communications, Inc.	NUAN	Standard & Poor's Ratings Services	Technology	1002517
+NCR Corporation	NCR	Standard & Poor's Ratings Services	Miscellaneous	70866
+Marathon Petroleum Corporation	MPC	Moody's Investors Service	Energy	1510295
+Churchill Downs, Incorporated	CHDN	Moody's Investors Service	Consumer Services	20212
+Sysco Corporation	SYY	Egan-Jones Ratings Company	Consumer Non-Durables	96021
+Magna International, Inc.	MGA	Moody's Investors Service	Capital Goods	749098
+UnitedHealth Group Incorporated	UNH	Moody's Investors Service	Health Care	731766
+Owens & Minor, Inc.	OMI	Standard & Poor's Ratings Services	Health Care	75252
+Delta Air Lines, Inc.	DAL	Fitch Ratings	Transportation	27904
+Global Partners LP	GLP	Standard & Poor's Ratings Services	Energy	1323468
+Sonoco Products Company	SON	Egan-Jones Ratings Company	Consumer Durables	91767
+Valmont Industries, Inc.	VMI	Standard & Poor's Ratings Services	Capital Goods	102729
+Plains All American Pipeline, L.P.	PAA	Standard & Poor's Ratings Services	Energy	1070423
+Lamar Advertising Company	LAMR	Moody's Investors Service	Consumer Services	1090425
+Ingredion Incorporated	INGR	Moody's Investors Service	Consumer Non-Durables	1046257
+National Fuel Gas Company	NFG	Moody's Investors Service	Public Utilities	70145
+Canadian National Railway Company	CNI	Moody's Investors Service	Transportation	16868
+Corning Incorporated	GLW	Moody's Investors Service	Basic Industries	24741
+Equifax, Inc.	EFX	Moody's Investors Service	Finance	33185
+YRC Worldwide, Inc.	YRCW	Egan-Jones Ratings Company	Transportation	716006
+Salem Media Group, Inc.	SALM	Standard & Poor's Ratings Services	Consumer Services	1050606
+Caterpillar, Inc.	CAT	Egan-Jones Ratings Company	Capital Goods	18230
+Entergy Corporation	ETR	Moody's Investors Service	Public Utilities	65984
+International Game Technology	IGT	Egan-Jones Ratings Company	Consumer Services	1619762
+Fluor Corporation	FLR	Moody's Investors Service	Basic Industries	1124198
+BP p.l.c.	BP	Fitch Ratings	Energy	313807
+Union Pacific Corporation	UNP	Moody's Investors Service	Transportation	100885
+Exxon Mobil Corporation	XOM	Egan-Jones Ratings Company	Energy	34088
+Marathon Petroleum Corporation	MPC	Standard & Poor's Ratings Services	Energy	1510295
+Carpenter Technology Corporation	CRS	Moody's Investors Service	Basic Industries	17843
+Pitney Bowes Inc.	PBI	Egan-Jones Ratings Company	Miscellaneous	78814
+PPL Corporation	PPL	Egan-Jones Ratings Company	Public Utilities	922224
+Bunge Limited	BG	Standard & Poor's Ratings Services	Consumer Non-Durables	1144519
+Unisys Corporation	UIS	Egan-Jones Ratings Company	Technology	746838
+Atmos Energy Corporation	ATO	Moody's Investors Service	Public Utilities	731802
+BCE, Inc.	BCE	Egan-Jones Ratings Company	Public Utilities	718940
+Edison International	EIX	Egan-Jones Ratings Company	Public Utilities	827052
+NCR Corporation	NCR	Moody's Investors Service	Miscellaneous	70866
+Deere & Company	DE	Moody's Investors Service	Capital Goods	315189
+Magellan Midstream Partners L.P.	MMP	Egan-Jones Ratings Company	Energy	1126975
+VeriSign, Inc.	VRSN	Standard & Poor's Ratings Services	Technology	1014473
+Duke Energy Corporation	DUK	Egan-Jones Ratings Company	Public Utilities	1326160
+MTS Systems Corporation	MTSC	Moody's Investors Service	Capital Goods	68709
+Archer-Daniels-Midland Company	ADM	Moody's Investors Service	Consumer Non-Durables	7084
+Avista Corporation	AVA	Egan-Jones Ratings Company	Public Utilities	104918
+Sealed Air Corporation	SEE	Standard & Poor's Ratings Services	Basic Industries	1012100
+IDEX Corporation	IEX	Egan-Jones Ratings Company	Capital Goods	832101
+United States Steel Corporation	X	Moody's Investors Service	Basic Industries	1163302
+Vishay Intertechnology, Inc.	VSH	Standard & Poor's Ratings Services	Capital Goods	103730
+Central Garden & Pet Company	CENT	Egan-Jones Ratings Company	Consumer Durables	887733
+UGI Corporation	UGI	Egan-Jones Ratings Company	Public Utilities	884614
+Cincinnati Bell Inc	CBB	Moody's Investors Service	Public Utilities	716133
+Gulfport Energy Corporation	GPOR	Standard & Poor's Ratings Services	Energy	874499
+Enersys	ENS	Standard & Poor's Ratings Services	Consumer Non-Durables	1289308
+Whirlpool Corporation	WHR	Fitch Ratings	Consumer Durables	106640
+Baytex Energy Corp	BTE	Moody's Investors Service	Energy	1279495
+ENI S.p.A.	E	Standard & Poor's Ratings Services	Energy	1002242
+Schlumberger N.V.	SLB	Egan-Jones Ratings Company	Energy	87347
+Spire Inc.	SR	Egan-Jones Ratings Company	Public Utilities	1126956
+Dover Corporation	DOV	Moody's Investors Service	Technology	29905
+Pitney Bowes Inc.	PBI	Standard & Poor's Ratings Services	Miscellaneous	78814
+International Paper Company	IP	Egan-Jones Ratings Company	Basic Industries	51434
+General Motors Company	GM	Egan-Jones Ratings Company	Capital Goods	1467858
+Plains All American Pipeline, L.P.	PAA	Standard & Poor's Ratings Services	Energy	1070423
+Humana Inc.	HUM	Moody's Investors Service	Health Care	49071
+Arcos Dorados Holdings Inc.	ARCO	Fitch Ratings	Consumer Services	1508478
+Nokia Corporation	NOK	Standard & Poor's Ratings Services	Technology	924613
+National Fuel Gas Company	NFG	Moody's Investors Service	Public Utilities	70145
+Hill-Rom Holdings Inc	HRC	Standard & Poor's Ratings Services	Health Care	47518
+Post Holdings, Inc.	POST	Standard & Poor's Ratings Services	Consumer Non-Durables	1530950
+Eastman Kodak Company	KODK	Moody's Investors Service	Miscellaneous	31235
+Tronox Holdings plc	TROX	Moody's Investors Service	Basic Industries	1530804
+Cresud S.A.C.I.F. y A.	CRESY	Fitch Ratings	Finance	1034957
+Verizon Communications Inc.	VZ	Fitch Ratings	Public Utilities	732712
+Amkor Technology, Inc.	AMKR	Standard & Poor's Ratings Services	Technology	1047127
+New Gold Inc.	NGD	Standard & Poor's Ratings Services	Basic Industries	800166
+Mylan N.V.	MYL	Standard & Poor's Ratings Services	Health Care	1623613
+R.R. Donnelley & Sons Company	RRD	Egan-Jones Ratings Company	Miscellaneous	29669
+PayPal Holdings, Inc.	PYPL	Fitch Ratings	Miscellaneous	1633917
+MGM Resorts International	MGM	Moody's Investors Service	Consumer Services	789570
+Cincinnati Bell Inc	CBB	Egan-Jones Ratings Company	Public Utilities	716133
+Host Hotels & Resorts, Inc.	HST	Standard & Poor's Ratings Services	Consumer Services	1070750
+Pitney Bowes Inc.	PBI	Moody's Investors Service	Miscellaneous	78814
+Genesis Energy, L.P.	GEL	Moody's Investors Service	Energy	1022321
+Boyd Gaming Corporation	BYD	Fitch Ratings	Consumer Services	906553
+Helix Energy Solutions Group, Inc.	HLX	Egan-Jones Ratings Company	Energy	866829
+CMS Energy Corporation	CMS	Moody's Investors Service	Public Utilities	811156
+Duke Energy Corporation	DUK	Egan-Jones Ratings Company	Public Utilities	1326160
+CSX Corporation	CSX	Moody's Investors Service	Transportation	277948
+Carpenter Technology Corporation	CRS	Standard & Poor's Ratings Services	Basic Industries	17843
+Southern Copper Corporation	SCCO	Moody's Investors Service	Basic Industries	1001838
+Griffon Corporation	GFF	Standard & Poor's Ratings Services	Capital Goods	50725
+CVS Health Corporation	CVS	Egan-Jones Ratings Company	Health Care	64803
+Titan International, Inc.	TWI	Standard & Poor's Ratings Services	Basic Industries	899751
+Johnson Controls International plc	JCI	Egan-Jones Ratings Company	Consumer Services	833444
+IAC/InterActiveCorp	IAC	Standard & Poor's Ratings Services	Consumer Services	1800227
+IHS Markit Ltd.	INFO	Standard & Poor's Ratings Services	Technology	1598014
+Celanese Corporation	CE	Moody's Investors Service	Basic Industries	1306830
+Cooper Tire & Rubber Company	CTB	Egan-Jones Ratings Company	Consumer Durables	24491
+Beazer Homes USA, Inc.	BZH	Standard & Poor's Ratings Services	Capital Goods	915840
+Amgen Inc.	AMGN	Fitch Ratings	Health Care	318154
+Hill-Rom Holdings Inc	HRC	Standard & Poor's Ratings Services	Health Care	47518
+Bristol-Myers Squibb Company	BMY	Moody's Investors Service	Health Care	14272
+Pepsico, Inc.	PEP	Standard & Poor's Ratings Services	Consumer Non-Durables	77476
+Dollar General Corporation	DG	Moody's Investors Service	Consumer Services	29534
+Southern Company (The)	SO	Moody's Investors Service	Public Utilities	92122
+Commercial Vehicle Group, Inc.	CVGI	Standard & Poor's Ratings Services	Capital Goods	1290900
+Devon Energy Corporation	DVN	Egan-Jones Ratings Company	Energy	1090012
+Western Union Company (The)	WU	Moody's Investors Service	Miscellaneous	1365135
+Amgen Inc.	AMGN	Standard & Poor's Ratings Services	Health Care	318154
+Occidental Petroleum Corporation	OXY	Egan-Jones Ratings Company	Energy	797468
+Duke Energy Corporation	DUK	Egan-Jones Ratings Company	Public Utilities	1326160
+eBay Inc.	EBAY	Egan-Jones Ratings Company	Miscellaneous	1065088
+Valero Energy Corporation	VLO	Egan-Jones Ratings Company	Energy	1035002
+Scientific Games Corp	SGMS	Standard & Poor's Ratings Services	Technology	750004
+FirstEnergy Corp.	FE	Moody's Investors Service	Public Utilities	1031296
+Apache Corporation	APA	Moody's Investors Service	Energy	6769
+WPP plc	WPP	Egan-Jones Ratings Company	Technology	806968
+Archer-Daniels-Midland Company	ADM	Egan-Jones Ratings Company	Consumer Non-Durables	7084
+MGM Resorts International	MGM	Egan-Jones Ratings Company	Consumer Services	789570
+Schlumberger N.V.	SLB	Egan-Jones Ratings Company	Energy	87347
+Westlake Chemical Corporation	WLK	Standard & Poor's Ratings Services	Basic Industries	1262823
+Continental Resources, Inc.	CLR	Standard & Poor's Ratings Services	Energy	732834
+DTE Energy Company	DTE	Moody's Investors Service	Public Utilities	936340
+Nektar Therapeutics	NKTR	Egan-Jones Ratings Company	Health Care	906709
+Mohawk Industries, Inc.	MHK	Standard & Poor's Ratings Services	Consumer Durables	851968
+Marathon Oil Corporation	MRO	Moody's Investors Service	Energy	101778
+Masco Corporation	MAS	Fitch Ratings	Capital Goods	62996
+Owens Corning Inc	OC	Egan-Jones Ratings Company	Capital Goods	1370946
+Microsoft Corporation	MSFT	Moody's Investors Service	Technology	789019
+Xcel Energy Inc.	XEL	Egan-Jones Ratings Company	Public Utilities	72903
+Crane Co.	CR	Egan-Jones Ratings Company	Capital Goods	25445
+Service Corporation International	SCI	Egan-Jones Ratings Company	Consumer Services	89089
+Hub Group, Inc.	HUBG	Moody's Investors Service	Transportation	940942
+Century Aluminum Company	CENX	Moody's Investors Service	Basic Industries	949157
+Johnson Controls International plc	JCI	Egan-Jones Ratings Company	Consumer Services	833444
+Netflix, Inc.	NFLX	Standard & Poor's Ratings Services	Consumer Services	1065280
+Hyatt Hotels Corporation	H	Standard & Poor's Ratings Services	Consumer Services	1468174
+Accenture plc	ACN	Standard & Poor's Ratings Services	Miscellaneous	1467373
+FedEx Corporation	FDX	Egan-Jones Ratings Company	Transportation	1048911
+Rio Tinto Plc	RIO	Egan-Jones Ratings Company	Basic Industries	863064
+Cleveland-Cliffs Inc.	CLF	Moody's Investors Service	Basic Industries	764065
+Intuit Inc.	INTU	Standard & Poor's Ratings Services	Technology	896878
+Carpenter Technology Corporation	CRS	Egan-Jones Ratings Company	Basic Industries	17843
+Intuit Inc.	INTU	Egan-Jones Ratings Company	Technology	896878
+Murphy Oil Corporation	MUR	Egan-Jones Ratings Company	Energy	717423
+Commercial Metals Company	CMC	Egan-Jones Ratings Company	Basic Industries	22444
+Ball Corporation	BLL	Standard & Poor's Ratings Services	Consumer Durables	9389
+Flowserve Corporation	FLS	Egan-Jones Ratings Company	Capital Goods	30625
+Vector Group Ltd.	VGR	Standard & Poor's Ratings Services	Consumer Non-Durables	59440
+Magellan Midstream Partners L.P.	MMP	Egan-Jones Ratings Company	Energy	1126975
+Weyerhaeuser Company	WY	Moody's Investors Service	Consumer Services	106535
+Western Union Company (The)	WU	Moody's Investors Service	Miscellaneous	1365135
+Consolidated Communications Holdings, Inc.	CNSL	Standard & Poor's Ratings Services	Public Utilities	1304421
+NVR, Inc.	NVR	Moody's Investors Service	Capital Goods	906163
+Altria Group	MO	Moody's Investors Service	Consumer Non-Durables	764180
+Illinois Tool Works Inc.	ITW	Standard & Poor's Ratings Services	Technology	49826
+Belden Inc	BDC	Moody's Investors Service	Basic Industries	913142
+Avista Corporation	AVA	Egan-Jones Ratings Company	Public Utilities	104918
+Hyatt Hotels Corporation	H	Standard & Poor's Ratings Services	Consumer Services	1468174
+California Resources Corporation	CRC	Standard & Poor's Ratings Services	Energy	1609253
+Southwest Gas Holdings, Inc.	SWX	Fitch Ratings	Public Utilities	1692115
+Cabot Corporation	CBT	Egan-Jones Ratings Company	Basic Industries	16040
+ConocoPhillips	COP	Moody's Investors Service	Energy	1163165
+FirstEnergy Corp.	FE	Egan-Jones Ratings Company	Public Utilities	1031296
+Dover Corporation	DOV	Egan-Jones Ratings Company	Technology	29905
+General Electric Company	GE	Egan-Jones Ratings Company	Energy	40545
+Resolute Forest Products Inc.	RFP	Standard & Poor's Ratings Services	Basic Industries	1393066
+Scientific Games Corp	SGMS	Moody's Investors Service	Technology	750004
+Baxter International Inc.	BAX	Moody's Investors Service	Health Care	10456
+Equifax, Inc.	EFX	Egan-Jones Ratings Company	Finance	33185
+Plains All American Pipeline, L.P.	PAA	Egan-Jones Ratings Company	Energy	1070423
+Fidelity National Information Services, Inc.	FIS	Standard & Poor's Ratings Services	Miscellaneous	1136893
+Phillips 66	PSX	Standard & Poor's Ratings Services	Energy	1534701
+Occidental Petroleum Corporation	OXY	Moody's Investors Service	Energy	797468
+Brookdale Senior Living Inc.	BKD	Egan-Jones Ratings Company	Health Care	1332349
+Terex Corporation	TEX	Egan-Jones Ratings Company	Capital Goods	97216
+International Paper Company	IP	Moody's Investors Service	Basic Industries	51434
+Brookfield Renewable Partners L.P.	BEP	Standard & Poor's Ratings Services	Public Utilities	1533232
+SM Energy Company	SM	Standard & Poor's Ratings Services	Energy	893538
+Hess Corporation	HES	Egan-Jones Ratings Company	Energy	4447
+Sanmina Corporation	SANM	Moody's Investors Service	Technology	897723
+Exelon Corporation	EXC	Standard & Poor's Ratings Services	Public Utilities	1109357
+Beazer Homes USA, Inc.	BZH	Standard & Poor's Ratings Services	Capital Goods	915840
+Estee Lauder Companies, Inc. (The)	EL	Moody's Investors Service	Consumer Non-Durables	1001250
+Commercial Metals Company	CMC	Egan-Jones Ratings Company	Basic Industries	22444
+Universal Corporation	UVV	Egan-Jones Ratings Company	Consumer Services	102037
+Fiserv, Inc.	FISV	Standard & Poor's Ratings Services	Technology	798354
+General Dynamics Corporation	GD	Egan-Jones Ratings Company	Capital Goods	40533
+SS&C Technologies Holdings, Inc.	SSNC	Standard & Poor's Ratings Services	Technology	1402436
+Emerson Electric Company	EMR	Moody's Investors Service	Energy	32604
+Parker-Hannifin Corporation	PH	Standard & Poor's Ratings Services	Capital Goods	76334
+Lockheed Martin Corporation	LMT	Moody's Investors Service	Capital Goods	936468
+Boyd Gaming Corporation	BYD	Egan-Jones Ratings Company	Consumer Services	906553
+Progressive Corporation (The)	PGR	Moody's Investors Service	Finance	80661
+Walt Disney Company (The)	DIS	Standard & Poor's Ratings Services	Consumer Services	1744489
+Axalta Coating Systems Ltd.	AXTA	Moody's Investors Service	Basic Industries	1616862
+Minerals Technologies Inc.	MTX	Standard & Poor's Ratings Services	Basic Industries	891014
+Telefonica Brasil S.A.	VIV	Moody's Investors Service	Public Utilities	1066119
+Ecopetrol S.A.	EC	Standard & Poor's Ratings Services	Energy	1444406
+Concho Resources Inc.	CXO	Egan-Jones Ratings Company	Energy	1358071
+Colgate-Palmolive Company	CL	Egan-Jones Ratings Company	Consumer Non-Durables	21665
+Microsoft Corporation	MSFT	Standard & Poor's Ratings Services	Technology	789019
+Teleflex Incorporated	TFX	Standard & Poor's Ratings Services	Health Care	96943
+NorthWestern Corporation	NWE	Egan-Jones Ratings Company	Public Utilities	73088
+Live Nation Entertainment, Inc.	LYV	Standard & Poor's Ratings Services	Consumer Services	1335258
+GATX Corporation	GATX	Standard & Poor's Ratings Services	Consumer Services	40211
+Lam Research Corporation	LRCX	Moody's Investors Service	Technology	707549
+Western Digital Corporation	WDC	Standard & Poor's Ratings Services	Technology	106040
+Carnival Corporation	CCL	Standard & Poor's Ratings Services	Consumer Services	815097
+QEP Resources, Inc.	QEP	Standard & Poor's Ratings Services	Energy	1108827
+Imperial Oil Limited	IMO	DBRS	Energy	49938
+Weyerhaeuser Company	WY	Moody's Investors Service	Consumer Services	106535
+Danaher Corporation	DHR	Moody's Investors Service	Capital Goods	313616
+Group 1 Automotive, Inc.	GPI	Standard & Poor's Ratings Services	Consumer Durables	1031203
+Tutor Perini Corporation	TPC	Standard & Poor's Ratings Services	Basic Industries	77543
+Exelon Corporation	EXC	Standard & Poor's Ratings Services	Public Utilities	1109357
+Archer-Daniels-Midland Company	ADM	Egan-Jones Ratings Company	Consumer Non-Durables	7084
+Group 1 Automotive, Inc.	GPI	Standard & Poor's Ratings Services	Consumer Durables	1031203
+Chemed Corp.	CHE	Egan-Jones Ratings Company	Health Care	19584
+Whirlpool Corporation	WHR	Egan-Jones Ratings Company	Consumer Durables	106640
+Spire Inc.	SR	Egan-Jones Ratings Company	Public Utilities	1126956
+Thermo Fisher Scientific Inc	TMO	Fitch Ratings	Capital Goods	97745
+BorgWarner Inc.	BWA	Moody's Investors Service	Capital Goods	908255
+Griffon Corporation	GFF	Standard & Poor's Ratings Services	Capital Goods	50725
+Pinnacle West Capital Corporation	PNW	Egan-Jones Ratings Company	Public Utilities	764622
+Lam Research Corporation	LRCX	Moody's Investors Service	Technology	707549
+FMC Corporation	FMC	Egan-Jones Ratings Company	Basic Industries	37785
+QEP Resources, Inc.	QEP	Standard & Poor's Ratings Services	Energy	1108827
+Calumet Specialty Products Partners, L.P.	CLMT	Standard & Poor's Ratings Services	Energy	1340122
+Comcast Corporation	CCZ	Moody's Investors Service	Consumer Services	1166691
+Sonoco Products Company	SON	Egan-Jones Ratings Company	Consumer Durables	91767
+Wolverine World Wide, Inc.	WWW	Moody's Investors Service	Consumer Non-Durables	110471
+Builders FirstSource, Inc.	BLDR	Standard & Poor's Ratings Services	Consumer Services	1316835
+Commercial Vehicle Group, Inc.	CVGI	Standard & Poor's Ratings Services	Capital Goods	1290900
+ABB Ltd	ABB	Egan-Jones Ratings Company	Consumer Durables	1091587
+Laredo Petroleum, Inc.	LPI	Standard & Poor's Ratings Services	Energy	1528129
+Lsb Industries Inc.	LXU	Standard & Poor's Ratings Services	Basic Industries	60714
+Ecolab Inc.	ECL	Egan-Jones Ratings Company	Basic Industries	31462
+Emerson Electric Company	EMR	Moody's Investors Service	Energy	32604
+PVH Corp.	PVH	Egan-Jones Ratings Company	Consumer Non-Durables	78239
+Flowserve Corporation	FLS	Fitch Ratings	Capital Goods	30625
+Starbucks Corporation	SBUX	Standard & Poor's Ratings Services	Consumer Services	829224
+CMS Energy Corporation	CMS	Egan-Jones Ratings Company	Public Utilities	811156
+Compass Minerals International, Inc.	CMP	Standard & Poor's Ratings Services	Basic Industries	1227654
+ConAgra Brands, Inc.	CAG	Standard & Poor's Ratings Services	Consumer Non-Durables	23217
+Pitney Bowes Inc.	PBI	Egan-Jones Ratings Company	Miscellaneous	78814
+CSX Corporation	CSX	Egan-Jones Ratings Company	Transportation	277948
+Devon Energy Corporation	DVN	Standard & Poor's Ratings Services	Energy	1090012
+Target Corporation	TGT	Moody's Investors Service	Consumer Services	27419
+Louisiana-Pacific Corporation	LPX	Standard & Poor's Ratings Services	Basic Industries	60519
+BRF S.A.	BRFS	Standard & Poor's Ratings Services	Consumer Non-Durables	1122491
+NewMarket Corporation	NEU	Standard & Poor's Ratings Services	Basic Industries	1282637
+Edgewell Personal Care	EPC	Moody's Investors Service	Consumer Non-Durables	1096752
+Zoetis Inc.	ZTS	Standard & Poor's Ratings Services	Health Care	1555280
+Cenovus Energy Inc	CVE	Standard & Poor's Ratings Services	Energy	1475260
+Honeywell International Inc.	HON	Moody's Investors Service	Capital Goods	773840
+Exelon Corporation	EXC	Standard & Poor's Ratings Services	Public Utilities	1109357
+Rent-A-Center Inc.	RCII	Standard & Poor's Ratings Services	Technology	933036
+Ingredion Incorporated	INGR	Egan-Jones Ratings Company	Consumer Non-Durables	1046257
+Nucor Corporation	NUE	Moody's Investors Service	Basic Industries	73309
+Colgate-Palmolive Company	CL	Egan-Jones Ratings Company	Consumer Non-Durables	21665
+TEGNA Inc.	TGNA	Standard & Poor's Ratings Services	Consumer Services	39899
+AGCO Corporation	AGCO	Moody's Investors Service	Capital Goods	880266
+Eldorado Gold Corporation	EGO	Moody's Investors Service	Basic Industries	918608
+CSI Compressco LP	CCLP	Standard & Poor's Ratings Services	Energy	1449488
+Open Text Corporation	OTEX	Standard & Poor's Ratings Services	Technology	1002638
+Cenovus Energy Inc	CVE	Standard & Poor's Ratings Services	Energy	1475260
+Resolute Forest Products Inc.	RFP	Standard & Poor's Ratings Services	Basic Industries	1393066
+Bristol-Myers Squibb Company	BMY	Egan-Jones Ratings Company	Health Care	14272
+FTI Consulting, Inc.	FCN	Standard & Poor's Ratings Services	Consumer Services	887936
+DaVita Inc.	DVA	Moody's Investors Service	Health Care	927066
+General Dynamics Corporation	GD	Moody's Investors Service	Capital Goods	40533
+Select Medical Holdings Corporation	SEM	Moody's Investors Service	Health Care	1320414
+Barrick Gold Corporation	GOLD	Moody's Investors Service	Basic Industries	756894
+Boston Scientific Corporation	BSX	Moody's Investors Service	Health Care	885725
+International Paper Company	IP	Egan-Jones Ratings Company	Basic Industries	51434
+Live Nation Entertainment, Inc.	LYV	Standard & Poor's Ratings Services	Consumer Services	1335258
+Spirit Aerosystems Holdings, Inc.	SPR	Standard & Poor's Ratings Services	Capital Goods	1364885
+J.B. Hunt Transport Services, Inc.	JBHT	Egan-Jones Ratings Company	Transportation	728535
+Spire Inc.	SR	Egan-Jones Ratings Company	Public Utilities	1126956
+BRF S.A.	BRFS	Standard & Poor's Ratings Services	Consumer Non-Durables	1122491
+Dollar General Corporation	DG	Moody's Investors Service	Consumer Services	29534
+Target Corporation	TGT	Egan-Jones Ratings Company	Consumer Services	27419
+Eastman Chemical Company	EMN	Egan-Jones Ratings Company	Basic Industries	915389
+International Game Technology	IGT	Egan-Jones Ratings Company	Consumer Services	1619762
+Altria Group	MO	Moody's Investors Service	Consumer Non-Durables	764180
+International Business Machines Corporation	IBM	Standard & Poor's Ratings Services	Technology	51143
+Bunge Limited	BG	Egan-Jones Ratings Company	Consumer Non-Durables	1144519
+General Dynamics Corporation	GD	Egan-Jones Ratings Company	Capital Goods	40533
+Campbell Soup Company	CPB	Egan-Jones Ratings Company	Consumer Non-Durables	16732
+International Business Machines Corporation	IBM	Standard & Poor's Ratings Services	Technology	51143
+NCR Corporation	NCR	Standard & Poor's Ratings Services	Miscellaneous	70866
+Zebra Technologies Corporation	ZBRA	Standard & Poor's Ratings Services	Technology	877212
+NCR Corporation	NCR	Moody's Investors Service	Miscellaneous	70866
+Lear Corporation	LEA	Moody's Investors Service	Capital Goods	842162
+Alphabet Inc.	GOOG	Moody's Investors Service	Technology	1652044
+Flex Ltd.	FLEX	Moody's Investors Service	Technology	866374
+CDK Global, Inc.	CDK	Standard & Poor's Ratings Services	Miscellaneous	1609702
+Cogent Communications Holdings, Inc.	CCOI	Standard & Poor's Ratings Services	Consumer Services	1158324
+Unisys Corporation	UIS	Egan-Jones Ratings Company	Technology	746838
+Southern Company (The)	SO	Moody's Investors Service	Public Utilities	92122
+Verisk Analytics, Inc.	VRSK	Egan-Jones Ratings Company	Technology	1442145
+Occidental Petroleum Corporation	OXY	Moody's Investors Service	Energy	797468
+Horizon Global Corporation	HZN	Standard & Poor's Ratings Services	Capital Goods	1637655
+Textron Inc.	TXT	Standard & Poor's Ratings Services	Capital Goods	217346
+Range Resources Corporation	RRC	Egan-Jones Ratings Company	Energy	315852
+Eastman Chemical Company	EMN	Moody's Investors Service	Basic Industries	915389
+Nuance Communications, Inc.	NUAN	Standard & Poor's Ratings Services	Technology	1002517
+Vector Group Ltd.	VGR	Egan-Jones Ratings Company	Consumer Non-Durables	59440
+Phillips 66	PSX	Standard & Poor's Ratings Services	Energy	1534701
+PACCAR Inc.	PCAR	Standard & Poor's Ratings Services	Capital Goods	75362
+Freeport-McMoran, Inc.	FCX	Moody's Investors Service	Basic Industries	831259
+Comstock Resources, Inc.	CRK	Standard & Poor's Ratings Services	Energy	23194
+Starbucks Corporation	SBUX	Moody's Investors Service	Consumer Services	829224
+Black Hills Corporation	BKH	Moody's Investors Service	Public Utilities	1130464
+UGI Corporation	UGI	Egan-Jones Ratings Company	Public Utilities	884614
+Waste Management, Inc.	WM	Standard & Poor's Ratings Services	Public Utilities	823768
+Martin Marietta Materials, Inc.	MLM	Egan-Jones Ratings Company	Basic Industries	916076
+Chesapeake Energy Corporation	CHK	Standard & Poor's Ratings Services	Energy	895126
+Pepsico, Inc.	PEP	Standard & Poor's Ratings Services	Consumer Non-Durables	77476
+Coca-Cola European Partners plc	CCEP	Moody's Investors Service	Consumer Non-Durables	1650107
+Clearwater Paper Corporation	CLW	Moody's Investors Service	Basic Industries	1441236
+Cardtronics plc	CATM	Standard & Poor's Ratings Services	Miscellaneous	1671013
+Lennar Corporation	LEN	Moody's Investors Service	Basic Industries	920760
+SCIENCE APPLICATIONS INTERNATIONAL CORPORATION	SAIC	Moody's Investors Service	Technology	1571123
+EPR Properties	EPR	Standard & Poor's Ratings Services	Consumer Services	1045450
+Albany International Corporation	AIN	Egan-Jones Ratings Company	Basic Industries	819793
+OGE Energy Corp	OGE	Egan-Jones Ratings Company	Public Utilities	1021635
+UnitedHealth Group Incorporated	UNH	Moody's Investors Service	Health Care	731766
+Vulcan Materials Company	VMC	Moody's Investors Service	Basic Industries	1396009
+Southwest Gas Holdings, Inc.	SWX	Standard & Poor's Ratings Services	Public Utilities	1692115
+JetBlue Airways Corporation	JBLU	Egan-Jones Ratings Company	Transportation	1158463
+Weyerhaeuser Company	WY	Egan-Jones Ratings Company	Consumer Services	106535
+Hexcel Corporation	HXL	Standard & Poor's Ratings Services	Basic Industries	717605
+Arcos Dorados Holdings Inc.	ARCO	Moody's Investors Service	Consumer Services	1508478
+Reliance Steel & Aluminum Co.	RS	Egan-Jones Ratings Company	Basic Industries	861884
+Terex Corporation	TEX	Egan-Jones Ratings Company	Capital Goods	97216
+Resolute Forest Products Inc.	RFP	Standard & Poor's Ratings Services	Basic Industries	1393066
+Century Aluminum Company	CENX	Egan-Jones Ratings Company	Basic Industries	949157
+Baidu, Inc.	BIDU	Moody's Investors Service	Technology	1329099
+ITT Inc.	ITT	Moody's Investors Service	Capital Goods	216228
+Verint Systems Inc.	VRNT	Moody's Investors Service	Technology	1166388
+DaVita Inc.	DVA	Egan-Jones Ratings Company	Health Care	927066
+Noble Corporation	NE	Moody's Investors Service	Energy	1458891
+Cincinnati Bell Inc	CBB	Standard & Poor's Ratings Services	Public Utilities	716133
+Duke Energy Corporation	DUK	Moody's Investors Service	Public Utilities	1326160
+Black Hills Corporation	BKH	Moody's Investors Service	Public Utilities	1130464
+Belden Inc	BDC	Standard & Poor's Ratings Services	Basic Industries	913142
+Amphenol Corporation	APH	Moody's Investors Service	Capital Goods	820313
+Vishay Intertechnology, Inc.	VSH	Standard & Poor's Ratings Services	Capital Goods	103730
+UnitedHealth Group Incorporated	UNH	Moody's Investors Service	Health Care	731766
+Walgreens Boots Alliance, Inc.	WBA	Egan-Jones Ratings Company	Health Care	1618921
+Johnson Controls International plc	JCI	Moody's Investors Service	Consumer Services	833444
+Illinois Tool Works Inc.	ITW	Egan-Jones Ratings Company	Technology	49826
+Crown Castle International Corporation	CCI	Egan-Jones Ratings Company	Consumer Services	1051470
+Walt Disney Company (The)	DIS	Standard & Poor's Ratings Services	Consumer Services	1744489
+Tenet Healthcare Corporation	THC	Egan-Jones Ratings Company	Health Care	70318
+V.F. Corporation	VFC	Egan-Jones Ratings Company	Consumer Non-Durables	103379
+Thermo Fisher Scientific Inc	TMO	Egan-Jones Ratings Company	Capital Goods	97745
+Dollar General Corporation	DG	Moody's Investors Service	Consumer Services	29534
+Sempra Energy	SRE	Egan-Jones Ratings Company	Public Utilities	1032208
+El Paso Electric Company	EE	Egan-Jones Ratings Company	Public Utilities	31978
+Whiting Petroleum Corporation	WLL	Moody's Investors Service	Energy	1255474
+NiSource, Inc	NI	Egan-Jones Ratings Company	Public Utilities	1111711
+Boston Scientific Corporation	BSX	Egan-Jones Ratings Company	Health Care	885725
+ManTech International Corporation	MANT	Moody's Investors Service	Consumer Services	892537
+SEACOR Holdings, Inc.	CKH	Egan-Jones Ratings Company	Transportation	859598
+VeriSign, Inc.	VRSN	Standard & Poor's Ratings Services	Technology	1014473
+SCIENCE APPLICATIONS INTERNATIONAL CORPORATION	SAIC	Standard & Poor's Ratings Services	Technology	1571123
+Hormel Foods Corporation	HRL	Egan-Jones Ratings Company	Consumer Non-Durables	48465
+Gamestop Corporation	GME	Standard & Poor's Ratings Services	Consumer Services	1326380
+Freeport-McMoran, Inc.	FCX	Moody's Investors Service	Basic Industries	831259
+Corning Incorporated	GLW	Moody's Investors Service	Basic Industries	24741
+Allegheny Technologies Incorporated	ATI	Moody's Investors Service	Basic Industries	1018963
+Marathon Oil Corporation	MRO	Egan-Jones Ratings Company	Energy	101778
+Terex Corporation	TEX	Moody's Investors Service	Capital Goods	97216
+Kimberly-Clark Corporation	KMB	Egan-Jones Ratings Company	Consumer Durables	55785
+Bristol-Myers Squibb Company	BMY	Egan-Jones Ratings Company	Health Care	14272
+Atmos Energy Corporation	ATO	Egan-Jones Ratings Company	Public Utilities	731802
+Broadcom Inc.	AVGO	Moody's Investors Service	Technology	1730168
+NVIDIA Corporation	NVDA	Standard & Poor's Ratings Services	Technology	1045810
+Continental Resources, Inc.	CLR	Standard & Poor's Ratings Services	Energy	732834
+Teva Pharmaceutical Industries Limited	TEVA	Standard & Poor's Ratings Services	Health Care	818686
+Martin Midstream Partners L.P.	MMLP	Standard & Poor's Ratings Services	Energy	1176334
+EPR Properties	EPR	Standard & Poor's Ratings Services	Consumer Services	1045450
+Verisk Analytics, Inc.	VRSK	Egan-Jones Ratings Company	Technology	1442145
+Accenture plc	ACN	Standard & Poor's Ratings Services	Miscellaneous	1467373
+Compass Minerals International, Inc.	CMP	Standard & Poor's Ratings Services	Basic Industries	1227654
+General Dynamics Corporation	GD	Egan-Jones Ratings Company	Capital Goods	40533
+Archer-Daniels-Midland Company	ADM	Egan-Jones Ratings Company	Consumer Non-Durables	7084
+Norfolk Southern Corporation	NSC	Egan-Jones Ratings Company	Transportation	702165
+Visteon Corporation	VC	Standard & Poor's Ratings Services	Capital Goods	1111335
+Lockheed Martin Corporation	LMT	Moody's Investors Service	Capital Goods	936468
+RPM International Inc.	RPM	Egan-Jones Ratings Company	Basic Industries	110621
+Exelon Corporation	EXC	Fitch Ratings	Public Utilities	1109357
+Jabil Inc.	JBL	Egan-Jones Ratings Company	Technology	898293
+Marsh & McLennan Companies, Inc.	MMC	Egan-Jones Ratings Company	Finance	62709
+Calumet Specialty Products Partners, L.P.	CLMT	Standard & Poor's Ratings Services	Energy	1340122
+Griffon Corporation	GFF	Standard & Poor's Ratings Services	Capital Goods	50725
+Walgreens Boots Alliance, Inc.	WBA	Egan-Jones Ratings Company	Health Care	1618921
+Packaging Corporation of America	PKG	Moody's Investors Service	Consumer Durables	75677
+Costco Wholesale Corporation	COST	Egan-Jones Ratings Company	Consumer Services	909832
+R.R. Donnelley & Sons Company	RRD	Moody's Investors Service	Miscellaneous	29669
+Vector Group Ltd.	VGR	Standard & Poor's Ratings Services	Consumer Non-Durables	59440
+Wolverine World Wide, Inc.	WWW	Standard & Poor's Ratings Services	Consumer Non-Durables	110471
+Yamana Gold Inc.	AUY	Fitch Ratings	Basic Industries	1264089
+Commercial Vehicle Group, Inc.	CVGI	Standard & Poor's Ratings Services	Capital Goods	1290900
+Westinghouse Air Brake Technologies Corporation	WAB	Standard & Poor's Ratings Services	Capital Goods	943452
+Nabors Industries Ltd.	NBR	Moody's Investors Service	Energy	1163739
+CACI International, Inc.	CACI	Standard & Poor's Ratings Services	Technology	16058
+Babcock	BW	Standard & Poor's Ratings Services	Capital Goods	1630805
+Tronox Holdings plc	TROX	Moody's Investors Service	Basic Industries	1530804
+MDC Partners Inc.	MDCA	Standard & Poor's Ratings Services	Technology	876883
+EPR Properties	EPR	Standard & Poor's Ratings Services	Consumer Services	1045450
+Apple Inc.	AAPL	Standard & Poor's Ratings Services	Technology	320193
+Ryder System, Inc.	R	Standard & Poor's Ratings Services	Consumer Services	85961
+General Dynamics Corporation	GD	Moody's Investors Service	Capital Goods	40533
+Sealed Air Corporation	SEE	Moody's Investors Service	Basic Industries	1012100
+Republic Services, Inc.	RSG	Standard & Poor's Ratings Services	Public Utilities	1060391
+Norfolk Southern Corporation	NSC	Egan-Jones Ratings Company	Transportation	702165
+FMC Corporation	FMC	Egan-Jones Ratings Company	Basic Industries	37785
+Anthem, Inc.	ANTM	Egan-Jones Ratings Company	Health Care	1156039
+MDC Partners Inc.	MDCA	Standard & Poor's Ratings Services	Technology	876883
+Phillips 66 Partners LP	PSXP	Standard & Poor's Ratings Services	Energy	1572910
+Boston Scientific Corporation	BSX	Moody's Investors Service	Health Care	885725
+SPX Corporation	SPXC	Egan-Jones Ratings Company	Technology	88205
+BCE, Inc.	BCE	Egan-Jones Ratings Company	Public Utilities	718940
+Thermo Fisher Scientific Inc	TMO	Egan-Jones Ratings Company	Capital Goods	97745
+Starbucks Corporation	SBUX	Moody's Investors Service	Consumer Services	829224
+Edgewell Personal Care	EPC	Moody's Investors Service	Consumer Non-Durables	1096752
+Laboratory Corporation of America Holdings	LH	Moody's Investors Service	Health Care	920148
+GATX Corporation	GATX	Egan-Jones Ratings Company	Consumer Services	40211
+Tupperware Brands Corporation	TUP	Moody's Investors Service	Consumer Non-Durables	1008654
+Alkermes plc	ALKS	Standard & Poor's Ratings Services	Health Care	1520262
+International Business Machines Corporation	IBM	Standard & Poor's Ratings Services	Technology	51143
+Murphy Oil Corporation	MUR	Moody's Investors Service	Energy	717423
+Atlantic Power Corporation	AT	Moody's Investors Service	Energy	1419242
+CVS Health Corporation	CVS	Standard & Poor's Ratings Services	Health Care	64803
+Avista Corporation	AVA	Moody's Investors Service	Public Utilities	104918
+Chemed Corp.	CHE	Egan-Jones Ratings Company	Health Care	19584
+Trimble Inc.	TRMB	Moody's Investors Service	Capital Goods	864749
+Northrop Grumman Corporation	NOC	Egan-Jones Ratings Company	Capital Goods	1133421
+DaVita Inc.	DVA	Egan-Jones Ratings Company	Health Care	927066
+Dana Incorporated	DAN	Egan-Jones Ratings Company	Capital Goods	26780
+Flowserve Corporation	FLS	Fitch Ratings	Capital Goods	30625
+Sysco Corporation	SYY	Egan-Jones Ratings Company	Consumer Non-Durables	96021
+Jabil Inc.	JBL	Standard & Poor's Ratings Services	Technology	898293
+Eaton Corporation, PLC	ETN	Egan-Jones Ratings Company	Technology	1551182
+Allegheny Technologies Incorporated	ATI	Moody's Investors Service	Basic Industries	1018963
+Harsco Corporation	HSC	Egan-Jones Ratings Company	Consumer Services	45876
+Loews Corporation	L	Moody's Investors Service	Finance	60086
+PVH Corp.	PVH	Egan-Jones Ratings Company	Consumer Non-Durables	78239
+SEACOR Holdings, Inc.	CKH	Egan-Jones Ratings Company	Transportation	859598
+Universal Health Services, Inc.	UHS	Egan-Jones Ratings Company	Health Care	352915
+PVH Corp.	PVH	Standard & Poor's Ratings Services	Consumer Non-Durables	78239
+Compass Minerals International, Inc.	CMP	Standard & Poor's Ratings Services	Basic Industries	1227654
+Domtar Corporation	UFS	Egan-Jones Ratings Company	Basic Industries	1381531
+Plains All American Pipeline, L.P.	PAA	Egan-Jones Ratings Company	Energy	1070423
+Public Service Enterprise Group Incorporated	PEG	Moody's Investors Service	Public Utilities	788784
+Ingredion Incorporated	INGR	Egan-Jones Ratings Company	Consumer Non-Durables	1046257
+DTE Energy Company	DTE	Moody's Investors Service	Public Utilities	936340
+Westinghouse Air Brake Technologies Corporation	WAB	Moody's Investors Service	Capital Goods	943452
+Omnicom Group Inc.	OMC	Egan-Jones Ratings Company	Technology	29989
+Cummins Inc.	CMI	Egan-Jones Ratings Company	Energy	26172
+Titan International, Inc.	TWI	Standard & Poor's Ratings Services	Basic Industries	899751
+Alliant Energy Corporation	LNT	Egan-Jones Ratings Company	Public Utilities	352541
+Comcast Corporation	CCZ	Moody's Investors Service	Consumer Services	1166691
+Xylem Inc.	XYL	Moody's Investors Service	Capital Goods	1524472
+Anthem, Inc.	ANTM	Egan-Jones Ratings Company	Health Care	1156039
+NGL ENERGY PARTNERS LP	NGL	Standard & Poor's Ratings Services	Energy	1504461
+Live Nation Entertainment, Inc.	LYV	Standard & Poor's Ratings Services	Consumer Services	1335258
+Oasis Petroleum Inc.	OAS	Moody's Investors Service	Energy	1486159
+Stericycle, Inc.	SRCL	Standard & Poor's Ratings Services	Basic Industries	861878
+FedEx Corporation	FDX	Egan-Jones Ratings Company	Transportation	1048911
+AT&T Inc.	T	Standard & Poor's Ratings Services	Public Utilities	732717
+Altria Group	MO	Moody's Investors Service	Consumer Non-Durables	764180
+Dana Incorporated	DAN	Egan-Jones Ratings Company	Capital Goods	26780
+Service Corporation International	SCI	Egan-Jones Ratings Company	Consumer Services	89089
+J.M. Smucker Company (The)	SJM	Moody's Investors Service	Consumer Non-Durables	91419
+Noble Corporation	NE	Moody's Investors Service	Energy	1458891
+Parker-Hannifin Corporation	PH	Standard & Poor's Ratings Services	Capital Goods	76334
+Lennar Corporation	LEN	Moody's Investors Service	Basic Industries	920760
+Xcel Energy Inc.	XEL	Moody's Investors Service	Public Utilities	72903
+TEGNA Inc.	TGNA	Standard & Poor's Ratings Services	Consumer Services	39899
+Commercial Metals Company	CMC	Egan-Jones Ratings Company	Basic Industries	22444
+Brookfield Renewable Partners L.P.	BEP	Standard & Poor's Ratings Services	Public Utilities	1533232
+PBF Logistics LP	PBFX	Standard & Poor's Ratings Services	Energy	1582568
+MagnaChip Semiconductor Corporation	MX	Moody's Investors Service	Technology	1325702
+Weyerhaeuser Company	WY	Egan-Jones Ratings Company	Consumer Services	106535
+Clorox Company (The)	CLX	Fitch Ratings	Consumer Durables	21076
+Olin Corporation	OLN	Egan-Jones Ratings Company	Basic Industries	74303
+Devon Energy Corporation	DVN	Egan-Jones Ratings Company	Energy	1090012
+Intel Corporation	INTC	Fitch Ratings	Technology	50863
+W.R. Berkley Corporation	WRB	Moody's Investors Service	Finance	11544
+Amkor Technology, Inc.	AMKR	Standard & Poor's Ratings Services	Technology	1047127
+Boyd Gaming Corporation	BYD	Standard & Poor's Ratings Services	Consumer Services	906553
+Central Garden & Pet Company	CENT	Egan-Jones Ratings Company	Consumer Durables	887733
+Booz Allen Hamilton Holding Corporation	BAH	Moody's Investors Service	Consumer Services	1443646
+Halliburton Company	HAL	Moody's Investors Service	Energy	45012
+Thermo Fisher Scientific Inc	TMO	Egan-Jones Ratings Company	Capital Goods	97745
+Unisys Corporation	UIS	Moody's Investors Service	Technology	746838
+Cresud S.A.C.I.F. y A.	CRESY	Fitch Ratings	Finance	1034957
+Orange	ORAN	Fitch Ratings	Public Utilities	1038143
+Oracle Corporation	ORCL	Egan-Jones Ratings Company	Technology	-1
+Oceaneering International, Inc.	OII	Standard & Poor's Ratings Services	Energy	73756
+Williams Companies, Inc. (The)	WMB	Standard & Poor's Ratings Services	Public Utilities	107263
+Corning Incorporated	GLW	Moody's Investors Service	Basic Industries	24741
+Masonite International Corporation	DOOR	Standard & Poor's Ratings Services	Basic Industries	893691
+Tutor Perini Corporation	TPC	Standard & Poor's Ratings Services	Basic Industries	77543
+Nustar Energy L.P.	NS	Moody's Investors Service	Energy	1110805
+Xerox Holdings Corporation	XRX	Egan-Jones Ratings Company	Technology	1770450
+Union Pacific Corporation	UNP	Egan-Jones Ratings Company	Transportation	100885
+PACCAR Inc.	PCAR	Standard & Poor's Ratings Services	Capital Goods	75362
+Penske Automotive Group, Inc.	PAG	Standard & Poor's Ratings Services	Consumer Durables	1019849
+Kratos Defense & Security Solutions, Inc.	KTOS	Standard & Poor's Ratings Services	Capital Goods	1069258
+Cummins Inc.	CMI	Standard & Poor's Ratings Services	Energy	26172
+McKesson Corporation	MCK	Moody's Investors Service	Health Care	927653
+CoreLogic, Inc.	CLGX	Standard & Poor's Ratings Services	Technology	36047
+Enersys	ENS	Moody's Investors Service	Consumer Non-Durables	1289308
+AMC Networks Inc.	AMCX	Standard & Poor's Ratings Services	Consumer Services	1514991
+TE Connectivity Ltd.	TEL	Egan-Jones Ratings Company	Technology	1385157
+Orange	ORAN	Moody's Investors Service	Public Utilities	1038143
+GATX Corporation	GATX	Egan-Jones Ratings Company	Consumer Services	40211
+CoreLogic, Inc.	CLGX	Standard & Poor's Ratings Services	Technology	36047
+HD Supply Holdings, Inc.	HDS	Standard & Poor's Ratings Services	Consumer Services	1573097
+Humana Inc.	HUM	Moody's Investors Service	Health Care	49071
+Owens Corning Inc	OC	Standard & Poor's Ratings Services	Capital Goods	1370946
+W&T Offshore, Inc.	WTI	Standard & Poor's Ratings Services	Energy	1288403
+Enterprise Products Partners L.P.	EPD	Egan-Jones Ratings Company	Public Utilities	1061219
+OGE Energy Corp	OGE	Moody's Investors Service	Public Utilities	1021635
+British American Tobacco p.l.c.	BTI	Standard & Poor's Ratings Services	Consumer Non-Durables	1303523
+Southwestern Energy Company	SWN	Moody's Investors Service	Energy	7332
+EQT Corporation	EQT	Moody's Investors Service	Energy	33213
+NorthWestern Corporation	NWE	Standard & Poor's Ratings Services	Public Utilities	73088
+OGE Energy Corp	OGE	Moody's Investors Service	Public Utilities	1021635
+Freeport-McMoran, Inc.	FCX	Moody's Investors Service	Basic Industries	831259
+Starbucks Corporation	SBUX	Egan-Jones Ratings Company	Consumer Services	829224
+Canadian National Railway Company	CNI	Moody's Investors Service	Transportation	16868
+Nektar Therapeutics	NKTR	Egan-Jones Ratings Company	Health Care	906709
+Ion Geophysical Corporation	IO	Standard & Poor's Ratings Services	Energy	866609
+Centrus Energy Corp.	LEU	Egan-Jones Ratings Company	Basic Industries	1065059
+Concho Resources Inc.	CXO	Standard & Poor's Ratings Services	Energy	1358071
+Reliance Steel & Aluminum Co.	RS	Standard & Poor's Ratings Services	Basic Industries	861884
+Comcast Corporation	CCZ	Moody's Investors Service	Consumer Services	1166691
+Otter Tail Corporation	OTTR	Egan-Jones Ratings Company	Public Utilities	1466593
+Cresud S.A.C.I.F. y A.	CRESY	Fitch Ratings	Finance	1034957
+Whirlpool Corporation	WHR	Standard & Poor's Ratings Services	Consumer Durables	106640
+Kennedy-Wilson Holdings Inc.	KW	Standard & Poor's Ratings Services	Finance	1408100
+Laredo Petroleum, Inc.	LPI	Standard & Poor's Ratings Services	Energy	1528129
+Visteon Corporation	VC	Standard & Poor's Ratings Services	Capital Goods	1111335
+Netflix, Inc.	NFLX	Standard & Poor's Ratings Services	Consumer Services	1065280
+Group 1 Automotive, Inc.	GPI	Standard & Poor's Ratings Services	Consumer Durables	1031203
+Exelon Corporation	EXC	Egan-Jones Ratings Company	Public Utilities	1109357
+Equity Residential	EQR	Egan-Jones Ratings Company	Consumer Services	906107
+Owens Corning Inc	OC	Standard & Poor's Ratings Services	Capital Goods	1370946
+IRSA Propiedades Comerciales S.A.	IRCP	Fitch Ratings	Consumer Services	1128173
+PDC Energy, Inc.	PDCE	Moody's Investors Service	Energy	77877
+Transocean Ltd.	RIG	Moody's Investors Service	Energy	1451505
+Lear Corporation	LEA	Egan-Jones Ratings Company	Capital Goods	842162
+Great Lakes Dredge & Dock Corporation	GLDD	Standard & Poor's Ratings Services	Basic Industries	1372020
+Verizon Communications Inc.	VZ	Fitch Ratings	Public Utilities	732712
+CSX Corporation	CSX	Moody's Investors Service	Transportation	277948
+Vulcan Materials Company	VMC	Egan-Jones Ratings Company	Basic Industries	1396009
+Corning Incorporated	GLW	Moody's Investors Service	Basic Industries	24741
+United States Steel Corporation	X	Moody's Investors Service	Basic Industries	1163302
+WEC Energy Group, Inc.	WEC	Egan-Jones Ratings Company	Public Utilities	783325
+ManpowerGroup	MAN	Standard & Poor's Ratings Services	Technology	871763
+Kirby Corporation	KEX	Moody's Investors Service	Consumer Services	56047
+W&T Offshore, Inc.	WTI	Standard & Poor's Ratings Services	Energy	1288403
+Ion Geophysical Corporation	IO	Standard & Poor's Ratings Services	Energy	866609
+Helix Energy Solutions Group, Inc.	HLX	Egan-Jones Ratings Company	Energy	866829
+Bristol-Myers Squibb Company	BMY	Egan-Jones Ratings Company	Health Care	14272
+ENI S.p.A.	E	Fitch Ratings	Energy	1002242
+International Business Machines Corporation	IBM	Standard & Poor's Ratings Services	Technology	51143
+OGE Energy Corp	OGE	Egan-Jones Ratings Company	Public Utilities	1021635
+Waste Connections, Inc.	WCN	Standard & Poor's Ratings Services	Public Utilities	1318220
+Cummins Inc.	CMI	Standard & Poor's Ratings Services	Energy	26172
+Air Products and Chemicals, Inc.	APD	Egan-Jones Ratings Company	Basic Industries	2969
+Philip Morris International Inc	PM	Moody's Investors Service	Consumer Non-Durables	1413329
+ON Semiconductor Corporation	ON	Moody's Investors Service	Technology	1097864
+CACI International, Inc.	CACI	Standard & Poor's Ratings Services	Technology	16058
+Darling Ingredients Inc.	DAR	Moody's Investors Service	Consumer Non-Durables	916540
+Colfax Corporation	CFX	Moody's Investors Service	Capital Goods	1420800
+Clearwater Paper Corporation	CLW	Moody's Investors Service	Basic Industries	1441236
+MBIA, Inc.	MBI	Moody's Investors Service	Finance	814585
+BCE, Inc.	BCE	Egan-Jones Ratings Company	Public Utilities	718940
+Genpact Limited	G	Standard & Poor's Ratings Services	Consumer Services	1398659
+Johnson & Johnson	JNJ	Egan-Jones Ratings Company	Health Care	200406
+Timken Company (The)	TKR	Moody's Investors Service	Capital Goods	98362
+Briggs & Stratton Corporation	BGG	Egan-Jones Ratings Company	Energy	14195
+Host Hotels & Resorts, Inc.	HST	Standard & Poor's Ratings Services	Consumer Services	1070750
+Johnson Controls International plc	JCI	Egan-Jones Ratings Company	Consumer Services	833444
+Sanmina Corporation	SANM	Standard & Poor's Ratings Services	Technology	897723
+Crown Castle International Corporation	CCI	Standard & Poor's Ratings Services	Consumer Services	1051470
+PLDT Inc.	PHI	Standard & Poor's Ratings Services	Public Utilities	78150
+Bunge Limited	BG	Standard & Poor's Ratings Services	Consumer Non-Durables	1144519
+Mercer International Inc.	MERC	Moody's Investors Service	Basic Industries	1333274
+Xerox Holdings Corporation	XRX	Egan-Jones Ratings Company	Technology	1770450
+Halliburton Company	HAL	Moody's Investors Service	Energy	45012
+Acco Brands Corporation	ACCO	Egan-Jones Ratings Company	Consumer Durables	712034
+Newell Brands Inc.	NWL	Standard & Poor's Ratings Services	Consumer Non-Durables	814453
+Service Corporation International	SCI	Egan-Jones Ratings Company	Consumer Services	89089
+MGM Resorts International	MGM	Standard & Poor's Ratings Services	Consumer Services	789570
+ON Semiconductor Corporation	ON	Standard & Poor's Ratings Services	Technology	1097864
+Gray Television, Inc.	GTN	Standard & Poor's Ratings Services	Consumer Services	43196
+Kimberly-Clark Corporation	KMB	Moody's Investors Service	Consumer Durables	55785
+Alkermes plc	ALKS	Standard & Poor's Ratings Services	Health Care	1520262
+Philip Morris International Inc	PM	Standard & Poor's Ratings Services	Consumer Non-Durables	1413329
+Cabot Corporation	CBT	Egan-Jones Ratings Company	Basic Industries	16040
+U.S. Silica Holdings, Inc.	SLCA	Standard & Poor's Ratings Services	Basic Industries	1524741
+Magellan Midstream Partners L.P.	MMP	Egan-Jones Ratings Company	Energy	1126975
+ProAssurance Corporation	PRA	Moody's Investors Service	Finance	1127703
+AGCO Corporation	AGCO	Egan-Jones Ratings Company	Capital Goods	880266
+American Airlines Group, Inc.	AAL	Moody's Investors Service	Transportation	6201
+Broadridge Financial Solutions, Inc.	BR	Moody's Investors Service	Miscellaneous	1383312
+Sealed Air Corporation	SEE	Standard & Poor's Ratings Services	Basic Industries	1012100
+PACCAR Inc.	PCAR	Moody's Investors Service	Capital Goods	75362
+Quest Diagnostics Incorporated	DGX	Egan-Jones Ratings Company	Health Care	1022079
+Vista Outdoor Inc.	VSTO	Standard & Poor's Ratings Services	Capital Goods	1616318
+RPM International Inc.	RPM	Egan-Jones Ratings Company	Basic Industries	110621
+Murphy Oil Corporation	MUR	Fitch Ratings	Energy	717423
+Baxter International Inc.	BAX	Egan-Jones Ratings Company	Health Care	10456
+WPP plc	WPP	Egan-Jones Ratings Company	Technology	806968
+Tenet Healthcare Corporation	THC	Standard & Poor's Ratings Services	Health Care	70318
+Cogent Communications Holdings, Inc.	CCOI	Standard & Poor's Ratings Services	Consumer Services	1158324
+Hilton Worldwide Holdings Inc.	HLT	Egan-Jones Ratings Company	Consumer Services	1585689
+PRA Group, Inc.	PRAA	Moody's Investors Service	Finance	1185348
+Salem Media Group, Inc.	SALM	Standard & Poor's Ratings Services	Consumer Services	1050606
+MSCI Inc	MSCI	Moody's Investors Service	Miscellaneous	1408198
+Valvoline Inc.	VVV	Standard & Poor's Ratings Services	Basic Industries	1674910
+Olin Corporation	OLN	Egan-Jones Ratings Company	Basic Industries	74303
+Lennar Corporation	LEN	Moody's Investors Service	Basic Industries	920760
+L Brands, Inc.	LB	Egan-Jones Ratings Company	Consumer Services	701985
+Navios Maritime Holdings Inc.	NM	Standard & Poor's Ratings Services	Transportation	1333172
+Harsco Corporation	HSC	Moody's Investors Service	Consumer Services	45876
+Philip Morris International Inc	PM	Standard & Poor's Ratings Services	Consumer Non-Durables	1413329
+Trinity Industries, Inc.	TRN	Standard & Poor's Ratings Services	Capital Goods	99780
+Ball Corporation	BLL	Egan-Jones Ratings Company	Consumer Durables	9389
+Steelcase Inc.	SCS	Moody's Investors Service	Consumer Durables	1050825
+Dover Corporation	DOV	Egan-Jones Ratings Company	Technology	29905
+Babcock	BW	Standard & Poor's Ratings Services	Capital Goods	1630805
+Whiting Petroleum Corporation	WLL	Egan-Jones Ratings Company	Energy	1255474
+Hanesbrands Inc.	HBI	Egan-Jones Ratings Company	Consumer Services	1359841
+Entravision Communications Corporation	EVC	Standard & Poor's Ratings Services	Consumer Services	1109116
+Tutor Perini Corporation	TPC	Moody's Investors Service	Basic Industries	77543
+Mohawk Industries, Inc.	MHK	Standard & Poor's Ratings Services	Consumer Durables	851968
+FTI Consulting, Inc.	FCN	Standard & Poor's Ratings Services	Consumer Services	887936
+Westinghouse Air Brake Technologies Corporation	WAB	Moody's Investors Service	Capital Goods	943452
+Eaton Corporation, PLC	ETN	Egan-Jones Ratings Company	Technology	1551182
+Fidelity National Information Services, Inc.	FIS	Standard & Poor's Ratings Services	Miscellaneous	1136893
+Gamestop Corporation	GME	Standard & Poor's Ratings Services	Consumer Services	1326380
+Pitney Bowes Inc.	PBI	Standard & Poor's Ratings Services	Miscellaneous	78814
+Duke Energy Corporation	DUK	Egan-Jones Ratings Company	Public Utilities	1326160
+Costco Wholesale Corporation	COST	Egan-Jones Ratings Company	Consumer Services	909832
+Tiffany & Co.	TIF	Fitch Ratings	Consumer Services	98246
+MagnaChip Semiconductor Corporation	MX	Moody's Investors Service	Technology	1325702
+Texas Instruments Incorporated	TXN	Egan-Jones Ratings Company	Technology	97476
+Pitney Bowes Inc.	PBI	Standard & Poor's Ratings Services	Miscellaneous	78814
+CACI International, Inc.	CACI	Standard & Poor's Ratings Services	Technology	16058
+Cintas Corporation	CTAS	Egan-Jones Ratings Company	Consumer Non-Durables	723254
+Calumet Specialty Products Partners, L.P.	CLMT	Standard & Poor's Ratings Services	Energy	1340122
+SPX Corporation	SPXC	Fitch Ratings	Technology	88205
+ENI S.p.A.	E	Egan-Jones Ratings Company	Energy	1002242
+Cogent Communications Holdings, Inc.	CCOI	Standard & Poor's Ratings Services	Consumer Services	1158324
+Entercom Communications Corp.	ETM	Moody's Investors Service	Consumer Services	1067837
+PVH Corp.	PVH	Egan-Jones Ratings Company	Consumer Non-Durables	78239
+Xinyuan Real Estate Co Ltd	XIN	Standard & Poor's Ratings Services	Basic Industries	1398453
+Apache Corporation	APA	Egan-Jones Ratings Company	Energy	6769
+Bed Bath & Beyond Inc.	BBBY	Standard & Poor's Ratings Services	Consumer Services	886158
+Black Hills Corporation	BKH	Moody's Investors Service	Public Utilities	1130464
+VeriSign, Inc.	VRSN	Standard & Poor's Ratings Services	Technology	1014473
+Crown Castle International Corporation	CCI	Fitch Ratings	Consumer Services	1051470
+New Gold Inc.	NGD	Standard & Poor's Ratings Services	Basic Industries	800166
+RPM International Inc.	RPM	Fitch Ratings	Basic Industries	110621
+Range Resources Corporation	RRC	Standard & Poor's Ratings Services	Energy	315852
+Brinker International, Inc.	EAT	Standard & Poor's Ratings Services	Consumer Services	703351
+Kratos Defense & Security Solutions, Inc.	KTOS	Standard & Poor's Ratings Services	Capital Goods	1069258
+Hyatt Hotels Corporation	H	Moody's Investors Service	Consumer Services	1468174
+Domtar Corporation	UFS	Moody's Investors Service	Basic Industries	1381531
+FTI Consulting, Inc.	FCN	Standard & Poor's Ratings Services	Consumer Services	887936
+Cincinnati Bell Inc	CBB	Egan-Jones Ratings Company	Public Utilities	716133
+Starbucks Corporation	SBUX	Moody's Investors Service	Consumer Services	829224
+Tempur Sealy International, Inc.	TPX	Standard & Poor's Ratings Services	Consumer Durables	1206264
+Reliance Steel & Aluminum Co.	RS	Standard & Poor's Ratings Services	Basic Industries	861884
+Walt Disney Company (The)	DIS	Standard & Poor's Ratings Services	Consumer Services	1744489
+Halliburton Company	HAL	Egan-Jones Ratings Company	Energy	45012
+Charles River Laboratories International, Inc.	CRL	Standard & Poor's Ratings Services	Health Care	1100682
+Radian Group Inc.	RDN	Moody's Investors Service	Finance	890926
+Endo International plc	ENDP	Standard & Poor's Ratings Services	Health Care	1593034
+Genesis Energy, L.P.	GEL	Moody's Investors Service	Energy	1022321
+CSI Compressco LP	CCLP	Standard & Poor's Ratings Services	Energy	1449488
+Tutor Perini Corporation	TPC	Standard & Poor's Ratings Services	Basic Industries	77543
+Emerson Electric Company	EMR	Moody's Investors Service	Energy	32604
+Hormel Foods Corporation	HRL	Egan-Jones Ratings Company	Consumer Non-Durables	48465
+Hormel Foods Corporation	HRL	Moody's Investors Service	Consumer Non-Durables	48465
+Griffon Corporation	GFF	Standard & Poor's Ratings Services	Capital Goods	50725
+Stryker Corporation	SYK	Moody's Investors Service	Health Care	310764
+DENTSPLY SIRONA Inc.	XRAY	Moody's Investors Service	Health Care	818479
+BRF S.A.	BRFS	Standard & Poor's Ratings Services	Consumer Non-Durables	1122491
+FirstEnergy Corp.	FE	Egan-Jones Ratings Company	Public Utilities	1031296
+Halliburton Company	HAL	Egan-Jones Ratings Company	Energy	45012
+ABB Ltd	ABB	Moody's Investors Service	Consumer Durables	1091587
+ICON plc	ICLR	Moody's Investors Service	Health Care	1060955
+Denbury Resources Inc.	DNR	Standard & Poor's Ratings Services	Energy	945764
+Cardtronics plc	CATM	Standard & Poor's Ratings Services	Miscellaneous	1671013
+Gibraltar Industries, Inc.	ROCK	Standard & Poor's Ratings Services	Capital Goods	912562
+Humana Inc.	HUM	Moody's Investors Service	Health Care	49071
+Honeywell International Inc.	HON	Egan-Jones Ratings Company	Capital Goods	773840
+Alliant Energy Corporation	LNT	Egan-Jones Ratings Company	Public Utilities	352541
+Cementos Pacasmayo S.A.A.	CPAC	Standard & Poor's Ratings Services	Capital Goods	1221029
+Host Hotels & Resorts, Inc.	HST	Standard & Poor's Ratings Services	Consumer Services	1070750
+Rayonier Inc.	RYN	Egan-Jones Ratings Company	Consumer Services	52827
+United States Cellular Corporation	USM	Egan-Jones Ratings Company	Public Utilities	821130
+LyondellBasell Industries NV	LYB	Standard & Poor's Ratings Services	Basic Industries	1489393
+Fluor Corporation	FLR	Egan-Jones Ratings Company	Basic Industries	1124198
+Plains All American Pipeline, L.P.	PAA	Moody's Investors Service	Energy	1070423
+Marathon Petroleum Corporation	MPC	Moody's Investors Service	Energy	1510295
+Nucor Corporation	NUE	Egan-Jones Ratings Company	Basic Industries	73309
+Ryder System, Inc.	R	Standard & Poor's Ratings Services	Consumer Services	85961
+Resolute Forest Products Inc.	RFP	Standard & Poor's Ratings Services	Basic Industries	1393066
+MGM Resorts International	MGM	Egan-Jones Ratings Company	Consumer Services	789570
+Vodafone Group Plc	VOD	Moody's Investors Service	Public Utilities	839923
+TechnipFMC plc	FTI	Standard & Poor's Ratings Services	Energy	1681459
+Global Partners LP	GLP	Moody's Investors Service	Energy	1323468
+STMicroelectronics N.V.	STM	Moody's Investors Service	Technology	932787
+Flowserve Corporation	FLS	Fitch Ratings	Capital Goods	30625
+Kinross Gold Corporation	KGC	Standard & Poor's Ratings Services	Basic Industries	701818
+CSX Corporation	CSX	Standard & Poor's Ratings Services	Transportation	277948
+Lennar Corporation	LEN	Moody's Investors Service	Basic Industries	920760
+Apache Corporation	APA	Fitch Ratings	Energy	6769
+Stericycle, Inc.	SRCL	Standard & Poor's Ratings Services	Basic Industries	861878
+Xylem Inc.	XYL	Moody's Investors Service	Capital Goods	1524472
+Caterpillar, Inc.	CAT	Moody's Investors Service	Capital Goods	18230
+Pedevco Corp.	PED	Egan-Jones Ratings Company	Energy	1141197
+AGCO Corporation	AGCO	Standard & Poor's Ratings Services	Capital Goods	880266
+Xerox Holdings Corporation	XRX	Moody's Investors Service	Technology	1770450
+Star Group, L.P.	SGU	Egan-Jones Ratings Company	Consumer Services	1002590
+Horizon Global Corporation	HZN	Standard & Poor's Ratings Services	Capital Goods	1637655
+CSX Corporation	CSX	Moody's Investors Service	Transportation	277948
+Eldorado Gold Corporation	EGO	Standard & Poor's Ratings Services	Basic Industries	918608
+Asbury Automotive Group Inc	ABG	Standard & Poor's Ratings Services	Consumer Durables	1144980
+Acadia Healthcare Company, Inc.	ACHC	Standard & Poor's Ratings Services	Health Care	1520697
+V.F. Corporation	VFC	Moody's Investors Service	Consumer Non-Durables	103379
+Gogo Inc.	GOGO	Standard & Poor's Ratings Services	Consumer Services	1537054
+Whiting Petroleum Corporation	WLL	Moody's Investors Service	Energy	1255474
+Teva Pharmaceutical Industries Limited	TEVA	Fitch Ratings	Health Care	818686
+Open Text Corporation	OTEX	Standard & Poor's Ratings Services	Technology	1002638
+Titan International, Inc.	TWI	Standard & Poor's Ratings Services	Basic Industries	899751
+Navistar International Corporation	NAV	Fitch Ratings	Capital Goods	808450
+Vulcan Materials Company	VMC	Egan-Jones Ratings Company	Basic Industries	1396009
+PolyOne Corporation	POL	Egan-Jones Ratings Company	Basic Industries	1122976
+Covanta Holding Corporation	CVA	Egan-Jones Ratings Company	Basic Industries	225648
+QUALCOMM Incorporated	QCOM	Standard & Poor's Ratings Services	Technology	804328
+El Paso Electric Company	EE	Egan-Jones Ratings Company	Public Utilities	31978
+Trinity Industries, Inc.	TRN	Fitch Ratings	Capital Goods	99780
+SM Energy Company	SM	Standard & Poor's Ratings Services	Energy	893538
+Ameren Corporation	AEE	Egan-Jones Ratings Company	Public Utilities	1002910
+STMicroelectronics N.V.	STM	Fitch Ratings	Technology	932787
+Nucor Corporation	NUE	Moody's Investors Service	Basic Industries	73309
+Nabors Industries Ltd.	NBR	Standard & Poor's Ratings Services	Energy	1163739
+Aon plc	AON	Egan-Jones Ratings Company	Finance	315293
+NewMarket Corporation	NEU	Standard & Poor's Ratings Services	Basic Industries	1282637
+Waste Connections, Inc.	WCN	Standard & Poor's Ratings Services	Public Utilities	1318220
+Ritchie Bros. Auctioneers Incorporated	RBA	Moody's Investors Service	Miscellaneous	1046102
+Arcos Dorados Holdings Inc.	ARCO	Moody's Investors Service	Consumer Services	1508478
+ConocoPhillips	COP	Egan-Jones Ratings Company	Energy	1163165
+EPR Properties	EPR	Standard & Poor's Ratings Services	Consumer Services	1045450
+W&T Offshore, Inc.	WTI	Standard & Poor's Ratings Services	Energy	1288403
+Sanmina Corporation	SANM	Standard & Poor's Ratings Services	Technology	897723
+Kinross Gold Corporation	KGC	Fitch Ratings	Basic Industries	701818
+Iron Mountain Incorporated	IRM	Moody's Investors Service	Consumer Services	1020569
+Deluxe Corporation	DLX	Egan-Jones Ratings Company	Consumer Durables	27996
+Edwards Lifesciences Corporation	EW	Moody's Investors Service	Health Care	1099800
+Tempur Sealy International, Inc.	TPX	Standard & Poor's Ratings Services	Consumer Durables	1206264
+Westinghouse Air Brake Technologies Corporation	WAB	Moody's Investors Service	Capital Goods	943452
+Baidu, Inc.	BIDU	Moody's Investors Service	Technology	1329099
+Graham Holdings Company	GHC	Moody's Investors Service	Consumer Services	104889
+Valmont Industries, Inc.	VMI	Standard & Poor's Ratings Services	Capital Goods	102729
+Chesapeake Energy Corporation	CHK	Egan-Jones Ratings Company	Energy	895126
+Lennox International, Inc.	LII	Egan-Jones Ratings Company	Capital Goods	1069202
+Newell Brands Inc.	NWL	Egan-Jones Ratings Company	Consumer Non-Durables	814453
+Netflix, Inc.	NFLX	Standard & Poor's Ratings Services	Consumer Services	1065280
+Pfizer, Inc.	PFE	Egan-Jones Ratings Company	Health Care	78003
+Apache Corporation	APA	Moody's Investors Service	Energy	6769
+Whirlpool Corporation	WHR	Egan-Jones Ratings Company	Consumer Durables	106640
+California Resources Corporation	CRC	Moody's Investors Service	Energy	1609253
+Spirit Aerosystems Holdings, Inc.	SPR	Standard & Poor's Ratings Services	Capital Goods	1364885
+Ultrapar Participacoes S.A.	UGP	Moody's Investors Service	Public Utilities	1094972
+V.F. Corporation	VFC	Moody's Investors Service	Consumer Non-Durables	103379
+United Parcel Service, Inc.	UPS	Standard & Poor's Ratings Services	Transportation	1090727
+STMicroelectronics N.V.	STM	Standard & Poor's Ratings Services	Technology	932787
+Silgan Holdings Inc.	SLGN	Egan-Jones Ratings Company	Consumer Durables	849869
+Yum! Brands, Inc.	YUM	Moody's Investors Service	Consumer Services	1041061
+Yum! Brands, Inc.	YUM	Standard & Poor's Ratings Services	Consumer Services	1041061
+Trinity Industries, Inc.	TRN	Standard & Poor's Ratings Services	Capital Goods	99780
+Cenovus Energy Inc	CVE	Moody's Investors Service	Energy	1475260
+Clean Harbors, Inc.	CLH	Standard & Poor's Ratings Services	Basic Industries	822818
+IDEX Corporation	IEX	Fitch Ratings	Capital Goods	832101
+CF Industries Holdings, Inc.	CF	Standard & Poor's Ratings Services	Basic Industries	1324404
+PACCAR Inc.	PCAR	Standard & Poor's Ratings Services	Capital Goods	75362
+Ascena Retail Group, Inc.	ASNA	Standard & Poor's Ratings Services	Consumer Services	1498301
+Illinois Tool Works Inc.	ITW	Standard & Poor's Ratings Services	Technology	49826
+Allegiant Travel Company	ALGT	Standard & Poor's Ratings Services	Transportation	1362468
+Lam Research Corporation	LRCX	Standard & Poor's Ratings Services	Technology	707549
+Accenture plc	ACN	Moody's Investors Service	Miscellaneous	1467373
+SPX Corporation	SPXC	Egan-Jones Ratings Company	Technology	88205
+Allegion plc	ALLE	Moody's Investors Service	Consumer Services	1579241
+Steel Dynamics, Inc.	STLD	Standard & Poor's Ratings Services	Basic Industries	1022671
+Markel Corporation	MKL	Moody's Investors Service	Finance	1096343
+Costco Wholesale Corporation	COST	Egan-Jones Ratings Company	Consumer Services	909832
+Hill-Rom Holdings Inc	HRC	Standard & Poor's Ratings Services	Health Care	47518
+Entergy Corporation	ETR	Egan-Jones Ratings Company	Public Utilities	65984
+Carlisle Companies Incorporated	CSL	Moody's Investors Service	Basic Industries	790051
+3M Company	MMM	Egan-Jones Ratings Company	Health Care	66740
+CSG Systems International, Inc.	CSGS	Standard & Poor's Ratings Services	Technology	1005757
+Rent-A-Center Inc.	RCII	Standard & Poor's Ratings Services	Technology	933036
+Expedia Group, Inc.	EXPE	Standard & Poor's Ratings Services	Consumer Services	1324424
+Magellan Midstream Partners L.P.	MMP	Standard & Poor's Ratings Services	Energy	1126975
+Packaging Corporation of America	PKG	Moody's Investors Service	Consumer Durables	75677
+International Business Machines Corporation	IBM	Standard & Poor's Ratings Services	Technology	51143
+Cimarex Energy Co	XEC	Standard & Poor's Ratings Services	Energy	1168054
+McKesson Corporation	MCK	Egan-Jones Ratings Company	Health Care	927653
+W.R. Berkley Corporation	WRB	Moody's Investors Service	Finance	11544
+Teradyne, Inc.	TER	Egan-Jones Ratings Company	Capital Goods	97210
+Caesars Entertainment Corporation	CZR	Moody's Investors Service	Consumer Services	1590895
+CSI Compressco LP	CCLP	Moody's Investors Service	Energy	1449488
+Hecla Mining Company	HL	Moody's Investors Service	Basic Industries	719413
+Illinois Tool Works Inc.	ITW	Standard & Poor's Ratings Services	Technology	49826
+CoreLogic, Inc.	CLGX	Standard & Poor's Ratings Services	Technology	36047
+Teva Pharmaceutical Industries Limited	TEVA	Standard & Poor's Ratings Services	Health Care	818686
+New Gold Inc.	NGD	Standard & Poor's Ratings Services	Basic Industries	800166
+Graham Holdings Company	GHC	Moody's Investors Service	Consumer Services	104889
+Ciena Corporation	CIEN	Egan-Jones Ratings Company	Public Utilities	936395
+Electronic Arts Inc.	EA	Standard & Poor's Ratings Services	Technology	712515
+TriMas Corporation	TRS	Moody's Investors Service	Capital Goods	842633
+Progressive Corporation (The)	PGR	Moody's Investors Service	Finance	80661
+Select Medical Holdings Corporation	SEM	Standard & Poor's Ratings Services	Health Care	1320414
+Fidelity National Information Services, Inc.	FIS	Standard & Poor's Ratings Services	Miscellaneous	1136893
+Cleveland-Cliffs Inc.	CLF	Moody's Investors Service	Basic Industries	764065
+PBF Logistics LP	PBFX	Standard & Poor's Ratings Services	Energy	1582568
+Salem Media Group, Inc.	SALM	Standard & Poor's Ratings Services	Consumer Services	1050606
+Union Pacific Corporation	UNP	Moody's Investors Service	Transportation	100885
+Chevron Corporation	CVX	Egan-Jones Ratings Company	Energy	93410
+United States Steel Corporation	X	Standard & Poor's Ratings Services	Basic Industries	1163302
+BorgWarner Inc.	BWA	Egan-Jones Ratings Company	Capital Goods	908255
+Baytex Energy Corp	BTE	Standard & Poor's Ratings Services	Energy	1279495
+Cogent Communications Holdings, Inc.	CCOI	Standard & Poor's Ratings Services	Consumer Services	1158324
+General Mills, Inc.	GIS	Standard & Poor's Ratings Services	Consumer Non-Durables	40704
+FedEx Corporation	FDX	Egan-Jones Ratings Company	Transportation	1048911
+Host Hotels & Resorts, Inc.	HST	Standard & Poor's Ratings Services	Consumer Services	1070750
+International Paper Company	IP	Egan-Jones Ratings Company	Basic Industries	51434

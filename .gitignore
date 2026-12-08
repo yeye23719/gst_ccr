@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+
+# IDE & OS
+.DS_Store
+.idea/
+.vscode/
+
+# Large model weights, checkpoints & HuggingFace cache
+*.bin
+*.pth
+*.ckpt
+*.safetensors
+*.pt
+!results/c3_means/*.pt
+saved_models/
+results_cr_new/
+exps/model_config_cache/
+
+# Logs & large archives
+*.log
+lightning_logs/
+logs/
+*.zip

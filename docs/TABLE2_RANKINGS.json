@@ -1,0 +1,187 @@
+{
+  "selection": "val_eval_roc_auc max → test metrics",
+  "datasets": [
+    {
+      "dataset": "CCR-S",
+      "ds_key": "cr",
+      "epochs": {
+        "PaperBERT": 47,
+        "S1": 80,
+        "S1_C21": 34
+      },
+      "metrics": [
+        {
+          "metric": "ACC",
+          "PaperBERT": {
+            "rank": 3.0,
+            "value": 0.8294392523364486
+          },
+          "S1": {
+            "rank": 1.0,
+            "value": 0.8504672897196262
+          },
+          "S1_C21": {
+            "rank": 2.0,
+            "value": 0.8457943925233645
+          }
+        },
+        {
+          "metric": "AUC",
+          "PaperBERT": {
+            "rank": 3.0,
+            "value": 0.9108488803920276
+          },
+          "S1": {
+            "rank": 2.0,
+            "value": 0.9135957105500252
+          },
+          "S1_C21": {
+            "rank": 1.0,
+            "value": 0.9241215637154724
+          }
+        },
+        {
+          "metric": "KS",
+          "PaperBERT": {
+            "rank": 3.0,
+            "value": 0.6690399279231767
+          },
+          "S1": {
+            "rank": 2.0,
+            "value": 0.7129232865273474
+          },
+          "S1_C21": {
+            "rank": 1.0,
+            "value": 0.7142637396444503
+          }
+        },
+        {
+          "metric": "Type1-ACC",
+          "PaperBERT": {
+            "rank": 1.0,
+            "value": 0.8658008658008658
+          },
+          "S1": {
+            "rank": 2.0,
+            "value": 0.8441558441558441
+          },
+          "S1_C21": {
+            "rank": 3.0,
+            "value": 0.8138528138528138
+          }
+        },
+        {
+          "metric": "Type2-ACC",
+          "PaperBERT": {
+            "rank": 3.0,
+            "value": 0.7868020304568528
+          },
+          "S1": {
+            "rank": 2.0,
+            "value": 0.8578680203045685
+          },
+          "S1_C21": {
+            "rank": 1.0,
+            "value": 0.883248730964467
+          }
+        }
+      ],
+      "aggregate": {
+        "PaperBERT": 2.6,
+        "S1": 1.8,
+        "S1_C21": 1.6
+      }
+    },
+    {
+      "dataset": "CCR-L",
+      "ds_key": "cr2",
+      "epochs": {
+        "PaperBERT": 62,
+        "S1": 47,
+        "S1_C21": 16
+      },
+      "metrics": [
+        {
+          "metric": "ACC",
+          "PaperBERT": {
+            "rank": 2.0,
+            "value": 0.9035897435897436
+          },
+          "S1": {
+            "rank": 1.0,
+            "value": 0.9097435897435896
+          },
+          "S1_C21": {
+            "rank": 3.0,
+            "value": 0.8984615384615384
+          }
+        },
+        {
+          "metric": "AUC",
+          "PaperBERT": {
+            "rank": 3.0,
+            "value": 0.9581457608621512
+          },
+          "S1": {
+            "rank": 1.0,
+            "value": 0.9655250323988814
+          },
+          "S1_C21": {
+            "rank": 2.0,
+            "value": 0.963461735215879
+          }
+        },
+        {
+          "metric": "KS",
+          "PaperBERT": {
+            "rank": 2.0,
+            "value": 0.8060671168405975
+          },
+          "S1": {
+            "rank": 1.0,
+            "value": 0.8204291999181502
+          },
+          "S1_C21": {
+            "rank": 3.0,
+            "value": 0.8031767955801105
+          }
+        },
+        {
+          "metric": "Type1-ACC",
+          "PaperBERT": {
+            "rank": 2.0,
+            "value": 0.8773148148148148
+          },
+          "S1": {
+            "rank": 1.0,
+            "value": 0.8958333333333334
+          },
+          "S1_C21": {
+            "rank": 3.0,
+            "value": 0.8518518518518519
+          }
+        },
+        {
+          "metric": "Type2-ACC",
+          "PaperBERT": {
+            "rank": 2.0,
+            "value": 0.9244935543278084
+          },
+          "S1": {
+            "rank": 3.0,
+            "value": 0.9208103130755064
+          },
+          "S1_C21": {
+            "rank": 1.0,
+            "value": 0.9355432780847146
+          }
+        }
+      ],
+      "aggregate": {
+        "PaperBERT": 2.2,
+        "S1": 1.4,
+        "S1_C21": 2.4
+      }
+    }
+  ]
+}

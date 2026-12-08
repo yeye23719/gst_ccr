@@ -1,0 +1,2905 @@
+{
+  "version": "1.0",
+  "truncation": null,
+  "padding": null,
+  "added_tokens": [
+    {
+      "id": 0,
+      "content": "[UNK]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 1,
+      "content": "[CLS]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 2,
+      "content": "[SEP]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 3,
+      "content": "[PAD]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 4,
+      "content": "[MASK]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    }
+  ],
+  "normalizer": null,
+  "pre_tokenizer": {
+    "type": "Whitespace"
+  },
+  "post_processor": null,
+  "decoder": null,
+  "model": {
+    "type": "BPE",
+    "dropout": null,
+    "unk_token": "[UNK]",
+    "continuing_subword_prefix": null,
+    "end_of_word_suffix": null,
+    "fuse_unk": false,
+    "byte_fallback": false,
+    "ignore_merges": false,
+    "vocab": {
+      "[UNK]": 0,
+      "[CLS]": 1,
+      "[SEP]": 2,
+      "[PAD]": 3,
+      "[MASK]": 4,
+      "&": 5,
+      "(": 6,
+      ")": 7,
+      ",": 8,
+      "-": 9,
+      "1": 10,
+      "2": 11,
+      "A": 12,
+      "B": 13,
+      "C": 14,
+      "D": 15,
+      "E": 16,
+      "F": 17,
+      "G": 18,
+      "H": 19,
+      "I": 20,
+      "L": 21,
+      "M": 22,
+      "N": 23,
+      "O": 24,
+      "P": 25,
+      "R": 26,
+      "S": 27,
+      "T": 28,
+      "V": 29,
+      "W": 30,
+      "_": 31,
+      "a": 32,
+      "b": 33,
+      "c": 34,
+      "d": 35,
+      "e": 36,
+      "f": 37,
+      "g": 38,
+      "h": 39,
+      "i": 40,
+      "j": 41,
+      "k": 42,
+      "l": 43,
+      "m": 44,
+      "n": 45,
+      "o": 46,
+      "p": 47,
+      "q": 48,
+      "r": 49,
+      "s": 50,
+      "t": 51,
+      "u": 52,
+      "v": 53,
+      "w": 54,
+      "x": 55,
+      "y": 56,
+      "z": 57,
+      "al": 58,
+      "ic": 59,
+      "er": 60,
+      "on": 61,
+      "en": 62,
+      "in": 63,
+      "als": 64,
+      "ent": 65,
+      "at": 66,
+      "ment": 67,
+      "pment": 68,
+      "ui": 69,
+      "st": 70,
+      "ec": 71,
+      "Eq": 72,
+      "uipment": 73,
+      "Equipment": 74,
+      "ut": 75,
+      "ac": 76,
+      "ion": 77,
+      "ar": 78,
+      "es": 79,
+      "icals": 80,
+      "em": 81,
+      "hem": 82,
+      "or": 83,
+      "ing": 84,
+      "il": 85,
+      "Chem": 86,
+      "str": 87,
+      "ation": 88,
+      "ro": 89,
+      "Re": 90,
+      "ics": 91,
+      "uc": 92,
+      "uct": 93,
+      "an": 94,
+      "lo": 95,
+      "Ph": 96,
+      "arm": 97,
+      "om": 98,
+      "ical": 99,
+      "Me": 100,
+      "ace": 101,
+      "Pharm": 102,
+      "aceut": 103,
+      "Pharmaceut": 104,
+      "Aut": 105,
+      "Pharmaceuticals": 106,
+      "as": 107,
+      "ate": 108,
+      "ery": 109,
+      "Est": 110,
+      "Real": 111,
+      "Estate": 112,
+      "lec": 113,
+      "ron": 114,
+      "tron": 115,
+      "lectron": 116,
+      "us": 117,
+      "lectronics": 118,
+      "II": 119,
+      "io": 120,
+      "ur": 121,
+      "Tr": 122,
+      "hin": 123,
+      "ev": 124,
+      "Met": 125,
+      "gy": 126,
+      "Bio": 127,
+      "Chemicals": 128,
+      "Metals": 129,
+      "Electronics": 130,
+      "Bas": 131,
+      "hn": 132,
+      "olo": 133,
+      "tec": 134,
+      "Biotec": 135,
+      "Basic": 136,
+      "hnolo": 137,
+      "Biotechnolo": 138,
+      "Biotechnology": 139,
+      "Con": 140,
+      "Chemical": 141,
+      "eri": 142,
+      "Mac": 143,
+      "hinery": 144,
+      "Machinery": 145,
+      "Po": 146,
+      "wer": 147,
+      "Power": 148,
+      "stry": 149,
+      "Pro": 150,
+      "duct": 151,
+      "struct": 152,
+      "In": 153,
+      "Autom": 154,
+      "ts": 155,
+      "tur": 156,
+      "Mat": 157,
+      "oration": 158,
+      "erials": 159,
+      "Materials": 160,
+      "ail": 161,
+      "ial": 162,
+      "Automo": 163,
+      "ld": 164,
+      "Dec": 165,
+      "Product": 166,
+      "Decoration": 167,
+      "Dev": 168,
+      "bil": 169,
+      "Automobil": 170,
+      "Automobiles": 171,
+      "Construct": 172,
+      "Construction": 173,
+      "du": 174,
+      "Indu": 175,
+      "Products": 176,
+      "Gen": 177,
+      "eral": 178,
+      "General": 179,
+      "ices": 180,
+      "por": 181,
+      "ans": 182,
+      "Trans": 183,
+      "Par": 184,
+      "Auto": 185,
+      "Parts": 186,
+      "Ag": 187,
+      "Non": 188,
+      "is": 189,
+      "ul": 190,
+      "tation": 191,
+      "portation": 192,
+      "Transportation": 193,
+      "elo": 194,
+      "Develo": 195,
+      "Development": 196,
+      "gh": 197,
+      "igh": 198,
+      "fer": 199,
+      "it": 200,
+      "rous": 201,
+      "ferrous": 202,
+      "pp": 203,
+      "Co": 204,
+      "ad": 205,
+      "Trad": 206,
+      "ee": 207,
+      "ultur": 208,
+      "Ser": 209,
+      "vices": 210,
+      "Services": 211,
+      "ish": 212,
+      "Industry": 213,
+      "Bui": 214,
+      "lding": 215,
+      "Building": 216,
+      "tail": 217,
+      "Retail": 218,
+      "ag": 219,
+      "St": 220,
+      "Med": 221,
+      "eel": 222,
+      "Steel": 223,
+      "ine": 224,
+      "ary": 225,
+      "Op": 226,
+      "mal": 227,
+      "Opt": 228,
+      "ric": 229,
+      "Agric": 230,
+      "Agricultur": 231,
+      "Gr": 232,
+      "id": 233,
+      "Grid": 234,
+      "Com": 235,
+      "An": 236,
+      "imal": 237,
+      "Animal": 238,
+      "Coal": 239,
+      "ry": 240,
+      "App": 241,
+      "ian": 242,
+      "lian": 243,
+      "Applian": 244,
+      "Applianc": 245,
+      "Sp": 246,
+      "ecial": 247,
+      "Special": 248,
+      "For": 249,
+      "estry": 250,
+      "Forestry": 251,
+      "Fish": 252,
+      "ed": 253,
+      "Agriculture": 254,
+      "Fishery": 255,
+      "Bev": 256,
+      "erag": 257,
+      "Beverag": 258,
+      "Beverages": 259,
+      "Fo": 260,
+      "od": 261,
+      "Food": 262,
+      "iz": 263,
+      "Specializ": 264,
+      "Specialized": 265,
+      "En": 266,
+      "Hus": 267,
+      "ban": 268,
+      "dry": 269,
+      "Husban": 270,
+      "Husbandry": 271,
+      "chem": 272,
+      "rochem": 273,
+      "mer": 274,
+      "Hom": 275,
+      "Home": 276,
+      "Ligh": 277,
+      "Min": 278,
+      "Man": 279,
+      "fac": 280,
+      "ufac": 281,
+      "turing": 282,
+      "Light": 283,
+      "Manufac": 284,
+      "Manufacturing": 285,
+      "Mil": 286,
+      "Rail": 287,
+      "itary": 288,
+      "Military": 289,
+      "stics": 290,
+      "eh": 291,
+      "pon": 292,
+      "ents": 293,
+      "Compon": 294,
+      "Components": 295,
+      "Ho": 296,
+      "Hous": 297,
+      "Appliances": 298,
+      "Cons": 299,
+      "High": 300,
+      "ay": 301,
+      "way": 302,
+      "Highway": 303,
+      "Oil": 304,
+      "Trade": 305,
+      "Medical": 306,
+      "gine": 307,
+      "ering": 308,
+      "Engine": 309,
+      "Engineering": 310,
+      "ov": 311,
+      "ional": 312,
+      "Ra": 313,
+      "Raw": 314,
+      "electronics": 315,
+      "oelectronics": 316,
+      "Optics": 317,
+      "Optoelectronics": 318,
+      "Chin": 319,
+      "old": 320,
+      "icine": 321,
+      "ese": 322,
+      "itional": 323,
+      "Traditional": 324,
+      "Medicine": 325,
+      "ehold": 326,
+      "Household": 327,
+      "Chinese": 328,
+      "et": 329,
+      "Pr": 330,
+      "ber": 331,
+      "strial": 332,
+      "Industrial": 333,
+      "oc": 334,
+      "Agrochem": 335,
+      "Agrochemical": 336,
+      "De": 337,
+      "Nation": 338,
+      "fen": 339,
+      "se": 340,
+      "ting": 341,
+      "Defen": 342,
+      "National": 343,
+      "Defense": 344,
+      "Bat": 345,
+      "teri": 346,
+      "Batteri": 347,
+      "Batteries": 348,
+      "umer": 349,
+      "Consumer": 350,
+      "ta": 351,
+      "ass": 352,
+      "Mining": 353,
+      "ol": 354,
+      "ack": 355,
+      "Soc": 356,
+      "Social": 357,
+      "Or": 358,
+      "din": 359,
+      "Ordin": 360,
+      "Ordinary": 361,
+      "Lo": 362,
+      "Pet": 363,
+      "gi": 364,
+      "ot": 365,
+      "Devices": 366,
+      "Commer": 367,
+      "rochemicals": 368,
+      "Logi": 369,
+      "Petrochemicals": 370,
+      "Commerc": 371,
+      "Logistics": 372,
+      "ai": 373,
+      "Pl": 374,
+      "Por": 375,
+      "Sh": 376,
+      "astics": 377,
+      "ipp": 378,
+      "Appliance": 379,
+      "Plastics": 380,
+      "Ports": 381,
+      "Shipp": 382,
+      "Shipping": 383,
+      "astruct": 384,
+      "fr": 385,
+      "ure": 386,
+      "Infr": 387,
+      "astructure": 388,
+      "Infrastructure": 389,
+      "Fur": 390,
+      "lass": 391,
+      "nish": 392,
+      "ings": 393,
+      "Minor": 394,
+      "Furnish": 395,
+      "Furnishings": 396,
+      "ess": 397,
+      "Phot": 398,
+      "Pharmaceutical": 399,
+      "ovol": 400,
+      "taic": 401,
+      "Commerce": 402,
+      "Photovol": 403,
+      "Photovoltaic": 404,
+      "Sem": 405,
+      "eas": 406,
+      "icon": 407,
+      "ors": 408,
+      "ductors": 409,
+      "Semicon": 410,
+      "Semiconductors": 411,
+      "Av": 412,
+      "Cro": 413,
+      "Farm": 414,
+      "iation": 415,
+      "Aviation": 416,
+      "Crop": 417,
+      "Farming": 418,
+      "Fi": 419,
+      "Ot": 420,
+      "Ren": 421,
+      "her": 422,
+      "ovation": 423,
+      "Fiber": 424,
+      "Other": 425,
+      "Renovation": 426,
+      "Ar": 427,
+      "Ce": 428,
+      "Pack": 429,
+      "Sc": 430,
+      "To": 431,
+      "cess": 432,
+      "enic": 433,
+      "inting": 434,
+      "uris": 435,
+      "Process": 436,
+      "aging": 437,
+      "Printing": 438,
+      "Areas": 439,
+      "Cement": 440,
+      "Packaging": 441,
+      "Scenic": 442,
+      "Touris": 443,
+      "Processing": 444,
+      "Tourism": 445,
+      "ecio": 446,
+      "Precio": 447,
+      "Precious": 448,
+      "Ru": 449,
+      "bber": 450,
+      "Rubber": 451,
+      "Car": 452,
+      "Per": 453,
+      "les": 454,
+      "son": 455,
+      "Care": 456,
+      "Person": 457,
+      "Personal": 458,
+      "iu": 459,
+      "jiu": 460,
+      "Automation": 461,
+      "ulting": 462,
+      "Consulting": 463,
+      "aijiu": 464,
+      "Trading": 465,
+      "Be": 466,
+      "Fee": 467,
+      "aut": 468,
+      "ke": 469,
+      "Coke": 470,
+      "Beaut": 471,
+      "Feed": 472,
+      "Beauty": 473,
+      "Glass": 474,
+      "Ne": 475,
+      "Veh": 476,
+      "eld": 477,
+      "fi": 478,
+      "glass": 479,
+      "icles": 480,
+      "Metal": 481,
+      "Agricultural": 482,
+      "Oilfi": 483,
+      "Fiberglass": 484,
+      "New": 485,
+      "Vehicles": 486,
+      "Oilfield": 487,
+      "Dai": 488,
+      "Sn": 489,
+      "ak": 490,
+      "met": 491,
+      "mak": 492,
+      "ergy": 493,
+      "Foods": 494,
+      "Energy": 495,
+      "Housing": 496,
+      "Dairy": 497,
+      "Snack": 498,
+      "making": 499,
+      "Ai": 500,
+      "iv": 501,
+      "rpor": 502,
+      "Airpor": 503,
+      "ive": 504,
+      "Airports": 505,
+      "Electron": 506,
+      "gical": 507,
+      "smet": 508,
+      "logical": 509,
+      "Biological": 510,
+      "Cosmet": 511,
+      "Electronic": 512,
+      "Cosmetics": 513,
+      "Cultur": 514,
+      "ter": 515,
+      "inment": 516,
+      "Enter": 517,
+      "tainment": 518,
+      "Cultural": 519,
+      "Entertainment": 520,
+      "Al": 521,
+      "Pass": 522,
+      "Win": 523,
+      "baijiu": 524,
+      "co": 525,
+      "fin": 526,
+      "ger": 527,
+      "hol": 528,
+      "enger": 529,
+      "Refin": 530,
+      "Transit": 531,
+      "Alco": 532,
+      "Passenger": 533,
+      "Wind": 534,
+      "holic": 535,
+      "Refining": 536,
+      "Alcoholic": 537,
+      "Baijiu": 538,
+      "Ex": 539,
+      "Gas": 540,
+      "loration": 541,
+      "ploration": 542,
+      "Steelmaking": 543,
+      "Exploration": 544,
+      "Aq": 545,
+      "Ed": 546,
+      "Live": 547,
+      "uac": 548,
+      "stoc": 549,
+      "ucation": 550,
+      "ulture": 551,
+      "Aquac": 552,
+      "Education": 553,
+      "Livestoc": 554,
+      "Aquaculture": 555,
+      "Livestock": 556,
+      "Ma": 557,
+      "jor": 558,
+      "Major": 559,
+      "Au": 560,
+      "Mot": 561,
+      "Pa": 562,
+      "Smal": 563,
+      "TV": 564,
+      "cy": 565,
+      "cles": 566,
+      "dio": 567,
+      "eg": 568,
+      "fess": 569,
+      "per": 570,
+      "rate": 571,
+      "tive": 572,
+      "teg": 573,
+      "orcy": 574,
+      "Profess": 575,
+      "Integ": 576,
+      "Automotive": 577,
+      "Commercial": 578,
+      "Others": 579,
+      "Audio": 580,
+      "Motorcy": 581,
+      "Paper": 582,
+      "Small": 583,
+      "rated": 584,
+      "Professional": 585,
+      "Integrated": 586,
+      "Motorcycles": 587,
+      "Papermaking": 588,
+      "Aer": 589,
+      "Fer": 590,
+      "Seas": 591,
+      "os": 592,
+      "pace": 593,
+      "oning": 594,
+      "mented": 595,
+      "Aeros": 596,
+      "Fermented": 597,
+      "Seasoning": 598,
+      "Aerospace": 599,
+      "_l": 600,
+      "el": 601,
+      "lic": 602,
+      "allic": 603,
+      "indu": 604,
+      "evel": 605,
+      "stry_l": 606,
+      "metallic": 607,
+      "industry_l": 608,
+      "evel_": 609,
+      "industry_level_": 610,
+      "industry_level_1": 611,
+      "industry_level_2": 612
+    },
+    "merges": [
+      [
+        "a",
+        "l"
+      ],
+      [
+        "i",
+        "c"
+      ],
+      [
+        "e",
+        "r"
+      ],
+      [
+        "o",
+        "n"
+      ],
+      [
+        "e",
+        "n"
+      ],
+      [
+        "i",
+        "n"
+      ],
+      [
+        "al",
+        "s"
+      ],
+      [
+        "en",
+        "t"
+      ],
+      [
+        "a",
+        "t"
+      ],
+      [
+        "m",
+        "ent"
+      ],
+      [
+        "p",
+        "ment"
+      ],
+      [
+        "u",
+        "i"
+      ],
+      [
+        "s",
+        "t"
+      ],
+      [
+        "e",
+        "c"
+      ],
+      [
+        "E",
+        "q"
+      ],
+      [
+        "ui",
+        "pment"
+      ],
+      [
+        "Eq",
+        "uipment"
+      ],
+      [
+        "u",
+        "t"
+      ],
+      [
+        "a",
+        "c"
+      ],
+      [
+        "i",
+        "on"
+      ],
+      [
+        "a",
+        "r"
+      ],
+      [
+        "e",
+        "s"
+      ],
+      [
+        "ic",
+        "als"
+      ],
+      [
+        "e",
+        "m"
+      ],
+      [
+        "h",
+        "em"
+      ],
+      [
+        "o",
+        "r"
+      ],
+      [
+        "in",
+        "g"
+      ],
+      [
+        "i",
+        "l"
+      ],
+      [
+        "C",
+        "hem"
+      ],
+      [
+        "st",
+        "r"
+      ],
+      [
+        "at",
+        "ion"
+      ],
+      [
+        "r",
+        "o"
+      ],
+      [
+        "R",
+        "e"
+      ],
+      [
+        "ic",
+        "s"
+      ],
+      [
+        "u",
+        "c"
+      ],
+      [
+        "uc",
+        "t"
+      ],
+      [
+        "a",
+        "n"
+      ],
+      [
+        "l",
+        "o"
+      ],
+      [
+        "P",
+        "h"
+      ],
+      [
+        "ar",
+        "m"
+      ],
+      [
+        "o",
+        "m"
+      ],
+      [
+        "ic",
+        "al"
+      ],
+      [
+        "M",
+        "e"
+      ],
+      [
+        "ac",
+        "e"
+      ],
+      [
+        "Ph",
+        "arm"
+      ],
+      [
+        "ace",
+        "ut"
+      ],
+      [
+        "Pharm",
+        "aceut"
+      ],
+      [
+        "A",
+        "ut"
+      ],
+      [
+        "Pharmaceut",
+        "icals"
+      ],
+      [
+        "a",
+        "s"
+      ],
+      [
+        "at",
+        "e"
+      ],
+      [
+        "er",
+        "y"
+      ],
+      [
+        "E",
+        "st"
+      ],
+      [
+        "Re",
+        "al"
+      ],
+      [
+        "Est",
+        "ate"
+      ],
+      [
+        "l",
+        "ec"
+      ],
+      [
+        "r",
+        "on"
+      ],
+      [
+        "t",
+        "ron"
+      ],
+      [
+        "lec",
+        "tron"
+      ],
+      [
+        "u",
+        "s"
+      ],
+      [
+        "lectron",
+        "ics"
+      ],
+      [
+        "I",
+        "I"
+      ],
+      [
+        "i",
+        "o"
+      ],
+      [
+        "u",
+        "r"
+      ],
+      [
+        "T",
+        "r"
+      ],
+      [
+        "h",
+        "in"
+      ],
+      [
+        "e",
+        "v"
+      ],
+      [
+        "Me",
+        "t"
+      ],
+      [
+        "g",
+        "y"
+      ],
+      [
+        "B",
+        "io"
+      ],
+      [
+        "Chem",
+        "icals"
+      ],
+      [
+        "Met",
+        "als"
+      ],
+      [
+        "E",
+        "lectronics"
+      ],
+      [
+        "B",
+        "as"
+      ],
+      [
+        "h",
+        "n"
+      ],
+      [
+        "o",
+        "lo"
+      ],
+      [
+        "t",
+        "ec"
+      ],
+      [
+        "Bio",
+        "tec"
+      ],
+      [
+        "Bas",
+        "ic"
+      ],
+      [
+        "hn",
+        "olo"
+      ],
+      [
+        "Biotec",
+        "hnolo"
+      ],
+      [
+        "Biotechnolo",
+        "gy"
+      ],
+      [
+        "C",
+        "on"
+      ],
+      [
+        "Chem",
+        "ical"
+      ],
+      [
+        "er",
+        "i"
+      ],
+      [
+        "M",
+        "ac"
+      ],
+      [
+        "hin",
+        "ery"
+      ],
+      [
+        "Mac",
+        "hinery"
+      ],
+      [
+        "P",
+        "o"
+      ],
+      [
+        "w",
+        "er"
+      ],
+      [
+        "Po",
+        "wer"
+      ],
+      [
+        "str",
+        "y"
+      ],
+      [
+        "P",
+        "ro"
+      ],
+      [
+        "d",
+        "uct"
+      ],
+      [
+        "str",
+        "uct"
+      ],
+      [
+        "I",
+        "n"
+      ],
+      [
+        "Aut",
+        "om"
+      ],
+      [
+        "t",
+        "s"
+      ],
+      [
+        "t",
+        "ur"
+      ],
+      [
+        "M",
+        "at"
+      ],
+      [
+        "or",
+        "ation"
+      ],
+      [
+        "eri",
+        "als"
+      ],
+      [
+        "Mat",
+        "erials"
+      ],
+      [
+        "a",
+        "il"
+      ],
+      [
+        "i",
+        "al"
+      ],
+      [
+        "Autom",
+        "o"
+      ],
+      [
+        "l",
+        "d"
+      ],
+      [
+        "D",
+        "ec"
+      ],
+      [
+        "Pro",
+        "duct"
+      ],
+      [
+        "Dec",
+        "oration"
+      ],
+      [
+        "D",
+        "ev"
+      ],
+      [
+        "b",
+        "il"
+      ],
+      [
+        "Automo",
+        "bil"
+      ],
+      [
+        "Automobil",
+        "es"
+      ],
+      [
+        "Con",
+        "struct"
+      ],
+      [
+        "Construct",
+        "ion"
+      ],
+      [
+        "d",
+        "u"
+      ],
+      [
+        "In",
+        "du"
+      ],
+      [
+        "Product",
+        "s"
+      ],
+      [
+        "G",
+        "en"
+      ],
+      [
+        "er",
+        "al"
+      ],
+      [
+        "Gen",
+        "eral"
+      ],
+      [
+        "ic",
+        "es"
+      ],
+      [
+        "p",
+        "or"
+      ],
+      [
+        "an",
+        "s"
+      ],
+      [
+        "Tr",
+        "ans"
+      ],
+      [
+        "P",
+        "ar"
+      ],
+      [
+        "Aut",
+        "o"
+      ],
+      [
+        "Par",
+        "ts"
+      ],
+      [
+        "A",
+        "g"
+      ],
+      [
+        "N",
+        "on"
+      ],
+      [
+        "i",
+        "s"
+      ],
+      [
+        "u",
+        "l"
+      ],
+      [
+        "t",
+        "ation"
+      ],
+      [
+        "por",
+        "tation"
+      ],
+      [
+        "Trans",
+        "portation"
+      ],
+      [
+        "e",
+        "lo"
+      ],
+      [
+        "Dev",
+        "elo"
+      ],
+      [
+        "Develo",
+        "pment"
+      ],
+      [
+        "g",
+        "h"
+      ],
+      [
+        "i",
+        "gh"
+      ],
+      [
+        "f",
+        "er"
+      ],
+      [
+        "i",
+        "t"
+      ],
+      [
+        "ro",
+        "us"
+      ],
+      [
+        "fer",
+        "rous"
+      ],
+      [
+        "p",
+        "p"
+      ],
+      [
+        "C",
+        "o"
+      ],
+      [
+        "a",
+        "d"
+      ],
+      [
+        "Tr",
+        "ad"
+      ],
+      [
+        "e",
+        "e"
+      ],
+      [
+        "ul",
+        "tur"
+      ],
+      [
+        "S",
+        "er"
+      ],
+      [
+        "v",
+        "ices"
+      ],
+      [
+        "Ser",
+        "vices"
+      ],
+      [
+        "is",
+        "h"
+      ],
+      [
+        "Indu",
+        "stry"
+      ],
+      [
+        "B",
+        "ui"
+      ],
+      [
+        "ld",
+        "ing"
+      ],
+      [
+        "Bui",
+        "lding"
+      ],
+      [
+        "t",
+        "ail"
+      ],
+      [
+        "Re",
+        "tail"
+      ],
+      [
+        "a",
+        "g"
+      ],
+      [
+        "S",
+        "t"
+      ],
+      [
+        "Me",
+        "d"
+      ],
+      [
+        "ee",
+        "l"
+      ],
+      [
+        "St",
+        "eel"
+      ],
+      [
+        "in",
+        "e"
+      ],
+      [
+        "ar",
+        "y"
+      ],
+      [
+        "O",
+        "p"
+      ],
+      [
+        "m",
+        "al"
+      ],
+      [
+        "Op",
+        "t"
+      ],
+      [
+        "r",
+        "ic"
+      ],
+      [
+        "Ag",
+        "ric"
+      ],
+      [
+        "Agric",
+        "ultur"
+      ],
+      [
+        "G",
+        "r"
+      ],
+      [
+        "i",
+        "d"
+      ],
+      [
+        "Gr",
+        "id"
+      ],
+      [
+        "C",
+        "om"
+      ],
+      [
+        "A",
+        "n"
+      ],
+      [
+        "i",
+        "mal"
+      ],
+      [
+        "An",
+        "imal"
+      ],
+      [
+        "Co",
+        "al"
+      ],
+      [
+        "r",
+        "y"
+      ],
+      [
+        "A",
+        "pp"
+      ],
+      [
+        "i",
+        "an"
+      ],
+      [
+        "l",
+        "ian"
+      ],
+      [
+        "App",
+        "lian"
+      ],
+      [
+        "Applian",
+        "c"
+      ],
+      [
+        "S",
+        "p"
+      ],
+      [
+        "ec",
+        "ial"
+      ],
+      [
+        "Sp",
+        "ecial"
+      ],
+      [
+        "F",
+        "or"
+      ],
+      [
+        "e",
+        "stry"
+      ],
+      [
+        "For",
+        "estry"
+      ],
+      [
+        "F",
+        "ish"
+      ],
+      [
+        "e",
+        "d"
+      ],
+      [
+        "Agricultur",
+        "e"
+      ],
+      [
+        "Fish",
+        "ery"
+      ],
+      [
+        "B",
+        "ev"
+      ],
+      [
+        "er",
+        "ag"
+      ],
+      [
+        "Bev",
+        "erag"
+      ],
+      [
+        "Beverag",
+        "es"
+      ],
+      [
+        "F",
+        "o"
+      ],
+      [
+        "o",
+        "d"
+      ],
+      [
+        "Fo",
+        "od"
+      ],
+      [
+        "i",
+        "z"
+      ],
+      [
+        "Special",
+        "iz"
+      ],
+      [
+        "Specializ",
+        "ed"
+      ],
+      [
+        "E",
+        "n"
+      ],
+      [
+        "H",
+        "us"
+      ],
+      [
+        "b",
+        "an"
+      ],
+      [
+        "d",
+        "ry"
+      ],
+      [
+        "Hus",
+        "ban"
+      ],
+      [
+        "Husban",
+        "dry"
+      ],
+      [
+        "c",
+        "hem"
+      ],
+      [
+        "ro",
+        "chem"
+      ],
+      [
+        "m",
+        "er"
+      ],
+      [
+        "H",
+        "om"
+      ],
+      [
+        "Hom",
+        "e"
+      ],
+      [
+        "L",
+        "igh"
+      ],
+      [
+        "M",
+        "in"
+      ],
+      [
+        "M",
+        "an"
+      ],
+      [
+        "f",
+        "ac"
+      ],
+      [
+        "u",
+        "fac"
+      ],
+      [
+        "tur",
+        "ing"
+      ],
+      [
+        "Ligh",
+        "t"
+      ],
+      [
+        "Man",
+        "ufac"
+      ],
+      [
+        "Manufac",
+        "turing"
+      ],
+      [
+        "M",
+        "il"
+      ],
+      [
+        "R",
+        "ail"
+      ],
+      [
+        "it",
+        "ary"
+      ],
+      [
+        "Mil",
+        "itary"
+      ],
+      [
+        "st",
+        "ics"
+      ],
+      [
+        "e",
+        "h"
+      ],
+      [
+        "p",
+        "on"
+      ],
+      [
+        "ent",
+        "s"
+      ],
+      [
+        "Com",
+        "pon"
+      ],
+      [
+        "Compon",
+        "ents"
+      ],
+      [
+        "H",
+        "o"
+      ],
+      [
+        "Ho",
+        "us"
+      ],
+      [
+        "Applianc",
+        "es"
+      ],
+      [
+        "Con",
+        "s"
+      ],
+      [
+        "H",
+        "igh"
+      ],
+      [
+        "a",
+        "y"
+      ],
+      [
+        "w",
+        "ay"
+      ],
+      [
+        "High",
+        "way"
+      ],
+      [
+        "O",
+        "il"
+      ],
+      [
+        "Trad",
+        "e"
+      ],
+      [
+        "Med",
+        "ical"
+      ],
+      [
+        "g",
+        "ine"
+      ],
+      [
+        "er",
+        "ing"
+      ],
+      [
+        "En",
+        "gine"
+      ],
+      [
+        "Engine",
+        "ering"
+      ],
+      [
+        "o",
+        "v"
+      ],
+      [
+        "ion",
+        "al"
+      ],
+      [
+        "R",
+        "a"
+      ],
+      [
+        "Ra",
+        "w"
+      ],
+      [
+        "e",
+        "lectronics"
+      ],
+      [
+        "o",
+        "electronics"
+      ],
+      [
+        "Opt",
+        "ics"
+      ],
+      [
+        "Opt",
+        "oelectronics"
+      ],
+      [
+        "C",
+        "hin"
+      ],
+      [
+        "o",
+        "ld"
+      ],
+      [
+        "ic",
+        "ine"
+      ],
+      [
+        "es",
+        "e"
+      ],
+      [
+        "it",
+        "ional"
+      ],
+      [
+        "Trad",
+        "itional"
+      ],
+      [
+        "Med",
+        "icine"
+      ],
+      [
+        "eh",
+        "old"
+      ],
+      [
+        "Hous",
+        "ehold"
+      ],
+      [
+        "Chin",
+        "ese"
+      ],
+      [
+        "e",
+        "t"
+      ],
+      [
+        "P",
+        "r"
+      ],
+      [
+        "b",
+        "er"
+      ],
+      [
+        "str",
+        "ial"
+      ],
+      [
+        "Indu",
+        "strial"
+      ],
+      [
+        "o",
+        "c"
+      ],
+      [
+        "Ag",
+        "rochem"
+      ],
+      [
+        "Agrochem",
+        "ical"
+      ],
+      [
+        "D",
+        "e"
+      ],
+      [
+        "N",
+        "ation"
+      ],
+      [
+        "f",
+        "en"
+      ],
+      [
+        "s",
+        "e"
+      ],
+      [
+        "t",
+        "ing"
+      ],
+      [
+        "De",
+        "fen"
+      ],
+      [
+        "Nation",
+        "al"
+      ],
+      [
+        "Defen",
+        "se"
+      ],
+      [
+        "B",
+        "at"
+      ],
+      [
+        "t",
+        "eri"
+      ],
+      [
+        "Bat",
+        "teri"
+      ],
+      [
+        "Batteri",
+        "es"
+      ],
+      [
+        "u",
+        "mer"
+      ],
+      [
+        "Cons",
+        "umer"
+      ],
+      [
+        "t",
+        "a"
+      ],
+      [
+        "as",
+        "s"
+      ],
+      [
+        "Min",
+        "ing"
+      ],
+      [
+        "o",
+        "l"
+      ],
+      [
+        "ac",
+        "k"
+      ],
+      [
+        "S",
+        "oc"
+      ],
+      [
+        "Soc",
+        "ial"
+      ],
+      [
+        "O",
+        "r"
+      ],
+      [
+        "d",
+        "in"
+      ],
+      [
+        "Or",
+        "din"
+      ],
+      [
+        "Ordin",
+        "ary"
+      ],
+      [
+        "L",
+        "o"
+      ],
+      [
+        "P",
+        "et"
+      ],
+      [
+        "g",
+        "i"
+      ],
+      [
+        "o",
+        "t"
+      ],
+      [
+        "Dev",
+        "ices"
+      ],
+      [
+        "Com",
+        "mer"
+      ],
+      [
+        "rochem",
+        "icals"
+      ],
+      [
+        "Lo",
+        "gi"
+      ],
+      [
+        "Pet",
+        "rochemicals"
+      ],
+      [
+        "Commer",
+        "c"
+      ],
+      [
+        "Logi",
+        "stics"
+      ],
+      [
+        "a",
+        "i"
+      ],
+      [
+        "P",
+        "l"
+      ],
+      [
+        "P",
+        "or"
+      ],
+      [
+        "S",
+        "h"
+      ],
+      [
+        "a",
+        "stics"
+      ],
+      [
+        "i",
+        "pp"
+      ],
+      [
+        "Applianc",
+        "e"
+      ],
+      [
+        "Pl",
+        "astics"
+      ],
+      [
+        "Por",
+        "ts"
+      ],
+      [
+        "Sh",
+        "ipp"
+      ],
+      [
+        "Shipp",
+        "ing"
+      ],
+      [
+        "a",
+        "struct"
+      ],
+      [
+        "f",
+        "r"
+      ],
+      [
+        "ur",
+        "e"
+      ],
+      [
+        "In",
+        "fr"
+      ],
+      [
+        "astruct",
+        "ure"
+      ],
+      [
+        "Infr",
+        "astructure"
+      ],
+      [
+        "F",
+        "ur"
+      ],
+      [
+        "l",
+        "ass"
+      ],
+      [
+        "n",
+        "ish"
+      ],
+      [
+        "ing",
+        "s"
+      ],
+      [
+        "Min",
+        "or"
+      ],
+      [
+        "Fur",
+        "nish"
+      ],
+      [
+        "Furnish",
+        "ings"
+      ],
+      [
+        "es",
+        "s"
+      ],
+      [
+        "Ph",
+        "ot"
+      ],
+      [
+        "Pharmaceut",
+        "ical"
+      ],
+      [
+        "ov",
+        "ol"
+      ],
+      [
+        "ta",
+        "ic"
+      ],
+      [
+        "Commerc",
+        "e"
+      ],
+      [
+        "Phot",
+        "ovol"
+      ],
+      [
+        "Photovol",
+        "taic"
+      ],
+      [
+        "S",
+        "em"
+      ],
+      [
+        "e",
+        "as"
+      ],
+      [
+        "ic",
+        "on"
+      ],
+      [
+        "or",
+        "s"
+      ],
+      [
+        "duct",
+        "ors"
+      ],
+      [
+        "Sem",
+        "icon"
+      ],
+      [
+        "Semicon",
+        "ductors"
+      ],
+      [
+        "A",
+        "v"
+      ],
+      [
+        "C",
+        "ro"
+      ],
+      [
+        "F",
+        "arm"
+      ],
+      [
+        "i",
+        "ation"
+      ],
+      [
+        "Av",
+        "iation"
+      ],
+      [
+        "Cro",
+        "p"
+      ],
+      [
+        "Farm",
+        "ing"
+      ],
+      [
+        "F",
+        "i"
+      ],
+      [
+        "O",
+        "t"
+      ],
+      [
+        "R",
+        "en"
+      ],
+      [
+        "h",
+        "er"
+      ],
+      [
+        "ov",
+        "ation"
+      ],
+      [
+        "Fi",
+        "ber"
+      ],
+      [
+        "Ot",
+        "her"
+      ],
+      [
+        "Ren",
+        "ovation"
+      ],
+      [
+        "A",
+        "r"
+      ],
+      [
+        "C",
+        "e"
+      ],
+      [
+        "P",
+        "ack"
+      ],
+      [
+        "S",
+        "c"
+      ],
+      [
+        "T",
+        "o"
+      ],
+      [
+        "c",
+        "ess"
+      ],
+      [
+        "en",
+        "ic"
+      ],
+      [
+        "in",
+        "ting"
+      ],
+      [
+        "ur",
+        "is"
+      ],
+      [
+        "Pro",
+        "cess"
+      ],
+      [
+        "ag",
+        "ing"
+      ],
+      [
+        "Pr",
+        "inting"
+      ],
+      [
+        "Ar",
+        "eas"
+      ],
+      [
+        "Ce",
+        "ment"
+      ],
+      [
+        "Pack",
+        "aging"
+      ],
+      [
+        "Sc",
+        "enic"
+      ],
+      [
+        "To",
+        "uris"
+      ],
+      [
+        "Process",
+        "ing"
+      ],
+      [
+        "Touris",
+        "m"
+      ],
+      [
+        "ec",
+        "io"
+      ],
+      [
+        "Pr",
+        "ecio"
+      ],
+      [
+        "Precio",
+        "us"
+      ],
+      [
+        "R",
+        "u"
+      ],
+      [
+        "b",
+        "ber"
+      ],
+      [
+        "Ru",
+        "bber"
+      ],
+      [
+        "C",
+        "ar"
+      ],
+      [
+        "P",
+        "er"
+      ],
+      [
+        "l",
+        "es"
+      ],
+      [
+        "s",
+        "on"
+      ],
+      [
+        "Car",
+        "e"
+      ],
+      [
+        "Per",
+        "son"
+      ],
+      [
+        "Person",
+        "al"
+      ],
+      [
+        "i",
+        "u"
+      ],
+      [
+        "j",
+        "iu"
+      ],
+      [
+        "Autom",
+        "ation"
+      ],
+      [
+        "ul",
+        "ting"
+      ],
+      [
+        "Cons",
+        "ulting"
+      ],
+      [
+        "ai",
+        "jiu"
+      ],
+      [
+        "Trad",
+        "ing"
+      ],
+      [
+        "B",
+        "e"
+      ],
+      [
+        "F",
+        "ee"
+      ],
+      [
+        "a",
+        "ut"
+      ],
+      [
+        "k",
+        "e"
+      ],
+      [
+        "Co",
+        "ke"
+      ],
+      [
+        "Be",
+        "aut"
+      ],
+      [
+        "Fee",
+        "d"
+      ],
+      [
+        "Beaut",
+        "y"
+      ],
+      [
+        "G",
+        "lass"
+      ],
+      [
+        "N",
+        "e"
+      ],
+      [
+        "V",
+        "eh"
+      ],
+      [
+        "e",
+        "ld"
+      ],
+      [
+        "f",
+        "i"
+      ],
+      [
+        "g",
+        "lass"
+      ],
+      [
+        "ic",
+        "les"
+      ],
+      [
+        "Met",
+        "al"
+      ],
+      [
+        "Agricultur",
+        "al"
+      ],
+      [
+        "Oil",
+        "fi"
+      ],
+      [
+        "Fiber",
+        "glass"
+      ],
+      [
+        "Ne",
+        "w"
+      ],
+      [
+        "Veh",
+        "icles"
+      ],
+      [
+        "Oilfi",
+        "eld"
+      ],
+      [
+        "D",
+        "ai"
+      ],
+      [
+        "S",
+        "n"
+      ],
+      [
+        "a",
+        "k"
+      ],
+      [
+        "m",
+        "et"
+      ],
+      [
+        "m",
+        "ak"
+      ],
+      [
+        "er",
+        "gy"
+      ],
+      [
+        "Food",
+        "s"
+      ],
+      [
+        "En",
+        "ergy"
+      ],
+      [
+        "Hous",
+        "ing"
+      ],
+      [
+        "Dai",
+        "ry"
+      ],
+      [
+        "Sn",
+        "ack"
+      ],
+      [
+        "mak",
+        "ing"
+      ],
+      [
+        "A",
+        "i"
+      ],
+      [
+        "i",
+        "v"
+      ],
+      [
+        "r",
+        "por"
+      ],
+      [
+        "Ai",
+        "rpor"
+      ],
+      [
+        "iv",
+        "e"
+      ],
+      [
+        "Airpor",
+        "ts"
+      ],
+      [
+        "E",
+        "lectron"
+      ],
+      [
+        "g",
+        "ical"
+      ],
+      [
+        "s",
+        "met"
+      ],
+      [
+        "lo",
+        "gical"
+      ],
+      [
+        "Bio",
+        "logical"
+      ],
+      [
+        "Co",
+        "smet"
+      ],
+      [
+        "Electron",
+        "ic"
+      ],
+      [
+        "Cosmet",
+        "ics"
+      ],
+      [
+        "C",
+        "ultur"
+      ],
+      [
+        "t",
+        "er"
+      ],
+      [
+        "in",
+        "ment"
+      ],
+      [
+        "En",
+        "ter"
+      ],
+      [
+        "ta",
+        "inment"
+      ],
+      [
+        "Cultur",
+        "al"
+      ],
+      [
+        "Enter",
+        "tainment"
+      ],
+      [
+        "A",
+        "l"
+      ],
+      [
+        "P",
+        "ass"
+      ],
+      [
+        "W",
+        "in"
+      ],
+      [
+        "b",
+        "aijiu"
+      ],
+      [
+        "c",
+        "o"
+      ],
+      [
+        "f",
+        "in"
+      ],
+      [
+        "g",
+        "er"
+      ],
+      [
+        "h",
+        "ol"
+      ],
+      [
+        "en",
+        "ger"
+      ],
+      [
+        "Re",
+        "fin"
+      ],
+      [
+        "Trans",
+        "it"
+      ],
+      [
+        "Al",
+        "co"
+      ],
+      [
+        "Pass",
+        "enger"
+      ],
+      [
+        "Win",
+        "d"
+      ],
+      [
+        "hol",
+        "ic"
+      ],
+      [
+        "Refin",
+        "ing"
+      ],
+      [
+        "Alco",
+        "holic"
+      ],
+      [
+        "B",
+        "aijiu"
+      ],
+      [
+        "E",
+        "x"
+      ],
+      [
+        "G",
+        "as"
+      ],
+      [
+        "l",
+        "oration"
+      ],
+      [
+        "p",
+        "loration"
+      ],
+      [
+        "Steel",
+        "making"
+      ],
+      [
+        "Ex",
+        "ploration"
+      ],
+      [
+        "A",
+        "q"
+      ],
+      [
+        "E",
+        "d"
+      ],
+      [
+        "L",
+        "ive"
+      ],
+      [
+        "u",
+        "ac"
+      ],
+      [
+        "st",
+        "oc"
+      ],
+      [
+        "uc",
+        "ation"
+      ],
+      [
+        "ultur",
+        "e"
+      ],
+      [
+        "Aq",
+        "uac"
+      ],
+      [
+        "Ed",
+        "ucation"
+      ],
+      [
+        "Live",
+        "stoc"
+      ],
+      [
+        "Aquac",
+        "ulture"
+      ],
+      [
+        "Livestoc",
+        "k"
+      ],
+      [
+        "M",
+        "a"
+      ],
+      [
+        "j",
+        "or"
+      ],
+      [
+        "Ma",
+        "jor"
+      ],
+      [
+        "A",
+        "u"
+      ],
+      [
+        "M",
+        "ot"
+      ],
+      [
+        "P",
+        "a"
+      ],
+      [
+        "S",
+        "mal"
+      ],
+      [
+        "T",
+        "V"
+      ],
+      [
+        "c",
+        "y"
+      ],
+      [
+        "c",
+        "les"
+      ],
+      [
+        "d",
+        "io"
+      ],
+      [
+        "e",
+        "g"
+      ],
+      [
+        "f",
+        "ess"
+      ],
+      [
+        "p",
+        "er"
+      ],
+      [
+        "r",
+        "ate"
+      ],
+      [
+        "t",
+        "ive"
+      ],
+      [
+        "t",
+        "eg"
+      ],
+      [
+        "or",
+        "cy"
+      ],
+      [
+        "Pro",
+        "fess"
+      ],
+      [
+        "In",
+        "teg"
+      ],
+      [
+        "Automo",
+        "tive"
+      ],
+      [
+        "Commerc",
+        "ial"
+      ],
+      [
+        "Other",
+        "s"
+      ],
+      [
+        "Au",
+        "dio"
+      ],
+      [
+        "Mot",
+        "orcy"
+      ],
+      [
+        "Pa",
+        "per"
+      ],
+      [
+        "Smal",
+        "l"
+      ],
+      [
+        "rate",
+        "d"
+      ],
+      [
+        "Profess",
+        "ional"
+      ],
+      [
+        "Integ",
+        "rated"
+      ],
+      [
+        "Motorcy",
+        "cles"
+      ],
+      [
+        "Paper",
+        "making"
+      ],
+      [
+        "A",
+        "er"
+      ],
+      [
+        "F",
+        "er"
+      ],
+      [
+        "S",
+        "eas"
+      ],
+      [
+        "o",
+        "s"
+      ],
+      [
+        "p",
+        "ace"
+      ],
+      [
+        "on",
+        "ing"
+      ],
+      [
+        "ment",
+        "ed"
+      ],
+      [
+        "Aer",
+        "os"
+      ],
+      [
+        "Fer",
+        "mented"
+      ],
+      [
+        "Seas",
+        "oning"
+      ],
+      [
+        "Aeros",
+        "pace"
+      ],
+      [
+        "_",
+        "l"
+      ],
+      [
+        "e",
+        "l"
+      ],
+      [
+        "l",
+        "ic"
+      ],
+      [
+        "al",
+        "lic"
+      ],
+      [
+        "in",
+        "du"
+      ],
+      [
+        "ev",
+        "el"
+      ],
+      [
+        "stry",
+        "_l"
+      ],
+      [
+        "met",
+        "allic"
+      ],
+      [
+        "indu",
+        "stry_l"
+      ],
+      [
+        "evel",
+        "_"
+      ],
+      [
+        "industry_l",
+        "evel_"
+      ],
+      [
+        "industry_level_",
+        "1"
+      ],
+      [
+        "industry_level_",
+        "2"
+      ]
+    ]
+  }
+}
